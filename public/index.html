@@ -1,675 +1,805 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-skin="winamp">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>The Russ Martin Show Archive — russmartin.stream</title>
-  <meta name="description" content="Stream classic Russ Martin Show audio episodes with AI show notes, topic search, and live synced captions." />
+  <title>RussMartin.Stream — Classic Archive Player</title>
+  <meta name="description" content="Stream classic Russ Martin Show audio episodes in a Winamp-inspired player with AI show notes, Car Mode, cross-device sync, and live synced captions." />
   <meta name="theme-color" content="#090b10" />
   <link rel="manifest" href="/manifest.json" />
   <link rel="icon" href="/icon.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="/icon.svg" />
   <style>
-    :root {
-      --bg: #090b10;
-      --surface: #121620;
-      --surface-2: #1a2030;
-      --border: #252d3f;
+    /* ========= SKINS ========= */
+    :root, [data-skin="winamp"] {
+      --page-bg: #0b0d14;
+      --chassis: #242636;
+      --chassis-dark: #171926;
+      --chassis-border: #3d425c;
+      --stripe: #e8d28c;
+      --lcd-bg: #0a0c14;
+      --lcd-text: #74f24b;
+      --lcd-sub: #a3e635;
+      --accent: #f5b841;
+      --accent-fg: #11131b;
+      --btn-top: #e2e6f0;
+      --btn-bot: #9aa3b8;
+      --btn-text: #151822;
+      --pl-bg: #0b0d15;
+      --pl-text: #7ef249;
+      --pl-active-bg: #263078;
+      --pl-active-text: #ffffff;
       --text: #eef2f8;
-      --muted: #8a96ad;
-      --accent: #f59e0b;
-      --accent-2: #fbbf24;
-      --onair: #ef4444;
-      --success: #22c55e;
-      --radius: 12px;
-      --player-h: 112px;
+      --muted: #94a0b8;
+      --card: #151824;
+      --spec-low: #22c55e;
+      --spec-mid: #facc15;
+      --spec-hi: #ef4444;
     }
+
+    [data-skin="eagle"] {
+      --page-bg: #09080a;
+      --chassis: #1b1719;
+      --chassis-dark: #100d0f;
+      --chassis-border: #4a2228;
+      --stripe: #ef4444;
+      --lcd-bg: #0c0708;
+      --lcd-text: #fbbf24;
+      --lcd-sub: #f87171;
+      --accent: #ef4444;
+      --accent-fg: #ffffff;
+      --btn-top: #382c30;
+      --btn-bot: #21191c;
+      --btn-text: #f9fafb;
+      --pl-bg: #0c090a;
+      --pl-text: #fbbf24;
+      --pl-active-bg: #7f1d1d;
+      --pl-active-text: #ffffff;
+      --text: #f8f5f5;
+      --muted: #a69095;
+      --card: #161113;
+      --spec-low: #f59e0b;
+      --spec-mid: #ef4444;
+      --spec-hi: #fecaca;
+    }
+
+    [data-skin="matrix"] {
+      --page-bg: #020804;
+      --chassis: #07140b;
+      --chassis-dark: #030a05;
+      --chassis-border: #14532d;
+      --stripe: #22c55e;
+      --lcd-bg: #010502;
+      --lcd-text: #4ade80;
+      --lcd-sub: #22c55e;
+      --accent: #22c55e;
+      --accent-fg: #020804;
+      --btn-top: #0f2918;
+      --btn-bot: #07170d;
+      --btn-text: #86efac;
+      --pl-bg: #020804;
+      --pl-text: #4ade80;
+      --pl-active-bg: #14532d;
+      --pl-active-text: #ecfdf5;
+      --text: #dcfce7;
+      --muted: #4ade8099;
+      --card: #061209;
+      --spec-low: #15803d;
+      --spec-mid: #22c55e;
+      --spec-hi: #bbf7d0;
+    }
+
+    [data-skin="synthwave"] {
+      --page-bg: #0b0618;
+      --chassis: #1d1136;
+      --chassis-dark: #120a24;
+      --chassis-border: #581c87;
+      --stripe: #f472b6;
+      --lcd-bg: #090414;
+      --lcd-text: #22d3ee;
+      --lcd-sub: #f472b6;
+      --accent: #ec4899;
+      --accent-fg: #ffffff;
+      --btn-top: #3b1d66;
+      --btn-bot: #231040;
+      --btn-text: #f5d0fe;
+      --pl-bg: #0b0517;
+      --pl-text: #38bdf8;
+      --pl-active-bg: #86198f;
+      --pl-active-text: #ffffff;
+      --text: #f5f3ff;
+      --muted: #a78bfa;
+      --card: #160d2b;
+      --spec-low: #06b6d4;
+      --spec-mid: #c084fc;
+      --spec-hi: #f43f5e;
+    }
+
+    [data-skin="silver"] {
+      --page-bg: #d8dee9;
+      --chassis: #cfd6e2;
+      --chassis-dark: #aeb8c9;
+      --chassis-border: #8d99ae;
+      --stripe: #2563eb;
+      --lcd-bg: #0f172a;
+      --lcd-text: #38bdf8;
+      --lcd-sub: #93c5fd;
+      --accent: #2563eb;
+      --accent-fg: #ffffff;
+      --btn-top: #f8fafc;
+      --btn-bot: #cbd5e1;
+      --btn-text: #0f172a;
+      --pl-bg: #0f172a;
+      --pl-text: #7dd3fc;
+      --pl-active-bg: #1d4ed8;
+      --pl-active-text: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --card: #e5eaf2;
+      --spec-low: #0ea5e9;
+      --spec-mid: #38bdf8;
+      --spec-hi: #fbbf24;
+    }
+
     * { box-sizing: border-box; }
     html, body {
       margin: 0;
       padding: 0;
-      background: var(--bg);
+      background: var(--page-bg);
       color: var(--text);
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
       -webkit-font-smoothing: antialiased;
+      transition: background 0.2s ease, color 0.2s ease;
     }
-    body { padding-bottom: calc(var(--player-h) + 32px); }
-    .wrap {
-      max-width: 1080px;
+    .shell {
+      max-width: 920px;
       margin: 0 auto;
-      padding: 18px 16px;
+      padding: 14px 14px 48px;
     }
 
-    /* Header */
-    .topbar {
+    /* Fancy Logo Header */
+    .logo-wrap {
+      text-align: center;
+      margin-bottom: 12px;
+    }
+    .logo-banner {
+      max-width: 520px;
+      width: 100%;
+      height: auto;
+      border-radius: 12px;
+      border: 1px solid var(--chassis-border);
+      box-shadow: 0 8px 28px rgba(0, 0, 0, 0.45);
+      display: inline-block;
+    }
+
+    /* Top Tabs & Utility Bar */
+    .nav-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 14px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--chassis-border);
+    }
+    .tabs {
+      display: flex;
+      gap: 6px;
+    }
+    .tab-btn {
+      font: inherit;
+      cursor: pointer;
+      padding: 8px 14px;
+      border-radius: 9px;
+      font-size: 0.85rem;
+      font-weight: 650;
+      border: 1px solid var(--chassis-border);
+      background: var(--card);
+      color: var(--muted);
+    }
+    .tab-btn.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: var(--accent-fg);
+    }
+    .util-btns {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .util-btn {
+      font: inherit;
+      cursor: pointer;
+      padding: 7px 11px;
+      border-radius: 8px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      border: 1px solid var(--chassis-border);
+      background: var(--card);
+      color: var(--text);
+    }
+    .util-btn:hover { filter: brightness(1.12); }
+
+    /* ========= WINAMP CLASSIC PLAYER VIEW ========= */
+    .winamp-stack {
+      max-width: 620px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .wa-window {
+      background: linear-gradient(180deg, var(--chassis), var(--chassis-dark));
+      border: 2px solid var(--chassis-border);
+      border-radius: 10px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255,255,255,0.12);
+      overflow: hidden;
+    }
+    .wa-titlebar {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 6px 12px;
+      background: var(--chassis-dark);
+      border-bottom: 1px solid var(--chassis-border);
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      color: var(--text);
+      text-transform: uppercase;
+      user-select: none;
+    }
+    .wa-stripes {
+      flex: 1;
+      height: 7px;
+      background: repeating-linear-gradient(
+        180deg,
+        var(--stripe) 0px,
+        var(--stripe) 2px,
+        transparent 2px,
+        transparent 5px
+      );
+      opacity: 0.85;
+    }
+    .wa-deck {
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .wa-lcd-grid {
+      display: grid;
+      grid-template-columns: 170px 1fr;
+      gap: 10px;
+      align-items: stretch;
+    }
+    .wa-lcd-left {
+      background: var(--lcd-bg);
+      border: 2px inset rgba(0, 0, 0, 0.65);
+      border-radius: 6px;
+      padding: 8px 10px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 82px;
+    }
+    .wa-time-row {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
-      flex-wrap: wrap;
-      padding-bottom: 16px;
-      border-bottom: 1px solid var(--border);
-      margin-bottom: 18px;
     }
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-    }
-    .brand img {
-      width: 44px;
-      height: 44px;
-      border-radius: 11px;
-      box-shadow: 0 4px 18px rgba(245, 158, 11, 0.22);
-    }
-    .brand h1 {
-      margin: 0;
-      font-size: 1.2rem;
-      letter-spacing: -0.02em;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-    .onair-pill {
-      font-size: 0.68rem;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      padding: 2px 7px;
-      border-radius: 999px;
-      background: rgba(239, 68, 68, 0.16);
-      border: 1px solid rgba(239, 68, 68, 0.45);
-      color: #fca5a5;
-      text-transform: uppercase;
-    }
-    .brand p {
-      margin: 2px 0 0;
+    .wa-state-icon {
       font-size: 0.82rem;
+      color: var(--lcd-text);
+      font-weight: 800;
+    }
+    .wa-clock {
+      font-family: "Cascadia Mono", Consolas, ui-monospace, monospace;
+      font-size: 1.45rem;
+      font-weight: 800;
+      color: var(--lcd-text);
+      letter-spacing: 0.04em;
+      text-shadow: 0 0 8px rgba(116, 242, 75, 0.35);
+    }
+    #spectrumCanvas {
+      width: 100%;
+      height: 30px;
+      display: block;
+      margin-top: 4px;
+    }
+    .wa-lcd-right {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 7px;
+      min-width: 0;
+    }
+    .wa-marquee-box {
+      background: var(--lcd-bg);
+      border: 2px inset rgba(0, 0, 0, 0.65);
+      border-radius: 6px;
+      padding: 6px 10px;
+      overflow: hidden;
+      white-space: nowrap;
+      font-family: "Cascadia Mono", Consolas, ui-monospace, monospace;
+      font-size: 0.82rem;
+      color: var(--lcd-text);
+    }
+    .wa-marquee-text {
+      display: inline-block;
+      min-width: 100%;
+    }
+    .wa-tech-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      flex-wrap: wrap;
+      font-size: 0.72rem;
+      font-family: ui-monospace, Consolas, monospace;
       color: var(--muted);
     }
-    .top-actions {
-      display: flex;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
-
-    /* Buttons & inputs */
-    button {
-      font: inherit;
-      cursor: pointer;
-      border: 1px solid var(--border);
-      background: var(--surface-2);
-      color: var(--text);
-      padding: 8px 13px;
-      border-radius: 9px;
-      font-size: 0.85rem;
-      font-weight: 500;
-      transition: background 0.15s, border-color 0.15s, transform 0.1s;
-    }
-    button:hover:not(:disabled) { background: #232b3e; border-color: #3a4661; }
-    button:active:not(:disabled) { transform: scale(0.98); }
-    button:disabled { opacity: 0.4; cursor: not-allowed; }
-    .btn-accent {
-      background: var(--accent);
-      border-color: var(--accent);
-      color: #090b10;
+    .wa-badge {
+      background: var(--lcd-bg);
+      border: 1px solid var(--chassis-border);
+      color: var(--lcd-sub);
+      padding: 2px 6px;
+      border-radius: 4px;
       font-weight: 700;
     }
-    .btn-accent:hover:not(:disabled) { background: var(--accent-2); border-color: var(--accent-2); }
-    .btn-ghost {
-      background: transparent;
-      border-color: transparent;
-      color: var(--muted);
-      padding: 6px 10px;
+    .wa-sliders-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
     }
-    .btn-ghost:hover:not(:disabled) { background: rgba(255,255,255,0.06); color: var(--text); }
+    .wa-vol-wrap {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex: 1;
+      min-width: 120px;
+      font-size: 0.75rem;
+      color: var(--muted);
+    }
+    .wa-vol-wrap input, .wa-seek-bar {
+      width: 100%;
+      accent-color: var(--accent);
+      cursor: pointer;
+    }
+    .wa-mini-toggle {
+      font-family: ui-monospace, Consolas, monospace;
+      font-size: 0.7rem;
+      font-weight: 800;
+      padding: 4px 8px;
+      border-radius: 5px;
+      border: 1px solid var(--chassis-border);
+      background: linear-gradient(180deg, var(--btn-top), var(--btn-bot));
+      color: var(--btn-text);
+      cursor: pointer;
+    }
+    .wa-mini-toggle.lit {
+      box-shadow: 0 0 8px var(--accent);
+      border-color: var(--accent);
+    }
+    .wa-seek-wrap {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.72rem;
+      font-family: ui-monospace, Consolas, monospace;
+      color: var(--muted);
+    }
+    .wa-transport {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .wa-btn-group {
+      display: flex;
+      gap: 4px;
+      flex-wrap: wrap;
+    }
+    .wa-btn {
+      font: inherit;
+      font-size: 0.85rem;
+      font-weight: 800;
+      padding: 7px 12px;
+      border-radius: 6px;
+      border: 1px solid rgba(0,0,0,0.45);
+      background: linear-gradient(180deg, var(--btn-top), var(--btn-bot));
+      color: var(--btn-text);
+      cursor: pointer;
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.55), 0 2px 4px rgba(0,0,0,0.35);
+    }
+    .wa-btn:active { transform: translateY(1px); }
+    .wa-btn.on {
+      background: var(--accent);
+      color: var(--accent-fg);
+    }
 
-    /* Continue Listening */
-    .section-title {
+    /* Playlist Editor / Tracklist */
+    .wa-playlist-box {
+      background: var(--pl-bg);
+      margin: 10px 10px 0;
+      border: 2px inset rgba(0, 0, 0, 0.7);
+      border-radius: 6px;
+      max-height: 410px;
+      overflow-y: auto;
+      font-family: "Cascadia Mono", Consolas, ui-monospace, monospace;
+      font-size: 0.8rem;
+    }
+    .wa-track {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 7px 10px;
+      color: var(--pl-text);
+      cursor: pointer;
+      border-bottom: 1px solid rgba(255,255,255,0.03);
+    }
+    .wa-track:hover { background: rgba(255, 255, 255, 0.06); }
+    .wa-track.active {
+      background: var(--pl-active-bg);
+      color: var(--pl-active-text);
+      font-weight: 700;
+    }
+    .wa-track-name {
+      min-width: 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      flex: 1;
+    }
+    .wa-track-meta {
+      white-space: nowrap;
+      font-size: 0.74rem;
+      opacity: 0.85;
+    }
+    .wa-pl-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 8px 10px 10px;
+      flex-wrap: wrap;
+    }
+    .wa-pl-search {
+      flex: 1;
+      min-width: 150px;
+      background: var(--lcd-bg);
+      border: 1px solid var(--chassis-border);
+      color: var(--lcd-text);
+      padding: 5px 9px;
+      border-radius: 5px;
+      font-family: ui-monospace, Consolas, monospace;
       font-size: 0.78rem;
+    }
+    .wa-pl-search:focus { outline: none; border-color: var(--accent); }
+    .wa-pl-count {
+      font-family: ui-monospace, Consolas, monospace;
+      font-size: 0.74rem;
+      color: var(--lcd-sub);
+    }
+
+    /* ========= DEEP DIVE INTERFACE TAB ========= */
+    .view-panel { display: none; }
+    .view-panel.active { display: block; }
+
+    .section-title {
+      font-size: 0.76rem;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.06em;
       color: var(--muted);
       margin: 0 0 10px;
     }
-    .continue-strip {
-      display: none;
-      margin-bottom: 20px;
-    }
+    .continue-strip { display: none; margin-bottom: 18px; }
     .continue-strip.has-items { display: block; }
     .continue-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
       gap: 10px;
     }
     .continue-card {
-      background: linear-gradient(135deg, rgba(245, 158, 11, 0.1), var(--surface));
-      border: 1px solid rgba(245, 158, 11, 0.32);
-      border-radius: var(--radius);
+      background: var(--card);
+      border: 1px solid var(--accent);
+      border-radius: 10px;
       padding: 12px 14px;
       cursor: pointer;
-      transition: border-color 0.15s, transform 0.15s;
     }
-    .continue-card:hover { border-color: var(--accent); transform: translateY(-1px); }
     .mini-bar {
       height: 4px;
-      background: rgba(255,255,255,0.08);
+      background: rgba(128,128,128,0.2);
       border-radius: 999px;
       overflow: hidden;
       margin-top: 8px;
     }
-    .mini-bar > div {
-      height: 100%;
-      background: var(--accent);
-    }
+    .mini-bar > div { height: 100%; background: var(--accent); }
 
-    /* Search & Filters */
-    .controls {
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-      margin-bottom: 16px;
-    }
-    .search-row {
-      display: flex;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
-    .search-input {
-      flex: 1;
-      min-width: 220px;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      color: var(--text);
-      padding: 10px 14px;
-      border-radius: 10px;
-      font: inherit;
-      font-size: 0.92rem;
-    }
-    .search-input:focus { outline: none; border-color: var(--accent); }
-    select.sort-select {
-      background: var(--surface);
-      border: 1px solid var(--border);
+    .controls { display: flex; flex-direction: column; gap: 10px; margin-bottom: 14px; }
+    .search-row { display: flex; gap: 8px; flex-wrap: wrap; }
+    .search-input, select.sort-select {
+      background: var(--card);
+      border: 1px solid var(--chassis-border);
       color: var(--text);
       padding: 9px 12px;
-      border-radius: 10px;
+      border-radius: 9px;
       font: inherit;
-      font-size: 0.85rem;
+      font-size: 0.88rem;
     }
-    .pill-row {
-      display: flex;
-      gap: 6px;
-      overflow-x: auto;
-      padding-bottom: 4px;
-      scrollbar-width: none;
-    }
+    .search-input { flex: 1; min-width: 210px; }
+    .pill-row { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 3px; scrollbar-width: none; }
     .pill-row::-webkit-scrollbar { display: none; }
     .pill {
       white-space: nowrap;
       padding: 5px 12px;
       border-radius: 999px;
-      font-size: 0.8rem;
-      background: var(--surface);
-      border: 1px solid var(--border);
+      font-size: 0.78rem;
+      background: var(--card);
+      border: 1px solid var(--chassis-border);
       color: var(--muted);
+      cursor: pointer;
     }
     .pill.active {
-      background: rgba(245, 158, 11, 0.16);
+      background: var(--accent);
       border-color: var(--accent);
-      color: var(--accent-2);
-      font-weight: 600;
+      color: var(--accent-fg);
+      font-weight: 700;
     }
-
-    /* Episode Cards */
-    .ep-list {
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
+    .ep-list { display: flex; flex-direction: column; gap: 10px; }
     .ep-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 14px 16px;
+      background: var(--card);
+      border: 1px solid var(--chassis-border);
+      border-radius: 11px;
+      padding: 13px 15px;
       display: flex;
-      gap: 14px;
+      gap: 12px;
       align-items: flex-start;
-      transition: border-color 0.15s, background 0.15s;
     }
-    .ep-card:hover { border-color: #38445e; background: #151a27; }
-    .ep-card.playing {
-      border-color: var(--accent);
-      background: linear-gradient(90deg, rgba(245, 158, 11, 0.09), var(--surface) 45%);
-    }
+    .ep-card.playing { border-color: var(--accent); }
     .play-circle {
-      width: 44px;
-      height: 44px;
-      min-width: 44px;
+      width: 40px; height: 40px; min-width: 40px;
       border-radius: 50%;
-      background: var(--surface-2);
-      border: 1px solid var(--border);
+      background: var(--chassis);
+      border: 1px solid var(--chassis-border);
       color: var(--accent);
-      display: grid;
-      place-items: center;
-      font-size: 16px;
-      margin-top: 2px;
-      padding: 0;
+      display: grid; place-items: center;
+      cursor: pointer;
+      font-size: 14px;
     }
-    .ep-card.playing .play-circle {
-      background: var(--accent);
-      border-color: var(--accent);
-      color: #090b10;
-    }
+    .ep-card.playing .play-circle { background: var(--accent); color: var(--accent-fg); border-color: var(--accent); }
     .ep-body { flex: 1; min-width: 0; }
-    .ep-meta {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      flex-wrap: wrap;
-      font-size: 0.76rem;
-      color: var(--muted);
-      margin-bottom: 4px;
-    }
-    .date-badge {
-      font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
-      color: var(--accent-2);
-      font-weight: 600;
-    }
+    .ep-meta { display: flex; gap: 8px; flex-wrap: wrap; font-size: 0.75rem; color: var(--muted); margin-bottom: 4px; }
+    .date-badge { font-family: ui-monospace, Consolas, monospace; color: var(--accent); font-weight: 700; }
     .cc-badge {
-      padding: 1px 6px;
-      border-radius: 4px;
-      background: rgba(56, 189, 248, 0.15);
-      border: 1px solid rgba(56, 189, 248, 0.35);
-      color: #7dd3fc;
-      font-weight: 700;
-      font-size: 0.68rem;
+      padding: 1px 6px; border-radius: 4px;
+      background: rgba(56, 189, 248, 0.16); color: #38bdf8;
+      font-weight: 700; font-size: 0.68rem;
     }
-    .played-badge {
-      color: var(--success);
-      font-weight: 600;
-    }
-    .ep-title {
-      font-size: 0.98rem;
-      font-weight: 650;
-      margin: 0 0 5px;
-      line-height: 1.3;
-    }
-    .ep-summary {
-      margin: 0 0 8px;
-      font-size: 0.86rem;
-      color: #c2cad8;
-      line-height: 1.5;
-    }
-    .topic-row {
-      display: flex;
-      gap: 6px;
-      flex-wrap: wrap;
-    }
+    .ep-title { font-size: 0.96rem; font-weight: 650; margin: 0 0 5px; }
+    .ep-summary { margin: 0 0 8px; font-size: 0.85rem; opacity: 0.88; line-height: 1.48; }
+    .topic-row { display: flex; gap: 6px; flex-wrap: wrap; }
     .topic-tag {
-      font-size: 0.73rem;
-      padding: 2px 8px;
-      border-radius: 999px;
-      background: var(--surface-2);
-      border: 1px solid var(--border);
-      color: var(--muted);
-      cursor: pointer;
+      font-size: 0.72rem; padding: 2px 8px; border-radius: 999px;
+      background: var(--chassis-dark); border: 1px solid var(--chassis-border);
+      color: var(--muted); cursor: pointer;
     }
-    .topic-tag:hover { border-color: var(--accent); color: var(--accent-2); }
+    .topic-tag:hover { border-color: var(--accent); color: var(--accent); }
 
-    /* Sticky Bottom Player */
-    .player-bar {
-      position: fixed;
-      left: 0;
-      right: 0;
-      bottom: 0;
-      background: rgba(14, 18, 27, 0.96);
-      backdrop-filter: blur(14px);
-      border-top: 1px solid var(--border);
-      padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
-      z-index: 50;
-      display: none;
+    /* Overlays (CC, Car Mode, Sync Modal) */
+    .cc-overlay, .car-overlay {
+      position: fixed; inset: 0; background: #000000; z-index: 100;
+      display: none; flex-direction: column;
     }
-    .player-bar.visible { display: block; }
-    .player-inner {
-      max-width: 1080px;
-      margin: 0 auto;
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
-    .player-top {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      flex-wrap: wrap;
-    }
-    .now-playing {
-      min-width: 0;
-      flex: 1;
-    }
-    .now-title {
-      font-size: 0.9rem;
-      font-weight: 650;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
-    .now-sub {
-      font-size: 0.76rem;
-      color: var(--muted);
-    }
-    .transport {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      flex-wrap: wrap;
-    }
-    .transport button {
-      padding: 6px 10px;
-      font-size: 0.82rem;
-    }
-    .scrub-row {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      font-size: 0.75rem;
-      font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
-      color: var(--muted);
-    }
-    .scrub-row input[type="range"] {
-      flex: 1;
-      accent-color: var(--accent);
-      cursor: pointer;
-    }
-
-    /* Fullscreen Black-Screen Captions Overlay */
-    .cc-overlay {
-      position: fixed;
-      inset: 0;
-      background: #000000;
-      z-index: 100;
-      display: none;
-      flex-direction: column;
-    }
-    .cc-overlay.open { display: flex; }
+    .cc-overlay.open, .car-overlay.open { display: flex; }
     .cc-header {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      padding: 14px 18px;
-      border-bottom: 1px solid #1a1a1a;
-      background: #050505;
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 10px; padding: 14px 18px; border-bottom: 1px solid #1a1a1a; background: #050505; color: #fff;
     }
-    .cc-lines {
-      flex: 1;
-      overflow-y: auto;
-      padding: 28px 20px 140px;
-      max-width: 820px;
-      width: 100%;
-      margin: 0 auto;
-    }
-    .cc-cue {
-      padding: 10px 14px;
-      border-radius: 10px;
-      margin-bottom: 6px;
-      color: #6b7280;
-      cursor: pointer;
-      transition: color 0.15s, background 0.15s;
-      line-height: 1.45;
-    }
-    .cc-cue:hover { color: #d1d5db; background: #111; }
-    .cc-cue.active {
-      color: #ffffff;
-      background: rgba(245, 158, 11, 0.14);
-      font-weight: 600;
-    }
-    .cc-time {
-      font-size: 0.72em;
-      font-family: ui-monospace, Consolas, monospace;
-      color: var(--accent);
-      margin-right: 10px;
-      opacity: 0.85;
-    }
+    .cc-lines { flex: 1; overflow-y: auto; padding: 24px 20px 140px; max-width: 820px; width: 100%; margin: 0 auto; }
+    .cc-cue { padding: 10px 14px; border-radius: 10px; margin-bottom: 6px; color: #6b7280; cursor: pointer; line-height: 1.45; }
+    .cc-cue.active { color: #ffffff; background: rgba(245, 158, 11, 0.16); font-weight: 600; }
+    .cc-time { font-size: 0.72em; font-family: ui-monospace, Consolas, monospace; color: #f5b841; margin-right: 10px; }
 
-    /* Car Mode Fullscreen Overlay */
     .car-overlay {
-      position: fixed;
-      inset: 0;
-      background: #000000;
-      z-index: 110;
-      display: none;
-      flex-direction: column;
-      justify-content: space-between;
-      padding: 20px 18px calc(24px + env(safe-area-inset-bottom));
+      z-index: 110; justify-content: space-between;
+      padding: 20px 18px calc(24px + env(safe-area-inset-bottom)); color: #fff;
     }
-    .car-overlay.open { display: flex; }
-    .car-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 12px;
-    }
-    .car-info {
-      text-align: center;
-      padding: 12px 6px;
-    }
-    .car-date {
-      font-size: 1.05rem;
-      font-family: ui-monospace, Consolas, monospace;
-      color: var(--accent-2);
-      font-weight: 700;
-      margin-bottom: 6px;
-    }
-    .car-title {
-      font-size: 1.55rem;
-      font-weight: 800;
-      line-height: 1.25;
-      color: #ffffff;
-      margin-bottom: 10px;
-    }
-    .car-time {
-      font-size: 1.15rem;
-      font-family: ui-monospace, Consolas, monospace;
-      color: #9ca3af;
-    }
-    .car-controls {
-      display: grid;
-      grid-template-columns: 1fr 1.35fr 1fr;
-      gap: 14px;
-      max-width: 640px;
-      width: 100%;
-      margin: 0 auto;
-    }
-    .car-btn {
-      min-height: 96px;
-      font-size: 1.35rem;
-      font-weight: 800;
-      border-radius: 18px;
-      background: #181c26;
-      border: 2px solid #2d3748;
-      color: #ffffff;
-    }
-    .car-btn-play {
-      min-height: 116px;
-      font-size: 1.8rem;
-      background: var(--accent);
-      border-color: var(--accent);
-      color: #090b10;
-    }
-    .car-row2 {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 14px;
-      max-width: 640px;
-      width: 100%;
-      margin: 14px auto 0;
-    }
-    .car-btn-sm {
-      min-height: 68px;
-      font-size: 1.05rem;
-      font-weight: 700;
-      border-radius: 14px;
-      background: #121620;
-      border: 1px solid #2d3748;
-      color: #e5e7eb;
-    }
+    .car-top { display: flex; justify-content: space-between; align-items: center; }
+    .car-info { text-align: center; padding: 12px 6px; }
+    .car-date { font-size: 1.05rem; font-family: ui-monospace, Consolas, monospace; color: #fbbf24; font-weight: 700; margin-bottom: 6px; }
+    .car-title { font-size: 1.55rem; font-weight: 800; line-height: 1.25; margin-bottom: 10px; }
+    .car-time { font-size: 1.15rem; font-family: ui-monospace, Consolas, monospace; color: #9ca3af; }
+    .car-controls { display: grid; grid-template-columns: 1fr 1.35fr 1fr; gap: 14px; max-width: 640px; width: 100%; margin: 0 auto; }
+    .car-btn { min-height: 96px; font-size: 1.35rem; font-weight: 800; border-radius: 18px; background: #181c26; border: 2px solid #2d3748; color: #fff; cursor: pointer; }
+    .car-btn-play { min-height: 116px; font-size: 1.8rem; background: #f5b841; border-color: #f5b841; color: #090b10; }
+    .car-row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; max-width: 640px; width: 100%; margin: 14px auto 0; }
+    .car-btn-sm { min-height: 68px; font-size: 1.05rem; font-weight: 700; border-radius: 14px; background: #121620; border: 1px solid #2d3748; color: #e5e7eb; cursor: pointer; }
 
-    /* Sync Modal */
     .modal-backdrop {
-      position: fixed;
-      inset: 0;
-      background: rgba(0, 0, 0, 0.72);
-      backdrop-filter: blur(4px);
-      z-index: 120;
-      display: none;
-      place-items: center;
-      padding: 16px;
+      position: fixed; inset: 0; background: rgba(0, 0, 0, 0.72); backdrop-filter: blur(4px);
+      z-index: 120; display: none; place-items: center; padding: 16px;
     }
     .modal-backdrop.open { display: grid; }
     .modal-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 20px;
-      max-width: 420px;
-      width: 100%;
+      background: var(--card); border: 1px solid var(--chassis-border);
+      border-radius: 14px; padding: 20px; max-width: 420px; width: 100%; color: var(--text);
     }
     .modal-card h3 { margin: 0 0 8px; font-size: 1.05rem; }
     .modal-card p { margin: 0 0 14px; font-size: 0.84rem; color: var(--muted); line-height: 1.45; }
-    .sync-input-row {
-      display: flex;
-      gap: 8px;
-      margin-bottom: 12px;
-    }
+    .sync-input-row { display: flex; gap: 8px; margin-bottom: 12px; }
     .sync-input-row input {
-      flex: 1;
-      background: var(--bg);
-      border: 1px solid var(--border);
-      color: var(--text);
-      padding: 10px 12px;
-      border-radius: 9px;
-      font: inherit;
-      font-family: ui-monospace, Consolas, monospace;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
+      flex: 1; background: var(--lcd-bg); border: 1px solid var(--chassis-border); color: var(--lcd-text);
+      padding: 10px 12px; border-radius: 9px; font-family: ui-monospace, Consolas, monospace;
+      text-transform: uppercase; letter-spacing: 0.08em;
     }
-    .sync-badge {
-      display: inline-block;
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background: var(--success);
-      margin-right: 5px;
-    }
+    .sync-badge { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #22c55e; margin-right: 5px; }
+    .empty { text-align: center; padding: 36px 16px; color: var(--muted); }
+    .load-more-wrap { text-align: center; margin-top: 16px; }
 
-    .empty {
-      text-align: center;
-      padding: 48px 16px;
-      color: var(--muted);
-    }
-    .load-more-wrap {
-      text-align: center;
-      margin-top: 18px;
-    }
-
-    @media (max-width: 600px) {
-      .ep-card { padding: 12px; gap: 10px; }
-      .play-circle { width: 38px; height: 38px; min-width: 38px; }
-      .transport button { padding: 6px 8px; font-size: 0.78rem; }
+    @media (max-width: 560px) {
+      .wa-lcd-grid { grid-template-columns: 1fr; }
+      .wa-clock { font-size: 1.3rem; }
     }
   </style>
 </head>
 <body>
-  <div class="wrap">
-    <header class="topbar">
-      <div class="brand">
-        <img src="/icon.svg" alt="RMS" />
-        <div>
-          <h1>The Russ Martin Show <span class="onair-pill">ARCHIVE</span></h1>
-          <p id="headerStats">Loading archive...</p>
+  <div class="shell">
+    <!-- Fancy Logo Banner -->
+    <div class="logo-wrap">
+      <img src="/logo.png" alt="RussMartin.Stream" class="logo-banner" />
+    </div>
+
+    <!-- Top Tabs & Controls -->
+    <nav class="nav-bar">
+      <div class="tabs">
+        <button id="tabPlayer" class="tab-btn active" onclick="switchTab('player')">▶ Classic Player</button>
+        <button id="tabDeep" class="tab-btn" onclick="switchTab('deep')">🔍 Deep Dive Interface</button>
+      </div>
+      <div class="util-btns">
+        <button id="skinBtn" class="util-btn" onclick="cycleSkin()">🎨 Skin: Winamp</button>
+        <button id="syncBtn" class="util-btn" onclick="openSyncModal()">☁️ Sync</button>
+        <button class="util-btn" onclick="openCarMode()">🚗 Car Mode</button>
+        <button id="installBtn" class="util-btn" style="display:none; background:var(--accent); color:var(--accent-fg); border-color:var(--accent);" onclick="installPWA()">📲 Install</button>
+      </div>
+    </nav>
+
+    <!-- ========= TAB 1: SIMPLE WINAMP-STYLE FRONT PAGE ========= -->
+    <section id="viewPlayer" class="view-panel active">
+      <div class="winamp-stack">
+        <!-- Main Player Deck -->
+        <div class="wa-window">
+          <div class="wa-titlebar">
+            <span>⚡</span>
+            <div class="wa-stripes"></div>
+            <span>RUSSMARTIN.STREAM</span>
+            <div class="wa-stripes"></div>
+            <span id="skinTag" style="opacity:0.75;">v1.0</span>
+          </div>
+          <div class="wa-deck">
+            <div class="wa-lcd-grid">
+              <div class="wa-lcd-left">
+                <div class="wa-time-row">
+                  <span id="waStateIcon" class="wa-state-icon">⏹</span>
+                  <span id="waClock" class="wa-clock">0:00</span>
+                </div>
+                <canvas id="spectrumCanvas" width="160" height="32"></canvas>
+              </div>
+              <div class="wa-lcd-right">
+                <div class="wa-marquee-box">
+                  <span id="waMarquee" class="wa-marquee-text">Select a show from the playlist below...</span>
+                </div>
+                <div class="wa-tech-row">
+                  <div><span class="wa-badge">128</span> kbps <span class="wa-badge">44</span> kHz</div>
+                  <div style="color:var(--lcd-text); font-weight:700;">stereo</div>
+                </div>
+                <div class="wa-sliders-row">
+                  <div class="wa-vol-wrap">
+                    <span>🔊</span>
+                    <input id="volSlider" type="range" min="0" max="1" step="0.02" value="1" oninput="setVolume(this.value)" />
+                  </div>
+                  <button id="speedBtn" class="wa-mini-toggle" onclick="cycleSpeed()">1.0x</button>
+                  <button id="sleepBtn" class="wa-mini-toggle" onclick="cycleSleep()">💤</button>
+                  <button id="ccBtn" class="wa-mini-toggle" onclick="openCaptions()" disabled>CC</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Seek Bar -->
+            <div class="wa-seek-wrap">
+              <span id="curTime">0:00</span>
+              <input id="scrubBar" class="wa-seek-bar" type="range" min="0" max="100" value="0" step="1" oninput="seekTo(this.value)" />
+              <span id="durTime">0:00</span>
+            </div>
+
+            <!-- Transport Controls -->
+            <div class="wa-transport">
+              <div class="wa-btn-group">
+                <button class="wa-btn" onclick="playAdjacent(-1)" title="Previous">⏮</button>
+                <button id="waPlayBtn" class="wa-btn" onclick="togglePlay()" title="Play / Pause">▶</button>
+                <button class="wa-btn" onclick="stopPlayback()" title="Stop">⏹</button>
+                <button class="wa-btn" onclick="playAdjacent(1)" title="Next">⏭</button>
+                <button class="wa-btn" onclick="skip(-15)" title="Back 15s">-15s</button>
+                <button class="wa-btn" onclick="skip(30)" title="Forward 30s">+30s</button>
+              </div>
+              <div class="wa-btn-group">
+                <button id="shuffleBtn" class="wa-btn" onclick="toggleShuffle()">SHUFFLE</button>
+                <button id="repeatBtn" class="wa-btn" onclick="toggleRepeat()">🔁</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Playlist / Tracklist Window -->
+        <div class="wa-window">
+          <div class="wa-titlebar">
+            <div class="wa-stripes"></div>
+            <span>PLAYLIST TRACKLIST</span>
+            <div class="wa-stripes"></div>
+          </div>
+          <div id="waPlaylist" class="wa-playlist-box">
+            <div class="empty">Loading archive tracks...</div>
+          </div>
+          <div class="wa-pl-footer">
+            <input id="plFilter" class="wa-pl-search" type="search" placeholder="Quick filter tracklist (year, topic, date)..." oninput="renderPlaylist()" />
+            <span id="plCount" class="wa-pl-count">0 tracks</span>
+          </div>
         </div>
       </div>
-      <div class="top-actions">
-        <button id="syncBtn" onclick="openSyncModal()">☁️ Sync Devices</button>
-        <button onclick="openCarMode()">🚗 Car Mode</button>
-        <button onclick="playRandom()">🎲 Random</button>
-        <button id="installBtn" style="display:none;" class="btn-accent" onclick="installPWA()">📲 Install</button>
-      </div>
-    </header>
-
-    <!-- Continue Listening -->
-    <section id="continueSection" class="continue-strip">
-      <h2 class="section-title">Continue Listening</h2>
-      <div id="continueGrid" class="continue-grid"></div>
     </section>
 
-    <!-- Search & Filters -->
-    <section class="controls">
-      <div class="search-row">
-        <input id="searchBox" class="search-input" type="search" placeholder="Search episodes, topics, show notes, dates..." oninput="resetAndRender()" />
-        <select id="sortSelect" class="sort-select" onchange="resetAndRender()">
-          <option value="oldest">Chronological ↑</option>
-          <option value="newest">Newest First ↓</option>
-        </select>
-      </div>
-      <div id="yearPills" class="pill-row"></div>
-      <div class="pill-row" id="modePills">
-        <button class="pill active" data-mode="all" onclick="setMode('all')">All Shows</button>
-        <button class="pill" data-mode="notes" onclick="setMode('notes')">With AI Show Notes</button>
-        <button class="pill" data-mode="captions" onclick="setMode('captions')">With Live Captions (CC)</button>
-        <button class="pill" data-mode="unplayed" onclick="setMode('unplayed')">Unplayed</button>
+    <!-- ========= TAB 2: DEEP DIVE INTERFACE ========= -->
+    <section id="viewDeep" class="view-panel">
+      <section id="continueSection" class="continue-strip">
+        <h2 class="section-title">Continue Listening</h2>
+        <div id="continueGrid" class="continue-grid"></div>
+      </section>
+
+      <section class="controls">
+        <div class="search-row">
+          <input id="searchBox" class="search-input" type="search" placeholder="Search episodes, AI show notes, topics, dates..." oninput="resetAndRenderDeep()" />
+          <select id="sortSelect" class="sort-select" onchange="resetAndRenderDeep()">
+            <option value="oldest">Chronological ↑</option>
+            <option value="newest">Newest First ↓</option>
+          </select>
+          <button class="util-btn" onclick="playRandom()">🎲 Random</button>
+        </div>
+        <div id="yearPills" class="pill-row"></div>
+        <div class="pill-row" id="modePills">
+          <button class="pill active" data-mode="all" onclick="setMode('all')">All Shows</button>
+          <button class="pill" data-mode="notes" onclick="setMode('notes')">With AI Show Notes</button>
+          <button class="pill" data-mode="captions" onclick="setMode('captions')">With Live Captions (CC)</button>
+          <button class="pill" data-mode="unplayed" onclick="setMode('unplayed')">Unplayed</button>
+        </div>
+      </section>
+
+      <main id="episodeList" class="ep-list">
+        <div class="empty">Loading episodes...</div>
+      </main>
+      <div id="loadMoreWrap" class="load-more-wrap" style="display:none;">
+        <button class="util-btn" onclick="showMore()">Load More Episodes</button>
       </div>
     </section>
-
-    <!-- Episode List -->
-    <main id="episodeList" class="ep-list">
-      <div class="empty">Loading episodes...</div>
-    </main>
-    <div id="loadMoreWrap" class="load-more-wrap" style="display:none;">
-      <button onclick="showMore()">Load More Episodes</button>
-    </div>
   </div>
 
-  <!-- Sticky Audio Player -->
-  <div id="playerBar" class="player-bar">
-    <div class="player-inner">
-      <div class="player-top">
-        <div class="now-playing">
-          <div id="nowTitle" class="now-title">Select an episode</div>
-          <div id="nowSub" class="now-sub">The Russ Martin Show Archive</div>
-        </div>
-        <div class="transport">
-          <button onclick="skip(-15)" title="Back 15s">-15s</button>
-          <button id="playPauseBtn" class="btn-accent" onclick="togglePlay()">▶ Play</button>
-          <button onclick="skip(30)" title="Forward 30s">+30s</button>
-          <button id="speedBtn" onclick="cycleSpeed()" title="Playback Speed">1.0x</button>
-          <button id="sleepBtn" onclick="cycleSleep()" title="Sleep Timer">💤</button>
-          <button id="ccBtn" onclick="openCaptions()" title="Live Black-Screen Captions">CC</button>
-          <button onclick="openCarMode()" title="Car Mode">🚗</button>
-        </div>
-      </div>
-      <div class="scrub-row">
-        <span id="curTime">0:00</span>
-        <input id="scrubBar" type="range" min="0" max="100" value="0" step="1" oninput="seekTo(this.value)" />
-        <span id="durTime">0:00</span>
-      </div>
-    </div>
-    <audio id="audioEl" preload="metadata" crossorigin="anonymous"></audio>
-  </div>
+  <audio id="audioEl" preload="metadata" crossorigin="anonymous"></audio>
 
   <!-- Fullscreen Black-Screen Captions Overlay -->
   <div id="ccOverlay" class="cc-overlay">
     <div class="cc-header">
       <div style="min-width:0; flex:1;">
         <div id="ccTitle" style="font-weight:650; font-size:0.92rem; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;">Live Captions</div>
-        <div style="font-size:0.75rem; color:var(--muted);">Tap any line to jump to that moment</div>
+        <div style="font-size:0.75rem; color:#9ca3af;">Tap any line to jump to that moment</div>
       </div>
       <div style="display:flex; gap:6px; align-items:center;">
-        <button class="btn-ghost" onclick="adjustCCSize(-2)">A-</button>
-        <button class="btn-ghost" onclick="adjustCCSize(2)">A+</button>
-        <button onclick="closeCaptions()">✕ Close</button>
+        <button class="util-btn" onclick="adjustCCSize(-2)">A-</button>
+        <button class="util-btn" onclick="adjustCCSize(2)">A+</button>
+        <button class="util-btn" onclick="closeCaptions()">✕ Close</button>
       </div>
     </div>
     <div id="ccLines" class="cc-lines"></div>
@@ -678,8 +808,8 @@
   <!-- Car Mode Overlay -->
   <div id="carOverlay" class="car-overlay">
     <div class="car-top">
-      <span class="onair-pill">🚗 CAR MODE</span>
-      <button onclick="closeCarMode()" style="padding:10px 18px; font-size:1rem;">✕ Exit</button>
+      <span style="font-weight:800; letter-spacing:0.08em; color:#fca5a5;">🚗 CAR MODE</span>
+      <button class="util-btn" onclick="closeCarMode()" style="padding:10px 18px; font-size:1rem;">✕ Exit</button>
     </div>
     <div class="car-info">
       <div id="carDate" class="car-date">The Russ Martin Show</div>
@@ -703,16 +833,16 @@
   <div id="syncModal" class="modal-backdrop" onclick="if(event.target===this) closeSyncModal()">
     <div class="modal-card">
       <h3>☁️ Cross-Device Sync</h3>
-      <p>Enter any short Sync Code (like <strong>CHIP</strong> or a random code) on your phone, car, and laptop. Your exact playback position and played shows sync automatically—no password needed.</p>
+      <p>Enter any short Sync Code (like <strong>CHIP</strong> or hit Random) on your phone, car, and laptop. Your exact playback position and played shows sync automatically via Cloudflare—no password needed.</p>
       <div class="sync-input-row">
         <input id="syncCodeInput" type="text" maxlength="24" placeholder="e.g. CHIP" />
-        <button onclick="generateSyncCode()">Random</button>
+        <button class="util-btn" onclick="generateSyncCode()">Random</button>
       </div>
       <div id="syncStatusMsg" style="font-size:0.8rem; color:var(--muted); margin-bottom:14px;"></div>
       <div style="display:flex; gap:8px; justify-content:flex-end;">
-        <button class="btn-ghost" onclick="disconnectSync()">Disconnect</button>
-        <button onclick="closeSyncModal()">Cancel</button>
-        <button class="btn-accent" onclick="connectSync()">Save &amp; Sync</button>
+        <button class="util-btn" onclick="disconnectSync()">Disconnect</button>
+        <button class="util-btn" onclick="closeSyncModal()">Cancel</button>
+        <button class="util-btn" style="background:var(--accent); color:var(--accent-fg); border-color:var(--accent);" onclick="connectSync()">Save &amp; Sync</button>
       </div>
     </div>
   </div>
@@ -720,12 +850,20 @@
   <script>
     const STORAGE_KEY = 'rms_player_progress_v1';
     const SYNC_CODE_KEY = 'rms_sync_code_v1';
+    const SKIN_KEY = 'rms_skin_v1';
+    const SKINS = [
+      { id: 'winamp', label: 'Winamp' },
+      { id: 'eagle', label: '97.1 Red' },
+      { id: 'matrix', label: 'Matrix' },
+      { id: 'synthwave', label: 'Synthwave' },
+      { id: 'silver', label: 'Silver' },
+    ];
     const SPEEDS = [1.0, 1.25, 1.5, 1.75, 2.0];
     const SLEEP_OPTS = [0, 15, 30, 60];
 
     let catalogMeta = { audio_base_url: 'https://audio.russmartin.stream', updated_at: '' };
     let episodes = [];
-    let filteredEpisodes = [];
+    let filteredDeep = [];
     let visibleCount = 40;
     let selectedYear = 'all';
     let selectedMode = 'all';
@@ -733,6 +871,8 @@
     let speedIdx = 0;
     let sleepIdx = 0;
     let sleepEndTime = null;
+    let shuffleOn = false;
+    let repeatOn = false;
     let ccCues = [];
     let ccFontSize = 20;
     let deferredPrompt = null;
@@ -743,6 +883,29 @@
     const audio = document.getElementById('audioEl');
     let progressMap = {};
     try { progressMap = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}'); } catch {}
+
+    // Skin init
+    let skinIdx = Math.max(0, SKINS.findIndex(s => s.id === (localStorage.getItem(SKIN_KEY) || 'winamp')));
+    function applySkin() {
+      const s = SKINS[skinIdx];
+      document.documentElement.setAttribute('data-skin', s.id);
+      document.getElementById('skinBtn').textContent = `🎨 Skin: ${s.label}`;
+      localStorage.setItem(SKIN_KEY, s.id);
+    }
+    function cycleSkin() {
+      skinIdx = (skinIdx + 1) % SKINS.length;
+      applySkin();
+    }
+    applySkin();
+
+    // Tabs
+    function switchTab(tab) {
+      document.getElementById('tabPlayer').classList.toggle('active', tab === 'player');
+      document.getElementById('tabDeep').classList.toggle('active', tab === 'deep');
+      document.getElementById('viewPlayer').classList.toggle('active', tab === 'player');
+      document.getElementById('viewDeep').classList.toggle('active', tab === 'deep');
+      if (tab === 'deep') { renderContinue(); renderDeepList(); }
+    }
 
     function saveProgressMap() {
       try { localStorage.setItem(STORAGE_KEY, JSON.stringify(progressMap)); } catch {}
@@ -763,6 +926,45 @@
       return String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
     }
 
+    function displayTrackLabel(ep) {
+      const sub = ep.subtitle ? `${ep.air_date ? ep.air_date + ' — ' : ''}${ep.subtitle}` : (ep.original_title || ep.title);
+      return sub;
+    }
+
+    // Animated Winamp Spectrum Analyzer
+    const specCanvas = document.getElementById('spectrumCanvas');
+    const specCtx = specCanvas.getContext('2d');
+    const BAR_COUNT = 18;
+    const barHeights = new Array(BAR_COUNT).fill(2);
+    function drawSpectrum() {
+      const w = specCanvas.width;
+      const h = specCanvas.height;
+      specCtx.clearRect(0, 0, w, h);
+      const style = getComputedStyle(document.documentElement);
+      const cLow = style.getPropertyValue('--spec-low').trim() || '#22c55e';
+      const cMid = style.getPropertyValue('--spec-mid').trim() || '#facc15';
+      const cHi = style.getPropertyValue('--spec-hi').trim() || '#ef4444';
+      const barW = Math.floor((w - BAR_COUNT * 2) / BAR_COUNT);
+      const playing = !audio.paused && !audio.ended && !!currentEp;
+
+      for (let i = 0; i < BAR_COUNT; i++) {
+        const target = playing
+          ? (Math.sin(Date.now() / 130 + i * 0.7) * 0.35 + Math.random() * 0.65) * h
+          : 2;
+        barHeights[i] += (target - barHeights[i]) * (playing ? 0.28 : 0.15);
+        const bh = Math.max(2, Math.min(h, barHeights[i]));
+        const x = i * (barW + 2) + 1;
+        const grad = specCtx.createLinearGradient(0, h, 0, 0);
+        grad.addColorStop(0, cLow);
+        grad.addColorStop(0.65, cMid);
+        grad.addColorStop(1, cHi);
+        specCtx.fillStyle = grad;
+        specCtx.fillRect(x, h - bh, barW, bh);
+      }
+      requestAnimationFrame(drawSpectrum);
+    }
+    requestAnimationFrame(drawSpectrum);
+
     async function init() {
       if ('serviceWorker' in navigator) {
         navigator.serviceWorker.register('/sw.js').catch(() => {});
@@ -777,21 +979,27 @@
         const res = await fetch('/catalog.json?v=' + Date.now());
         const data = await res.json();
         catalogMeta.audio_base_url = (data.audio_base_url || catalogMeta.audio_base_url).replace(/\/+$/, '');
-        catalogMeta.updated_at = data.updated_at || '';
         episodes = Array.isArray(data.episodes) ? data.episodes : Object.values(data.episodes || {});
-        const withNotes = episodes.filter(e => e.summary).length;
-        document.getElementById('headerStats').textContent =
-          `${episodes.length} episodes • ${withNotes} with AI show notes`;
+        episodes.sort((a, b) => (a.air_date || '9999-99-99').localeCompare(b.air_date || '9999-99-99'));
+
         buildYearPills();
         updateSyncButton();
-        if (syncCode) {
-          await pullFromCloud(syncCode);
+        if (syncCode) await pullFromCloud(syncCode);
+
+        // Pre-select most recent paused episode (without auto-playing)
+        const recent = episodes
+          .filter(e => progressMap[e.id]?.time > 10 && !progressMap[e.id]?.completed)
+          .sort((a, b) => (progressMap[b.id].updated || 0) - (progressMap[a.id].updated || 0))[0];
+        if (recent) {
+          document.getElementById('waMarquee').textContent =
+            `Resume: ${displayTrackLabel(recent)} (${fmtTime(progressMap[recent.id].time)})`;
         }
+
+        renderPlaylist();
         renderContinue();
-        resetAndRender();
-      } catch (err) {
-        document.getElementById('episodeList').innerHTML =
-          `<div class="empty">Could not load catalog.json yet.</div>`;
+        resetAndRenderDeep();
+      } catch {
+        document.getElementById('waPlaylist').innerHTML = `<div class="empty">Could not load catalog.json.</div>`;
       }
     }
 
@@ -804,198 +1012,200 @@
       });
     }
 
+    // ========= CLASSIC PLAYLIST RENDER =========
+    function getPlaylistTracks() {
+      const q = (document.getElementById('plFilter')?.value || '').trim().toLowerCase();
+      if (!q) return episodes;
+      return episodes.filter(ep =>
+        [ep.air_date, ep.title, ep.subtitle, ep.original_title, ep.summary, ...(ep.topics || [])]
+          .join(' ').toLowerCase().includes(q)
+      );
+    }
+
+    function renderPlaylist() {
+      const list = getPlaylistTracks();
+      const box = document.getElementById('waPlaylist');
+      document.getElementById('plCount').textContent = `${list.length} tracks`;
+      if (!list.length) {
+        box.innerHTML = `<div class="empty">No matching tracks.</div>`;
+        return;
+      }
+      box.innerHTML = list.map((ep, idx) => {
+        const isCur = currentEp && currentEp.id === ep.id;
+        const p = progressMap[ep.id];
+        const statusMark = p?.completed ? '✓ ' : (p?.time > 15 ? '◔ ' : '');
+        const cc = ep.has_vtt ? '[CC] ' : '';
+        return `
+          <div class="wa-track ${isCur ? 'active' : ''}" onclick="playEpisode('${ep.id}')">
+            <span class="wa-track-name">${idx + 1}. ${statusMark}${esc(displayTrackLabel(ep))}</span>
+            <span class="wa-track-meta">${cc}${ep.size_mb ? ep.size_mb + ' MB' : ''}</span>
+          </div>
+        `;
+      }).join('');
+    }
+
+    // ========= DEEP DIVE RENDER =========
     function buildYearPills() {
-      const years = Array.from(new Set(
-        episodes.map(e => (e.air_date || '').slice(0, 4)).filter(Boolean)
-      )).sort();
-      const row = document.getElementById('yearPills');
-      row.innerHTML = [`<button class="pill active" data-year="all" onclick="setYear('all')">All Years</button>`]
-        .concat(years.map(y => `<button class="pill" data-year="${y}" onclick="setYear('${y}')">${y}</button>`))
-        .join('');
+      const years = Array.from(new Set(episodes.map(e => (e.air_date || '').slice(0, 4)).filter(Boolean))).sort();
+      document.getElementById('yearPills').innerHTML =
+        [`<button class="pill active" data-year="all" onclick="setYear('all')">All Years</button>`]
+          .concat(years.map(y => `<button class="pill" data-year="${y}" onclick="setYear('${y}')">${y}</button>`))
+          .join('');
     }
 
     function setYear(y) {
       selectedYear = y;
-      document.querySelectorAll('#yearPills .pill').forEach(p =>
-        p.classList.toggle('active', p.dataset.year === y)
-      );
-      resetAndRender();
+      document.querySelectorAll('#yearPills .pill').forEach(p => p.classList.toggle('active', p.dataset.year === y));
+      resetAndRenderDeep();
     }
 
     function setMode(m) {
       selectedMode = m;
-      document.querySelectorAll('#modePills .pill').forEach(p =>
-        p.classList.toggle('active', p.dataset.mode === m)
-      );
-      resetAndRender();
+      document.querySelectorAll('#modePills .pill').forEach(p => p.classList.toggle('active', p.dataset.mode === m));
+      resetAndRenderDeep();
     }
 
     function filterByTopic(topic) {
       document.getElementById('searchBox').value = topic;
-      resetAndRender();
+      resetAndRenderDeep();
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
-    function resetAndRender() {
+    function resetAndRenderDeep() {
       visibleCount = 40;
       const q = (document.getElementById('searchBox').value || '').trim().toLowerCase();
       const sort = document.getElementById('sortSelect').value;
 
-      filteredEpisodes = episodes.filter(ep => {
+      filteredDeep = episodes.filter(ep => {
         if (selectedYear !== 'all' && !(ep.air_date || '').startsWith(selectedYear)) return false;
         if (selectedMode === 'notes' && !ep.summary) return false;
         if (selectedMode === 'captions' && !ep.has_vtt) return false;
         if (selectedMode === 'unplayed' && progressMap[ep.id]?.completed) return false;
         if (q) {
-          const hay = [
-            ep.air_date, ep.title, ep.subtitle, ep.original_title, ep.summary,
-            ...(ep.topics || [])
-          ].join(' ').toLowerCase();
+          const hay = [ep.air_date, ep.title, ep.subtitle, ep.original_title, ep.summary, ...(ep.topics || [])].join(' ').toLowerCase();
           if (!hay.includes(q)) return false;
         }
         return true;
       });
 
-      filteredEpisodes.sort((a, b) => {
+      filteredDeep.sort((a, b) => {
         const da = a.air_date || '9999-99-99';
         const db = b.air_date || '9999-99-99';
         return sort === 'newest' ? db.localeCompare(da) : da.localeCompare(db);
       });
 
-      renderList();
+      renderDeepList();
     }
 
     function renderContinue() {
       const inProg = episodes
-        .filter(ep => {
-          const p = progressMap[ep.id];
-          return p && p.time > 15 && !p.completed;
-        })
+        .filter(ep => progressMap[ep.id]?.time > 15 && !progressMap[ep.id]?.completed)
         .sort((a, b) => (progressMap[b.id].updated || 0) - (progressMap[a.id].updated || 0))
         .slice(0, 4);
-
       const sec = document.getElementById('continueSection');
-      if (!inProg.length) {
-        sec.classList.remove('has-items');
-        return;
-      }
+      if (!inProg.length) { sec.classList.remove('has-items'); return; }
       sec.classList.add('has-items');
       document.getElementById('continueGrid').innerHTML = inProg.map(ep => {
         const p = progressMap[ep.id];
         const pct = p.duration ? Math.min(100, Math.round(p.time / p.duration * 100)) : 0;
         return `
           <div class="continue-card" onclick="playEpisode('${ep.id}')">
-            <div class="ep-meta">
-              <span class="date-badge">${esc(ep.air_date || '')}</span>
-              <span>Resume at ${fmtTime(p.time)}</span>
-            </div>
-            <div class="ep-title" style="font-size:0.9rem; margin:0;">${esc(ep.subtitle || ep.original_title)}</div>
+            <div class="ep-meta"><span class="date-badge">${esc(ep.air_date || '')}</span><span>Resume at ${fmtTime(p.time)}</span></div>
+            <div class="ep-title" style="font-size:0.88rem; margin:0;">${esc(ep.subtitle || ep.original_title)}</div>
             <div class="mini-bar"><div style="width:${pct}%"></div></div>
           </div>
         `;
       }).join('');
     }
 
-    function renderList() {
+    function renderDeepList() {
       const el = document.getElementById('episodeList');
-      if (!filteredEpisodes.length) {
+      if (!filteredDeep.length) {
         el.innerHTML = `<div class="empty">No episodes match your filter.</div>`;
         document.getElementById('loadMoreWrap').style.display = 'none';
         return;
       }
-
-      const slice = filteredEpisodes.slice(0, visibleCount);
+      const slice = filteredDeep.slice(0, visibleCount);
       el.innerHTML = slice.map(ep => {
         const isCur = currentEp && currentEp.id === ep.id;
         const p = progressMap[ep.id];
         const pct = p && p.duration ? Math.min(100, Math.round(p.time / p.duration * 100)) : 0;
-        const heading = ep.subtitle || ep.original_title || ep.title;
         return `
-          <article class="ep-card ${isCur ? 'playing' : ''}" id="ep-${ep.id}">
-            <button class="play-circle" onclick="playEpisode('${ep.id}')" aria-label="Play episode">
-              ${isCur && !audio.paused ? '❚❚' : '▶'}
-            </button>
+          <article class="ep-card ${isCur ? 'playing' : ''}">
+            <button class="play-circle" onclick="playEpisode('${ep.id}')">${isCur && !audio.paused ? '❚❚' : '▶'}</button>
             <div class="ep-body">
               <div class="ep-meta">
                 ${ep.air_date ? `<span class="date-badge">${esc(ep.air_date)}</span>` : ''}
                 ${ep.size_mb ? `<span>${ep.size_mb} MB</span>` : ''}
                 ${ep.has_vtt ? `<span class="cc-badge">CC</span>` : ''}
-                ${p?.completed ? `<span class="played-badge">✓ Played</span>` : (p?.time > 15 ? `<span>Paused at ${fmtTime(p.time)}</span>` : '')}
+                ${p?.completed ? `<span style="color:#22c55e; font-weight:700;">✓ Played</span>` : (p?.time > 15 ? `<span>Paused at ${fmtTime(p.time)}</span>` : '')}
               </div>
-              <h3 class="ep-title">${esc(heading)}</h3>
+              <h3 class="ep-title">${esc(ep.subtitle || ep.original_title || ep.title)}</h3>
               ${ep.summary ? `<p class="ep-summary">${esc(ep.summary)}</p>` : ''}
-              ${ep.topics && ep.topics.length ? `
-                <div class="topic-row">
-                  ${ep.topics.map(t => `<span class="topic-tag" onclick="filterByTopic('${esc(t).replace(/'/g, "\\'")}')">#${esc(t)}</span>`).join('')}
-                </div>` : ''}
+              ${ep.topics && ep.topics.length ? `<div class="topic-row">${ep.topics.map(t => `<span class="topic-tag" onclick="filterByTopic('${esc(t).replace(/'/g, "\\'")}')">#${esc(t)}</span>`).join('')}</div>` : ''}
               ${pct > 0 && !p?.completed ? `<div class="mini-bar"><div style="width:${pct}%"></div></div>` : ''}
             </div>
           </article>
         `;
       }).join('');
-
-      document.getElementById('loadMoreWrap').style.display =
-        visibleCount < filteredEpisodes.length ? 'block' : 'none';
+      document.getElementById('loadMoreWrap').style.display = visibleCount < filteredDeep.length ? 'block' : 'none';
     }
 
-    function showMore() {
-      visibleCount += 50;
-      renderList();
-    }
+    function showMore() { visibleCount += 50; renderDeepList(); }
 
+    // ========= PLAYBACK ENGINE =========
     function getAudioUrl(ep) {
-      if (ep.audio_url) return ep.audio_url;
-      return `${catalogMeta.audio_base_url}/audio/${encodeURIComponent(ep.filename)}`;
+      return ep.audio_url || `${catalogMeta.audio_base_url}/audio/${encodeURIComponent(ep.filename)}`;
     }
-
     function getVttUrl(ep) {
-      if (ep.vtt_url) return ep.vtt_url;
-      return `${catalogMeta.audio_base_url}/captions/${encodeURIComponent(ep.id)}.vtt`;
+      return ep.vtt_url || `${catalogMeta.audio_base_url}/captions/${encodeURIComponent(ep.id)}.vtt`;
     }
 
     function playEpisode(id) {
       const ep = episodes.find(e => e.id === id);
       if (!ep) return;
-      if (currentEp && currentEp.id === ep.id) {
-        togglePlay();
-        return;
-      }
+      if (currentEp && currentEp.id === ep.id) { togglePlay(); return; }
       currentEp = ep;
       ccCues = [];
-      const src = getAudioUrl(ep);
-      audio.src = src;
+      audio.src = getAudioUrl(ep);
       audio.playbackRate = SPEEDS[speedIdx];
 
       const saved = progressMap[ep.id];
       const resumeAt = saved && !saved.completed && saved.time > 10 ? saved.time : 0;
       audio.addEventListener('loadedmetadata', function onMeta() {
         audio.removeEventListener('loadedmetadata', onMeta);
-        if (resumeAt && resumeAt < audio.duration - 15) {
-          audio.currentTime = resumeAt;
-        }
+        if (resumeAt && resumeAt < audio.duration - 15) audio.currentTime = resumeAt;
       });
 
       audio.play().catch(() => {});
-      document.getElementById('playerBar').classList.add('visible');
-      document.getElementById('nowTitle').textContent = ep.subtitle || ep.original_title;
-      document.getElementById('nowSub').textContent =
-        `${ep.air_date || ''} • The Russ Martin Show`.replace(/^ • /, '');
+      document.getElementById('waMarquee').textContent = displayTrackLabel(ep);
       document.getElementById('ccBtn').disabled = !ep.has_vtt;
+      document.getElementById('ccBtn').classList.toggle('lit', !!ep.has_vtt);
       updateMediaSession(ep);
-      renderList();
-    }
-
-    function playRandom() {
-      const pool = filteredEpisodes.length ? filteredEpisodes : episodes;
-      if (!pool.length) return;
-      const pick = pool[Math.floor(Math.random() * pool.length)];
-      playEpisode(pick.id);
+      updateCarUI();
+      renderPlaylist();
+      renderDeepList();
     }
 
     function togglePlay() {
-      if (!currentEp) return;
+      if (!currentEp) {
+        const recent = episodes
+          .filter(e => progressMap[e.id]?.time > 10 && !progressMap[e.id]?.completed)
+          .sort((a, b) => (progressMap[b.id].updated || 0) - (progressMap[a.id].updated || 0))[0];
+        if (recent) playEpisode(recent.id);
+        else if (episodes.length) playEpisode(episodes[0].id);
+        return;
+      }
       if (audio.paused) audio.play().catch(() => {});
       else audio.pause();
+    }
+
+    function stopPlayback() {
+      audio.pause();
+      audio.currentTime = 0;
+      document.getElementById('waStateIcon').textContent = '⏹';
+      document.getElementById('waPlayBtn').textContent = '▶';
+      document.getElementById('waClock').textContent = '0:00';
     }
 
     function skip(delta) {
@@ -1008,6 +1218,32 @@
       audio.currentTime = Number(val);
     }
 
+    function setVolume(v) { audio.volume = Number(v); }
+
+    function toggleShuffle() {
+      shuffleOn = !shuffleOn;
+      document.getElementById('shuffleBtn').classList.toggle('on', shuffleOn);
+    }
+    function toggleRepeat() {
+      repeatOn = !repeatOn;
+      document.getElementById('repeatBtn').classList.toggle('on', repeatOn);
+    }
+
+    function playRandom() {
+      if (!episodes.length) return;
+      playEpisode(episodes[Math.floor(Math.random() * episodes.length)].id);
+    }
+
+    function playAdjacent(delta) {
+      const list = getPlaylistTracks();
+      if (!list.length) return;
+      if (shuffleOn) { playRandom(); return; }
+      if (!currentEp) { playEpisode(list[0].id); return; }
+      const idx = list.findIndex(e => e.id === currentEp.id);
+      const nextIdx = (idx + delta + list.length) % list.length;
+      playEpisode(list[nextIdx].id);
+    }
+
     function cycleSpeed() {
       speedIdx = (speedIdx + 1) % SPEEDS.length;
       audio.playbackRate = SPEEDS[speedIdx];
@@ -1017,13 +1253,9 @@
     function cycleSleep() {
       sleepIdx = (sleepIdx + 1) % SLEEP_OPTS.length;
       const mins = SLEEP_OPTS[sleepIdx];
-      if (mins === 0) {
-        sleepEndTime = null;
-        document.getElementById('sleepBtn').textContent = '💤';
-      } else {
-        sleepEndTime = Date.now() + mins * 60000;
-        document.getElementById('sleepBtn').textContent = `💤 ${mins}m`;
-      }
+      sleepEndTime = mins ? Date.now() + mins * 60000 : null;
+      document.getElementById('sleepBtn').textContent = mins ? `💤${mins}m` : '💤';
+      document.getElementById('sleepBtn').classList.toggle('lit', !!mins);
     }
 
     function updateMediaSession(ep) {
@@ -1031,7 +1263,7 @@
       navigator.mediaSession.metadata = new MediaMetadata({
         title: ep.subtitle || ep.original_title,
         artist: 'The Russ Martin Show',
-        album: ep.air_date ? `Archive (${ep.air_date})` : 'The Russ Martin Show Archive',
+        album: ep.air_date ? `RussMartin.Stream (${ep.air_date})` : 'RussMartin.Stream',
         artwork: [{ src: '/icon.svg', sizes: '512x512', type: 'image/svg+xml' }]
       });
       navigator.mediaSession.setActionHandler('play', () => audio.play());
@@ -1042,148 +1274,16 @@
       navigator.mediaSession.setActionHandler('nexttrack', () => playAdjacent(1));
     }
 
-    function playAdjacent(delta) {
-      const list = filteredEpisodes.length ? filteredEpisodes : episodes;
-      if (!list.length) return;
-      if (!currentEp) {
-        playEpisode(list[0].id);
-        return;
-      }
-      const idx = list.findIndex(e => e.id === currentEp.id);
-      const nextIdx = idx + delta;
-      if (nextIdx >= 0 && nextIdx < list.length) {
-        playEpisode(list[nextIdx].id);
-      }
-    }
-
-    function updateCarUI() {
-      if (!currentEp) return;
-      document.getElementById('carDate').textContent = currentEp.air_date || 'The Russ Martin Show';
-      document.getElementById('carTitle').textContent = currentEp.subtitle || currentEp.original_title;
-      document.getElementById('carPlayBtn').textContent = audio.paused ? '▶' : '❚❚';
-      document.getElementById('carTime').textContent = `${fmtTime(audio.currentTime || 0)} / ${fmtTime(audio.duration || 0)}`;
-    }
-
-    async function openCarMode() {
-      if (!currentEp && episodes.length) {
-        const recent = episodes
-          .filter(e => progressMap[e.id]?.time > 15 && !progressMap[e.id]?.completed)
-          .sort((a, b) => (progressMap[b.id].updated || 0) - (progressMap[a.id].updated || 0))[0];
-        if (recent) playEpisode(recent.id);
-      }
-      updateCarUI();
-      document.getElementById('carOverlay').classList.add('open');
-      try {
-        if ('wakeLock' in navigator) wakeLock = await navigator.wakeLock.request('screen');
-      } catch {}
-    }
-
-    function closeCarMode() {
-      document.getElementById('carOverlay').classList.remove('open');
-      if (wakeLock) { wakeLock.release().catch(() => {}); wakeLock = null; }
-    }
-
-    // Cross-device Sync (Cloudflare KV)
-    function updateSyncButton() {
-      const btn = document.getElementById('syncBtn');
-      if (syncCode) {
-        btn.innerHTML = `<span class="sync-badge"></span>Sync: ${esc(syncCode)}`;
-      } else {
-        btn.textContent = '☁️ Sync Devices';
-      }
-    }
-
-    function openSyncModal() {
-      document.getElementById('syncCodeInput').value = syncCode || '';
-      document.getElementById('syncStatusMsg').textContent = syncCode
-        ? `Connected as ${syncCode}. Progress syncs automatically across devices.`
-        : 'Not connected yet. Pick any short code (3+ letters/numbers).';
-      document.getElementById('syncModal').classList.add('open');
-    }
-
-    function closeSyncModal() {
-      document.getElementById('syncModal').classList.remove('open');
-    }
-
-    function generateSyncCode() {
-      const chars = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
-      let out = 'RMS-';
-      for (let i = 0; i < 4; i++) out += chars[Math.floor(Math.random() * chars.length)];
-      document.getElementById('syncCodeInput').value = out;
-    }
-
-    async function pullFromCloud(code) {
-      if (!code) return;
-      try {
-        const res = await fetch(`/api/sync/${encodeURIComponent(code)}`);
-        if (!res.ok) return;
-        const data = await res.json();
-        const remote = data.progress || {};
-        let changed = false;
-        for (const [id, entry] of Object.entries(remote)) {
-          const local = progressMap[id];
-          if (!local || (entry.updated || 0) > (local.updated || 0)) {
-            progressMap[id] = entry;
-            changed = true;
-          }
-        }
-        if (changed) saveProgressMap();
-        if (typeof data.speedIdx === 'number' && data.speedIdx >= 0 && data.speedIdx < SPEEDS.length) {
-          speedIdx = data.speedIdx;
-          audio.playbackRate = SPEEDS[speedIdx];
-          document.getElementById('speedBtn').textContent = `${SPEEDS[speedIdx].toFixed(2).replace(/\.00$/, '.0')}x`;
-        }
-      } catch {}
-    }
-
-    async function pushToCloud(force = false) {
-      if (!syncCode) return;
-      if (!force && Date.now() - lastCloudPushTs < 10000) return;
-      lastCloudPushTs = Date.now();
-      try {
-        await fetch(`/api/sync/${encodeURIComponent(syncCode)}`, {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({
-            progress: progressMap,
-            lastEpisodeId: currentEp ? currentEp.id : null,
-            speedIdx,
-          })
-        });
-      } catch {}
-    }
-
-    async function connectSync() {
-      const raw = (document.getElementById('syncCodeInput').value || '').trim().toUpperCase().replace(/[^A-Z0-9_-]/g, '');
-      if (raw.length < 3) {
-        document.getElementById('syncStatusMsg').textContent = 'Enter at least 3 letters or numbers.';
-        return;
-      }
-      syncCode = raw;
-      localStorage.setItem(SYNC_CODE_KEY, syncCode);
-      updateSyncButton();
-      document.getElementById('syncStatusMsg').textContent = 'Syncing...';
-      await pullFromCloud(syncCode);
-      await pushToCloud(true);
-      renderContinue();
-      renderList();
-      closeSyncModal();
-    }
-
-    function disconnectSync() {
-      syncCode = '';
-      localStorage.removeItem(SYNC_CODE_KEY);
-      updateSyncButton();
-      closeSyncModal();
-    }
-
     audio.addEventListener('play', () => {
-      document.getElementById('playPauseBtn').textContent = '❚❚ Pause';
+      document.getElementById('waStateIcon').textContent = '▶';
+      document.getElementById('waPlayBtn').textContent = '❚❚';
       updateCarUI();
-      renderList();
+      renderPlaylist();
+      renderDeepList();
     });
     audio.addEventListener('pause', () => {
-      document.getElementById('playPauseBtn').textContent = '▶ Play';
+      document.getElementById('waStateIcon').textContent = '❚❚';
+      document.getElementById('waPlayBtn').textContent = '▶';
       updateCarUI();
       if (currentEp) {
         progressMap[currentEp.id] = {
@@ -1195,156 +1295,190 @@
         saveProgressMap();
         pushToCloud(true);
       }
-      renderList();
+      renderPlaylist();
       renderContinue();
+      renderDeepList();
     });
 
     let lastSaveTs = 0;
     audio.addEventListener('timeupdate', () => {
       const cur = audio.currentTime || 0;
       const dur = audio.duration || 0;
+      document.getElementById('waClock').textContent = fmtTime(cur);
       document.getElementById('curTime').textContent = fmtTime(cur);
       document.getElementById('durTime').textContent = fmtTime(dur);
       const scrub = document.getElementById('scrubBar');
-      if (dur > 0) {
-        scrub.max = Math.floor(dur);
-        scrub.value = Math.floor(cur);
-      }
+      if (dur > 0) { scrub.max = Math.floor(dur); scrub.value = Math.floor(cur); }
       if (sleepEndTime && Date.now() >= sleepEndTime) {
-        audio.pause();
-        sleepEndTime = null;
-        sleepIdx = 0;
+        audio.pause(); sleepEndTime = null; sleepIdx = 0;
         document.getElementById('sleepBtn').textContent = '💤';
+        document.getElementById('sleepBtn').classList.remove('lit');
       }
       if (currentEp && Date.now() - lastSaveTs > 4000) {
         lastSaveTs = Date.now();
         progressMap[currentEp.id] = {
-          time: cur,
-          duration: dur,
+          time: cur, duration: dur,
           completed: dur > 0 && cur >= dur - 30,
           updated: Date.now()
         };
         saveProgressMap();
         pushToCloud(false);
       }
-      if (document.getElementById('carOverlay').classList.contains('open')) {
-        updateCarUI();
-      }
-      if (document.getElementById('ccOverlay').classList.contains('open')) {
-        highlightActiveCue(cur);
-      }
+      if (document.getElementById('carOverlay').classList.contains('open')) updateCarUI();
+      if (document.getElementById('ccOverlay').classList.contains('open')) highlightActiveCue(cur);
     });
 
     audio.addEventListener('ended', () => {
       if (!currentEp) return;
-      progressMap[currentEp.id] = {
-        time: audio.duration || 0,
-        duration: audio.duration || 0,
-        completed: true,
-        updated: Date.now()
-      };
+      progressMap[currentEp.id] = { time: audio.duration || 0, duration: audio.duration || 0, completed: true, updated: Date.now() };
       saveProgressMap();
-      renderContinue();
-      // Auto-play next episode in current filtered list
-      const idx = filteredEpisodes.findIndex(e => e.id === currentEp.id);
-      if (idx >= 0 && idx + 1 < filteredEpisodes.length) {
-        playEpisode(filteredEpisodes[idx + 1].id);
-      }
+      pushToCloud(true);
+      if (repeatOn) { audio.currentTime = 0; audio.play().catch(() => {}); }
+      else playAdjacent(1);
     });
 
-    // WebVTT Parser for Live Black-Screen Captions
-    function parseVttTime(ts) {
-      const parts = ts.trim().split(':').map(Number);
-      if (parts.length === 3) return parts[0] * 3600 + parts[1] * 60 + parts[2];
-      if (parts.length === 2) return parts[0] * 60 + parts[1];
-      return 0;
+    // ========= CAR MODE =========
+    function updateCarUI() {
+      if (!currentEp) return;
+      document.getElementById('carDate').textContent = currentEp.air_date || 'The Russ Martin Show';
+      document.getElementById('carTitle').textContent = currentEp.subtitle || currentEp.original_title;
+      document.getElementById('carPlayBtn').textContent = audio.paused ? '▶' : '❚❚';
+      document.getElementById('carTime').textContent = `${fmtTime(audio.currentTime || 0)} / ${fmtTime(audio.duration || 0)}`;
+    }
+    async function openCarMode() {
+      if (!currentEp && episodes.length) togglePlay();
+      updateCarUI();
+      document.getElementById('carOverlay').classList.add('open');
+      try { if ('wakeLock' in navigator) wakeLock = await navigator.wakeLock.request('screen'); } catch {}
+    }
+    function closeCarMode() {
+      document.getElementById('carOverlay').classList.remove('open');
+      if (wakeLock) { wakeLock.release().catch(() => {}); wakeLock = null; }
     }
 
+    // ========= CLOUDFLARE KV SYNC =========
+    function updateSyncButton() {
+      const btn = document.getElementById('syncBtn');
+      btn.innerHTML = syncCode ? `<span class="sync-badge"></span>${esc(syncCode)}` : '☁️ Sync';
+    }
+    function openSyncModal() {
+      document.getElementById('syncCodeInput').value = syncCode || '';
+      document.getElementById('syncStatusMsg').textContent = syncCode
+        ? `Connected as ${syncCode}. Progress syncs automatically across devices.`
+        : 'Not connected yet. Pick any short code (3+ letters/numbers).';
+      document.getElementById('syncModal').classList.add('open');
+    }
+    function closeSyncModal() { document.getElementById('syncModal').classList.remove('open'); }
+    function generateSyncCode() {
+      const chars = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+      let out = 'RMS-';
+      for (let i = 0; i < 4; i++) out += chars[Math.floor(Math.random() * chars.length)];
+      document.getElementById('syncCodeInput').value = out;
+    }
+    async function pullFromCloud(code) {
+      if (!code) return;
+      try {
+        const res = await fetch(`/api/sync/${encodeURIComponent(code)}`);
+        if (!res.ok) return;
+        const data = await res.json();
+        let changed = false;
+        for (const [id, entry] of Object.entries(data.progress || {})) {
+          if (!progressMap[id] || (entry.updated || 0) > (progressMap[id].updated || 0)) {
+            progressMap[id] = entry; changed = true;
+          }
+        }
+        if (changed) saveProgressMap();
+        if (typeof data.speedIdx === 'number' && data.speedIdx >= 0 && data.speedIdx < SPEEDS.length) {
+          speedIdx = data.speedIdx;
+          audio.playbackRate = SPEEDS[speedIdx];
+          document.getElementById('speedBtn').textContent = `${SPEEDS[speedIdx].toFixed(2).replace(/\.00$/, '.0')}x`;
+        }
+      } catch {}
+    }
+    async function pushToCloud(force = false) {
+      if (!syncCode) return;
+      if (!force && Date.now() - lastCloudPushTs < 10000) return;
+      lastCloudPushTs = Date.now();
+      try {
+        await fetch(`/api/sync/${encodeURIComponent(syncCode)}`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ progress: progressMap, lastEpisodeId: currentEp ? currentEp.id : null, speedIdx })
+        });
+      } catch {}
+    }
+    async function connectSync() {
+      const raw = (document.getElementById('syncCodeInput').value || '').trim().toUpperCase().replace(/[^A-Z0-9_-]/g, '');
+      if (raw.length < 3) { document.getElementById('syncStatusMsg').textContent = 'Enter at least 3 letters or numbers.'; return; }
+      syncCode = raw;
+      localStorage.setItem(SYNC_CODE_KEY, syncCode);
+      updateSyncButton();
+      document.getElementById('syncStatusMsg').textContent = 'Syncing...';
+      await pullFromCloud(syncCode);
+      await pushToCloud(true);
+      renderPlaylist(); renderContinue(); renderDeepList();
+      closeSyncModal();
+    }
+    function disconnectSync() {
+      syncCode = ''; localStorage.removeItem(SYNC_CODE_KEY); updateSyncButton(); closeSyncModal();
+    }
+
+    // ========= LIVE .VTT CAPTIONS =========
+    function parseVttTime(ts) {
+      const p = ts.trim().split(':').map(Number);
+      return p.length === 3 ? p[0]*3600 + p[1]*60 + p[2] : (p.length === 2 ? p[0]*60 + p[1] : 0);
+    }
     function parseVTT(raw) {
-      const cues = [];
-      const blocks = raw.replace(/\r/g, '').split(/\n\n+/);
-      let prevText = '';
-      for (const b of blocks) {
+      const cues = []; let prevText = '';
+      for (const b of raw.replace(/\r/g, '').split(/\n\n+/)) {
         const lines = b.split('\n').filter(Boolean);
-        const timeLineIdx = lines.findIndex(l => l.includes('-->'));
-        if (timeLineIdx < 0) continue;
-        const [startStr, endStr] = lines[timeLineIdx].split('-->').map(s => s.trim().split(' ')[0]);
-        const text = lines.slice(timeLineIdx + 1)
-          .join(' ')
-          .replace(/<[^>]+>/g, '')
-          .replace(/&amp;/g, '&').replace(/&#39;/g, "'").replace(/&quot;/g, '"')
-          .replace(/\s+/g, ' ').trim();
+        const ti = lines.findIndex(l => l.includes('-->'));
+        if (ti < 0) continue;
+        const [s, e] = lines[ti].split('-->').map(x => x.trim().split(' ')[0]);
+        const text = lines.slice(ti + 1).join(' ').replace(/<[^>]+>/g, '')
+          .replace(/&amp;/g, '&').replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/\s+/g, ' ').trim();
         if (!text || text === prevText) continue;
         prevText = text;
-        cues.push({ start: parseVttTime(startStr), end: parseVttTime(endStr), text });
+        cues.push({ start: parseVttTime(s), end: parseVttTime(e), text });
       }
       return cues;
     }
-
     async function openCaptions() {
       if (!currentEp) return;
-      const overlay = document.getElementById('ccOverlay');
-      overlay.classList.add('open');
-      document.getElementById('ccTitle').textContent = currentEp.subtitle || currentEp.original_title;
+      document.getElementById('ccOverlay').classList.add('open');
+      document.getElementById('ccTitle').textContent = displayTrackLabel(currentEp);
       const box = document.getElementById('ccLines');
       if (!ccCues.length) {
         box.innerHTML = `<div class="empty">Loading live captions...</div>`;
         try {
           const res = await fetch(getVttUrl(currentEp));
-          if (!res.ok) throw new Error('No VTT');
+          if (!res.ok) throw new Error();
           ccCues = parseVTT(await res.text());
         } catch {
           box.innerHTML = `<div class="empty">No timestamped captions available for this episode yet.</div>`;
           return;
         }
       }
-      renderCCCues();
+      box.style.fontSize = `${ccFontSize}px`;
+      box.innerHTML = ccCues.map((c, i) => `<div class="cc-cue" id="cue-${i}" onclick="jumpCue(${c.start})"><span class="cc-time">${fmtTime(c.start)}</span>${esc(c.text)}</div>`).join('');
       highlightActiveCue(audio.currentTime || 0, true);
     }
-
-    function renderCCCues() {
-      const box = document.getElementById('ccLines');
-      box.style.fontSize = `${ccFontSize}px`;
-      box.innerHTML = ccCues.map((c, i) =>
-        `<div class="cc-cue" id="cue-${i}" onclick="jumpCue(${c.start})"><span class="cc-time">${fmtTime(c.start)}</span>${esc(c.text)}</div>`
-      ).join('');
-    }
-
     let lastActiveCueIdx = -1;
     function highlightActiveCue(t, forceScroll = false) {
       if (!ccCues.length) return;
-      let activeIdx = -1;
-      for (let i = 0; i < ccCues.length; i++) {
-        if (t >= ccCues[i].start) activeIdx = i;
-        else break;
-      }
-      if (activeIdx === lastActiveCueIdx && !forceScroll) return;
-      if (lastActiveCueIdx >= 0) {
-        document.getElementById(`cue-${lastActiveCueIdx}`)?.classList.remove('active');
-      }
-      lastActiveCueIdx = activeIdx;
-      if (activeIdx >= 0) {
-        const el = document.getElementById(`cue-${activeIdx}`);
-        if (el) {
-          el.classList.add('active');
-          el.scrollIntoView({ behavior: 'smooth', block: 'center' });
-        }
+      let idx = -1;
+      for (let i = 0; i < ccCues.length; i++) { if (t >= ccCues[i].start) idx = i; else break; }
+      if (idx === lastActiveCueIdx && !forceScroll) return;
+      if (lastActiveCueIdx >= 0) document.getElementById(`cue-${lastActiveCueIdx}`)?.classList.remove('active');
+      lastActiveCueIdx = idx;
+      if (idx >= 0) {
+        const el = document.getElementById(`cue-${idx}`);
+        if (el) { el.classList.add('active'); el.scrollIntoView({ behavior: 'smooth', block: 'center' }); }
       }
     }
-
-    function jumpCue(sec) {
-      audio.currentTime = sec;
-      if (audio.paused) audio.play().catch(() => {});
-    }
-
-    function adjustCCSize(delta) {
-      ccFontSize = Math.max(14, Math.min(36, ccFontSize + delta));
-      document.getElementById('ccLines').style.fontSize = `${ccFontSize}px`;
-    }
-
-    function closeCaptions() {
-      document.getElementById('ccOverlay').classList.remove('open');
-    }
+    function jumpCue(sec) { audio.currentTime = sec; if (audio.paused) audio.play().catch(() => {}); }
+    function adjustCCSize(d) { ccFontSize = Math.max(14, Math.min(36, ccFontSize + d)); document.getElementById('ccLines').style.fontSize = `${ccFontSize}px`; }
+    function closeCaptions() { document.getElementById('ccOverlay').classList.remove('open'); }
 
     init();
   </script>
