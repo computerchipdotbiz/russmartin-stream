@@ -1,7 +1,7 @@
 {
   "audio_base_url": "https://russmartin.stream/media",
-  "updated_at": "2026-12-24 20:40:02",
-  "count": 120,
+  "updated_at": "2026-12-24 21:54:33",
+  "count": 128,
   "episodes": [
     {
       "id": "owKudwX6x9A",
@@ -27,14 +27,21 @@
       "id": "w3Llm6uMNqo",
       "air_date": "2002-02-11",
       "original_title": "The Russ Martin Show 2002-02-11",
-      "title": "2002-02-11 — Full Off-Air Broadcast",
-      "subtitle": "Full Off-Air Broadcast",
-      "has_ai_notes": false,
-      "summary": "",
-      "topics": [],
+      "title": "2002-02-11 — Botched Diaper Sting, Boxing Ethics & Ron Jeremy",
+      "subtitle": "Botched Diaper Sting, Boxing Ethics & Ron Jeremy",
+      "has_ai_notes": true,
+      "summary": "Russ plays a celebratory voicemail from management before ripping the crew for failing to press record on a hidden-mic sting that nearly caught Jonathan Dodge agreeing to endorse adult incontinence diapers. He and Everett then debate where sports leagues should draw the line on athletes' off-field crimes, followed by candid talk on relationship burnout and weird dreams about exes. Before signing off, Jonathan Dodge reports on a five-alarm apartment fire and Russ vetoes having hedgehog of porn Ron Jeremy in the studio.",
+      "topics": [
+        "Adult Diapers",
+        "Jonathan Dodge",
+        "Sports Ethics",
+        "Dream Interpretation",
+        "Shadow Warriors",
+        "Ron Jeremy"
+      ],
       "filename": "The Russ Martin Show 2002 02 11 [w3Llm6uMNqo].mp3",
       "size_mb": 145.7,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "64ENVv_XphY",
@@ -80,14 +87,21 @@
       "id": "0GlVqBq1x2c",
       "air_date": "2002-02-15",
       "original_title": "The Russ Martin Show 2002-02-15",
-      "title": "2002-02-15 — Full Off-Air Broadcast",
-      "subtitle": "Full Off-Air Broadcast",
-      "has_ai_notes": false,
-      "summary": "",
-      "topics": [],
+      "title": "2002-02-15 — Funeral Wailing, 80s Trivia & Crooked Risers",
+      "subtitle": "Funeral Wailing, 80s Trivia & Crooked Risers",
+      "has_ai_notes": true,
+      "summary": "Returning to the studio in a foul mood after attending a funeral on a cold winter day, Russ and the crew recap Valerie passing out Kleenexes and someone wailing like an injured wolverine at the service. Everett Newton fields legal calls—including a protective-order question and a driver who got $20 from a cop—before the guys play a 1980s-themed round of trivia. Later, Russ rips into Bruce from the Superstore for cutting riser boards crooked himself and blaming it on an optical illusion.",
+      "topics": [
+        "Funeral",
+        "Everett Newton",
+        "Legal Advice",
+        "80s Trivia",
+        "Crooked Riser",
+        "Bruce at Superstore"
+      ],
       "filename": "The Russ Martin Show 2002 02 15 [0GlVqBq1x2c].mp3",
       "size_mb": 149.8,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "g6KNjGav_-s",
@@ -113,40 +127,61 @@
       "id": "pmqVDE_fVds",
       "air_date": "2002-02-22",
       "original_title": "The Russ Martin Show 2002-02-22",
-      "title": "2002-02-22 — Full Off-Air Broadcast",
-      "subtitle": "Full Off-Air Broadcast",
-      "has_ai_notes": false,
-      "summary": "",
-      "topics": [],
+      "title": "2002-02-22 — Domain Squatting, Eating Sea Monkeys & 9/11 Photos",
+      "subtitle": "Domain Squatting, Eating Sea Monkeys & 9/11 Photos",
+      "has_ai_notes": true,
+      "summary": "Russ opens by bragging about snagging .info domain names like KCBS.info before taking calls about JD dodging a dance floor and interviewing an Elvis-is-alive theorist. Things get weird when Eddie admits to sucking live Sea Monkeys out of an aquarium with a straw, sparking Russ's demand for listeners to bring him some. The mood turns serious when a guest brings in haunting, personal 9/11 photos from his NYC firefighter brother, before Russ ends the week planning to install ten Collin Creek Mall theater seats in his house.",
+      "topics": [
+        "Domain Squatting",
+        "Elvis Conspiracy",
+        "Sea Monkeys",
+        "9/11 Photos",
+        "FDNY",
+        "Collin Creek Mall"
+      ],
       "filename": "The Russ Martin Show 2002 02 22 [pmqVDE_fVds].mp3",
       "size_mb": 147.9,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "QDUYqnQs5K0",
       "air_date": "2002-02-25",
       "original_title": "The Russ Martin Show 2002-02-25",
-      "title": "2002-02-25 — Full Off-Air Broadcast",
-      "subtitle": "Full Off-Air Broadcast",
-      "has_ai_notes": false,
-      "summary": "",
-      "topics": [],
+      "title": "2002-02-25 — Wild Boar Stunt, Santa Phobia & Free Soda",
+      "subtitle": "Wild Boar Stunt, Santa Phobia & Free Soda",
+      "has_ai_notes": true,
+      "summary": "Battling a loud studio computer hum and severe sinus allergies, Russ debates whether a Florida radio stunt involving a wild boar should be judged on legality rather than taste. The crew laughs over an upcoming WWF Fear Factor special and a Maury Povich clip of Santas chasing a phobic guest, then plots a fake ketchup crime scene to prank Bruce on his Berber carpet. Later, Russ shamelessly begs Dr. Pepper and 7-Up for free products before diving into a bizarre caller discussion on DNA testing panties.",
+      "topics": [
+        "Wild Boar Stunt",
+        "Fear Factor",
+        "Maury Povich",
+        "Studio Pranks",
+        "Dr. Pepper",
+        "DNA Testing"
+      ],
       "filename": "The Russ Martin Show 2002 02 25 [QDUYqnQs5K0].mp3",
       "size_mb": 146.1,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "ulfDhRDqpOc",
       "air_date": "2002-02-27",
       "original_title": "The Russ Martin Show 2002-02-27",
-      "title": "2002-02-27 — Full Off-Air Broadcast",
-      "subtitle": "Full Off-Air Broadcast",
-      "has_ai_notes": false,
-      "summary": "",
-      "topics": [],
+      "title": "2002-02-27 — Blank Rundown, Rick James Interview & Grammy Picks",
+      "subtitle": "Blank Rundown, Rick James Interview & Grammy Picks",
+      "has_ai_notes": true,
+      "summary": "With nothing planned on the Wednesday rundown except the date, Russ and attorney Everett Newton debate negligent homicide charges and the 1977 Fair Debt Collection Practices Act. Things take a wild turn when the crew questions whether a bizarre phone interview—in which the guest claimed to be on all the drugs—was actually Rick James, before angling to book MC Hammer. In the final hour, Russ demands game-show buzzers for their new studio during a song-and-artist quiz and runs down his Grammy predictions.",
+      "topics": [
+        "Everett Newton",
+        "FDCPA",
+        "Rick James",
+        "Music Trivia",
+        "Grammy Awards",
+        "Studio Buzzers"
+      ],
       "filename": "The Russ Martin Show 2002 02 27 [ulfDhRDqpOc].mp3",
       "size_mb": 143.7,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "wyB6Ym6D4_w",
@@ -193,92 +228,141 @@
       "id": "e6WyKS6YMTQ",
       "air_date": "2002-11-04",
       "original_title": "The Russ Martin Show 2002-11-04",
-      "title": "2002-11-04 — Full Off-Air Broadcast",
-      "subtitle": "Full Off-Air Broadcast",
-      "has_ai_notes": false,
-      "summary": "",
-      "topics": [],
+      "title": "2002-11-04 — Generator Outage, Paraplane Flight & Underwear Bidding",
+      "subtitle": "Generator Outage, Paraplane Flight & Underwear Bidding",
+      "has_ai_notes": true,
+      "summary": "A studio power glitch leaves the backup generator stuck on and knocks out the broadcast delay, prompting Russ to test how fast Bob runs down the hall before recounting a nerve-wracking 6,800-foot paraplane flight over Allen, Texas. After failing to track down Katana, Russ sends a crew member out to negotiate with a studio visitor to take off and sign her underwear for $400. The broadcast wraps with JD Ryan covering Charlie's Angels: Full Throttle news, Jonathan Dodge's storm traffic updates, and remarks on Dan's rare absence ahead of his overnight show premiere.",
+      "topics": [
+        "Power Outage",
+        "Paraplane",
+        "Allen Texas",
+        "Underwear Auction",
+        "Charlie's Angels",
+        "Dan Lewis"
+      ],
       "filename": "The Russ Martin Show 11-04-2002 [e6WyKS6YMTQ].mp3",
       "size_mb": 142.9,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "ZPk2cSL2eS8",
       "air_date": "2002-11-05",
       "original_title": "The Russ Martin Show 2002-11-05",
-      "title": "2002-11-05 — Full Off-Air Broadcast",
-      "subtitle": "Full Off-Air Broadcast",
-      "has_ai_notes": false,
-      "summary": "",
-      "topics": [],
+      "title": "2002-11-05 — Election Picks, Observation-Window Prank & Potato Gun",
+      "subtitle": "Election Picks, Observation-Window Prank & Potato Gun",
+      "has_ai_notes": true,
+      "summary": "Opening a suspicious unscreened package, Russ reflects on how quickly post-anthrax mail protocols faded and quizzes the studio on their Texas midterm picks for Rick Perry, John Cornyn, and Greg Abbott. The crew celebrates Dan's upcoming 2 AM Dallas radio debut and plots to rattle a paranoid rival by parking Russ in a lawn chair outside his Las Colinas observation window. The broadcast closes with a puppy visitor outside, American Airlines Center ticket giveaways, and Eddie confessing he once shot passing cars in Garland with a PVC potato gun.",
+      "topics": [
+        "Dan Lewis",
+        "Texas Elections",
+        "Las Colinas",
+        "Police and Firefighters",
+        "Potato Gun",
+        "Garland"
+      ],
       "filename": "The Russ Martin Show 11-05-2002 [ZPk2cSL2eS8].mp3",
       "size_mb": 146.8,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "juGUKcJvJ5Y",
       "air_date": "2002-11-06",
       "original_title": "The Russ Martin Show 2002-11-06",
-      "title": "2002-11-06 — Full Off-Air Broadcast",
-      "subtitle": "Full Off-Air Broadcast",
-      "has_ai_notes": false,
-      "summary": "",
-      "topics": [],
+      "title": "2002-11-06 — Hubcap Shootings, Brain Surgery Update & CMA Picks",
+      "subtitle": "Hubcap Shootings, Brain Surgery Update & CMA Picks",
+      "has_ai_notes": true,
+      "summary": "Russ weighs in on a Channel 11 report about Texans shooting thieves over hubcaps and grand juries no-billing the cases, then gets sidetracked hunting down a Shania Twain CD while the crew keeps catching themselves saying Dan would have had it done. They check in with a Dallas Morning News writer recovering from brain surgery—discussing neural rewiring, relearning to walk, and a girlfriend who gets naked but refuses to go further—before reading a study on distracting TV news anchors. The episode wraps with the crew locking in their CMA Awards predictions.",
+      "topics": [
+        "Home Defense",
+        "Brain Surgery",
+        "Shania Twain",
+        "CMA Awards",
+        "Dan Lewis",
+        "TV News Survey"
+      ],
       "filename": "The Russ Martin Show 11-06-2002 [juGUKcJvJ5Y].mp3",
       "size_mb": 146.1,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "weRnde6hZGc",
       "air_date": "2002-11-07",
       "original_title": "The Russ Martin Show 2002-11-07",
-      "title": "2002-11-07 — Full Off-Air Broadcast",
-      "subtitle": "Full Off-Air Broadcast",
-      "has_ai_notes": false,
-      "summary": "",
-      "topics": [],
+      "title": "2002-11-07 — Birthday Trip Bill, Alexa Serenade & Elizabeth Feud",
+      "subtitle": "Birthday Trip Bill, Alexa Serenade & Elizabeth Feud",
+      "has_ai_notes": true,
+      "summary": "Russ fumes over station brass trying to bill him $1,050 for missing his own Mexico birthday trip while sick, despite the show generating millions in revenue. Knowing Channel 8's Alexa Conomos is tuned in, Russ recruits the crew to chime in on his raunchy parody love song dedicated to her. Later, an infuriated repeat caller named Elizabeth phones back twice to argue about hormone pills and call him little boy, ending in an off-delay shouting match.",
+      "topics": [
+        "Mexico Trip",
+        "Alexa Conomos",
+        "Parody Song",
+        "Elizabeth Caller",
+        "Mac Rowan",
+        "TXCN"
+      ],
       "filename": "The Russ Martin Show 11-07-2002 [weRnde6hZGc].mp3",
       "size_mb": 144.8,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "gx9WyfWSkgI",
       "air_date": "2002-11-08",
       "original_title": "The Russ Martin Show 2002-11-08",
-      "title": "2002-11-08 — Full Off-Air Broadcast",
-      "subtitle": "Full Off-Air Broadcast",
-      "has_ai_notes": false,
-      "summary": "",
-      "topics": [],
+      "title": "2002-11-08 — Spandex Caller Showdown & Alexa Conomos Serenade",
+      "subtitle": "Spandex Caller Showdown & Alexa Conomos Serenade",
+      "has_ai_notes": true,
+      "summary": "Russ and the crew recap an angry call from Elizabeth before fielding a live call from a black-spandex-clad woman from an Operation Kindness event who insists she is too hot for Russ to handle—until he tries to ditch her by sending her to Dave & Buster's. In between, the guys swap stories about girlfriends trying to bail out of moving cars on I-35 and take a bizarre call from a P-Slide representative. The show closes with Russ debuting a cheeky parody love song dedicated to Channel 8's Alexa Conomos.",
+      "topics": [
+        "Operation Kindness",
+        "Dave & Buster's",
+        "Alexa Conomos",
+        "Parody Song",
+        "Moving Car Stories",
+        "Angry Callers"
+      ],
       "filename": "The Russ Martin Show 11-08-2002 [gx9WyfWSkgI].mp3",
       "size_mb": 152.0,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "vw3CEdbhPcM",
       "air_date": "2002-11-11",
       "original_title": "The Russ Martin Show 2002-11-11",
-      "title": "2002-11-11 — Full Off-Air Broadcast",
-      "subtitle": "Full Off-Air Broadcast",
-      "has_ai_notes": false,
-      "summary": "",
-      "topics": [],
+      "title": "2002-11-11 — Free-Drink Scheme, Bipolar Caller & Eddie's Webcam",
+      "subtitle": "Free-Drink Scheme, Bipolar Caller & Eddie's Webcam",
+      "has_ai_notes": true,
+      "summary": "Russ shows off a clearance-rack glass bar he swapped into his office and reminisces about scoring Beatles and Kiss vinyl at a garage sale before mocking Trey and Eddie's scheme to let California tourists buy them drinks all night and sneak out the back. Later, a caller named Brenda defends bipolar folks while screaming obscenities into the delay, and longtime caller Ronnie phones in blatantly drunk begging for a job. At sign-off, Russ roasts Eddie over a horrifying 3:30 AM webcam video of Eddie in an orange pimp hat mooning the lens.",
+      "topics": [
+        "Garage Sale Vinyl",
+        "Bar Scheme",
+        "Bipolar Caller",
+        "Drunk Caller Ronnie",
+        "Eddie Boyd Webcam",
+        "Office Bar"
+      ],
       "filename": "The Russ Martin Show 11-11-2002 [vw3CEdbhPcM].mp3",
       "size_mb": 150.1,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "totoZWoa0ZQ",
       "air_date": "2002-11-12",
       "original_title": "The Russ Martin Show 2002-11-12",
-      "title": "2002-11-12 — Full Off-Air Broadcast",
-      "subtitle": "Full Off-Air Broadcast",
-      "has_ai_notes": false,
-      "summary": "",
-      "topics": [],
+      "title": "2002-11-12 — Slow Drivers, Men's Club Dancers & Mayor Miller",
+      "subtitle": "Slow Drivers, Men's Club Dancers & Mayor Miller",
+      "has_ai_notes": true,
+      "summary": "Stuck behind a 24-mph Buick Regal on Mockingbird Lane, Russ calls for mandatory driving retests every five years starting at age 60 before roasting Trey for letting women buy him ten drinks while his mom called past midnight looking for him. To kick off birthday week for an embarrassed JD Ryan, Russ brings in dancers from The Men's Club to work him over live in the studio. Later, the guys laugh over fake rundown guests like Wayland and Madame and taunt Dallas Mayor Laura Miller about wanting her underwear.",
+      "topics": [
+        "Senior Drivers",
+        "JD Ryan Birthday",
+        "The Men's Club",
+        "Laura Miller",
+        "Trey's Night Out",
+        "Cowboys Dance Hall"
+      ],
       "filename": "The Russ Martin Show 11-12-2002 [totoZWoa0ZQ].mp3",
       "size_mb": 148.8,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "LzSU_NzrddA",
@@ -291,7 +375,7 @@
       "topics": [],
       "filename": "The Russ Martin Show 11-13-2002 [LzSU_NzrddA].mp3",
       "size_mb": 155.9,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "t7YEp4eXO78",
@@ -325,7 +409,7 @@
       "topics": [],
       "filename": "The Russ Martin Show 11-15-2002 [91NAN7lk1IM].mp3",
       "size_mb": 150.4,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "k6WBulhWAmw",
@@ -338,7 +422,7 @@
       "topics": [],
       "filename": "The Russ Martin Show 11-18-2002 [k6WBulhWAmw].mp3",
       "size_mb": 158.4,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "1TgQtWGUfVY",
@@ -351,7 +435,7 @@
       "topics": [],
       "filename": "The Russ Martin Show 11-19-2002 [1TgQtWGUfVY].mp3",
       "size_mb": 152.0,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "N6y1ew--Xeo",
@@ -769,6 +853,106 @@
       "filename": "The Russ Martin Show 10-06-2003 [Nkqy5woT2Z8].mp3",
       "size_mb": 166.3,
       "has_vtt": false
+    },
+    {
+      "id": "jHf1PntSWCo",
+      "air_date": "2003-10-07",
+      "original_title": "The Russ Martin Show 2003-10-07",
+      "title": "2003-10-07 — FCC Indecency Rules, Girlfriend Types & Limo Intercom",
+      "subtitle": "FCC Indecency Rules, Girlfriend Types & Limo Intercom",
+      "has_ai_notes": true,
+      "summary": "Russ brushes off an email begging for votes in a kids' bubble-wrap corn-on-the-cob costume contest, then breaks down an FCC indecency document and how watchdog groups manufacture complaints while dodging the First Amendment. JD Ryan covers the Colleyville La Plaza spa money-laundering trial, the redesigned $20 bill, and Emmitt Smith's fractured shoulder blade. Between whiskey pours, the guys also rank girlfriend archetypes like 'The Princess' and 'The Weeper,' and Russ confronts George from Ultimate Limousines for listening in on the back-seat intercom.",
+      "topics": [
+        "FCC",
+        "First Amendment",
+        "Dating Advice",
+        "Emmitt Smith",
+        "Ultimate Limousines",
+        "JD Ryan"
+      ],
+      "filename": "The Russ Martin Show 10-07-2003 [jHf1PntSWCo].mp3",
+      "size_mb": 151.4,
+      "has_vtt": true
+    },
+    {
+      "id": "GbzcS_ZSFog",
+      "air_date": "2003-10-13",
+      "original_title": "The Russ Martin Show 2003-10-13",
+      "title": "2003-10-13 — Harley Weekend, Sweat Surgery & Planet X",
+      "subtitle": "Harley Weekend, Sweat Surgery & Planet X",
+      "has_ai_notes": true,
+      "summary": "Russ and the crew recap a weekend of haunted houses and a packed crowd at the Corinth Harley shop before pivoting to painkiller scandals and Courteney Cox's 20/20 interview. Later, Russ weighs undergoing nerve-cutting surgery for his heavy sweating against quitting alcohol or caffeine, and JD Ryan's newscast covers Tex Schramm entering the Cowboys Ring of Honor and the Garland federal court battle over the Planet X adult superstore. The show wraps up with Russ doling out Ultimate Limousines seats and VIP tickets for Loverboy—including a spot for Benjamin Dover's new girlfriend.",
+      "topics": [
+        "Harley-Davidson",
+        "Sweating Surgery",
+        "Tex Schramm",
+        "Planet X",
+        "Loverboy",
+        "JD Ryan"
+      ],
+      "filename": "The Russ Martin Show 10-13-2003 [GbzcS_ZSFog].mp3",
+      "size_mb": 157.2,
+      "has_vtt": true
+    },
+    {
+      "id": "cIsjaZsGeic",
+      "air_date": "2003-10-14",
+      "original_title": "The Russ Martin Show 2003-10-14",
+      "title": "2003-10-14 — Valerie Blowups, Atkins Diet & Eddie's Tattoos",
+      "subtitle": "Valerie Blowups, Atkins Diet & Eddie's Tattoos",
+      "has_ai_notes": true,
+      "summary": "Russ kicks off the show buzzing about Valerie's explosive phone tirade and wondering how mild-mannered Gavin will survive her first blowup in person. Later, the guys dissect Vivica A. Fox making 50 Cent tone down his backup dancers, rib Benjamin Dover for uprooting from Fort Worth to Dallas for a girlfriend, and roast a 300-pound JD Ryan over quitting the Atkins diet. The crew also breaks down a tattoo survey—prompting Eddie Boyd to reveal his 13 tattoos, including an unfinished cover-up—before Russ tees off on someone trying to get into the building at the close.",
+      "topics": [
+        "JD Ryan",
+        "Atkins Diet",
+        "Eddie Boyd",
+        "Tattoos",
+        "Vivica A. Fox",
+        "Gavin Harris"
+      ],
+      "filename": "The Russ Martin Show 10-14-2003 [cIsjaZsGeic].mp3",
+      "size_mb": 152.9,
+      "has_vtt": true
+    },
+    {
+      "id": "WTW6RO-rE5k",
+      "air_date": "2003-10-15",
+      "original_title": "The Russ Martin Show 2003-10-15",
+      "title": "2003-10-15 — TP'ing Mark Cuban, Stadium Suites & Locked-In Nightmare",
+      "subtitle": "TP'ing Mark Cuban, Stadium Suites & Locked-In Nightmare",
+      "has_ai_notes": true,
+      "summary": "Russ and the crew relive their late-night mission to toilet-paper Mark Cuban's house, playing camcorder audio of the getaway in the 'Mystery Machine' after a man with a flashlight chased them off. Later, Russ explains why watching football on his couch beats a luxury stadium suite, imagines his worst nightmare of waking up paralyzed on an operating table, and gives Eddie a 1963 Andy Griffith TV Guide to pass along to Bromley. The guys also field questions about an upcoming date-auction prize and prep an on-air lie-detector test.",
+      "topics": [
+        "Mark Cuban",
+        "Pranks",
+        "Dallas Cowboys",
+        "Surgery Horror",
+        "Lie Detector",
+        "Eddie Boyd"
+      ],
+      "filename": "The Russ Martin Show 10-15-2003 [WTW6RO-rE5k].mp3",
+      "size_mb": 150.2,
+      "has_vtt": true
+    },
+    {
+      "id": "drrOSvw0oUA",
+      "air_date": "2003-10-22",
+      "original_title": "The Russ Martin Show 2003-10-22",
+      "title": "2003-10-22 — Batmobile Halon Systems, Slogan Wheel & Pranks",
+      "subtitle": "Batmobile Halon Systems, Slogan Wheel & Pranks",
+      "has_ai_notes": true,
+      "summary": "Russ pitches spinning a wheel to change Live 105.3's slogan every week and checks on the hate mail Gavin has been getting. He also details installing $700 Halon fire-suppression systems in his Batmobiles, blasts the sales staff over a sloppy 25-minute pitch using a plain green folder, and trades parenting jabs with Dan. Later, callers ask how the crew avoids getting arrested for firing off illegal fireworks and TP'ing celebrity houses, and Russ grills JD over whether he'd stay with a cheating girlfriend.",
+      "topics": [
+        "Batmobile",
+        "Live 105.3",
+        "Sales Rant",
+        "Pranks",
+        "Gavin Harris",
+        "Parenting"
+      ],
+      "filename": "The Russ Martin Show 10-22-2003 [drrOSvw0oUA].mp3",
+      "size_mb": 160.4,
+      "has_vtt": true
     },
     {
       "id": "SH2NWrWgdj4",
@@ -1823,6 +2007,67 @@
       "filename": "The Russ Martin Show 10-06-2006 [Sp8o2_ZU9Fk].mp3",
       "size_mb": 238.3,
       "has_vtt": false
+    },
+    {
+      "id": "YsrVJ8W4GD4",
+      "air_date": "2007-02-01",
+      "original_title": "The Russ Martin Show 2007-02-01",
+      "title": "2007-02-01 — Gavin's Guitar Claim, Moon Hoax & Louie Louie",
+      "subtitle": "Gavin's Guitar Claim, Moon Hoax & Louie Louie",
+      "has_ai_notes": true,
+      "summary": "Russ and the crew debate climate-change ice-age theories, swap Super Bowl myths versus facts—including seven million workers calling in sick Monday—and speculate on Van Halen's Rock and Roll Hall of Fame odds. Along the way, they revisit Indiana's 1964 attempt to ban 'Louie Louie,' argue over viral audio hoaxes and whether the Moon landing was faked, and tease Dan over taking his 18-year-old son Jeffrey to a Saturday church service before the big game. At the end, Gavin tries to lay claim to a discontinued B.B. King-autographed Lucille guitar, only for Russ to remind him he set an auction reserve and paid for it himself.",
+      "topics": [
+        "B.B. King Guitar",
+        "Gavin Harris",
+        "Super Bowl",
+        "Moon Landing",
+        "Louie Louie",
+        "Van Halen"
+      ],
+      "filename": "The Russ Martin Show 02-01-2007 [YsrVJ8W4GD4].mp3",
+      "size_mb": 232.8,
+      "has_vtt": true
+    },
+    {
+      "id": "fPF7vYPFP_U",
+      "air_date": "2007-02-05",
+      "original_title": "The Russ Martin Show 2007-02-05",
+      "title": "2007-02-05 — Perry Vaccine Order, Implant Factory & Throat Phone",
+      "subtitle": "Perry Vaccine Order, Implant Factory & Throat Phone",
+      "has_ai_notes": true,
+      "summary": "On the Monday after the Super Bowl, Russ and the crew question Texas Governor Rick Perry bypassing the legislature with an executive order for Merck's vaccine, roast Pugs over supposedly turning down Super Bowl tickets to go to Chicago, and joke about reporting a coworker's bookie to the FTC. Later, they interview a local reporter about touring a Dallas breast-implant manufacturer, debate a jury convicting a man of shoving a cell phone down a woman's throat without an attempted-murder charge, and check with Gavin on finalizing Loverboy's upcoming Gillie's show.",
+      "topics": [
+        "Rick Perry",
+        "Super Bowl",
+        "Breast Implants",
+        "True Crime",
+        "Loverboy",
+        "Gavin Harris",
+        "Politics"
+      ],
+      "filename": "The Russ Martin Show 2-5-2007 [fPF7vYPFP_U].mp3",
+      "size_mb": 248.1,
+      "has_vtt": true
+    },
+    {
+      "id": "UurlPNn-Pmw",
+      "air_date": "2007-02-14",
+      "original_title": "The Russ Martin Show 2007-02-14",
+      "title": "2007-02-14 — Chris Hansen Interview & Murphy Predator Sting",
+      "subtitle": "Chris Hansen Interview & Murphy Predator Sting",
+      "has_ai_notes": true,
+      "summary": "On this Valentine's Day broadcast, To Catch a Predator host Chris Hansen joins Russ to explain how NBC airs unblurred suspect faces under news exemptions and jokes about reading explicit chat logs on television. The crew then plays and riffs on dramatic audio from the Murphy, Texas sting operation targeting 52-year-old Randall Wolford. Later, Russ boasts about the show's signature live play-by-play coverage of televised police chases before signing off on Live 105.3 Free FM.",
+      "topics": [
+        "Chris Hansen",
+        "To Catch a Predator",
+        "Murphy Texas",
+        "Valentine's Day",
+        "Live 105.3",
+        "Police Chases"
+      ],
+      "filename": "The Russ Martin Show 2-14-2007 [UurlPNn-Pmw].mp3",
+      "size_mb": 251.0,
+      "has_vtt": true
     }
   ]
 }
