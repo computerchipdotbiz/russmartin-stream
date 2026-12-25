@@ -988,8 +988,7 @@
     }
 
     function displayTrackLabel(ep) {
-      const sub = ep.subtitle ? `${ep.air_date ? ep.air_date + ' — ' : ''}${ep.subtitle}` : (ep.original_title || ep.title);
-      return sub;
+      return ep.title || (ep.air_date ? `${ep.air_date} — ${ep.subtitle || 'Full Off-Air Broadcast'}` : (ep.original_title || ep.id));
     }
 
     // Animated Winamp Spectrum Analyzer
