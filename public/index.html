@@ -642,6 +642,64 @@
     .empty { text-align: center; padding: 36px 16px; color: var(--muted); }
     .load-more-wrap { text-align: center; margin-top: 16px; }
 
+    /* Hover Side Popout Summary Card */
+    .hover-popout {
+      position: fixed;
+      z-index: 90;
+      width: 320px;
+      max-width: calc(100vw - 24px);
+      background: var(--card);
+      border: 2px solid var(--accent);
+      border-radius: 11px;
+      padding: 13px 15px;
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.65);
+      pointer-events: none;
+      opacity: 0;
+      transform: translateY(4px);
+      transition: opacity 0.14s ease, transform 0.14s ease;
+    }
+    .hover-popout.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .hp-date {
+      font-family: ui-monospace, Consolas, monospace;
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 4px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .hp-title {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 6px;
+      line-height: 1.3;
+    }
+    .hp-summary {
+      font-size: 0.8rem;
+      color: var(--text);
+      opacity: 0.9;
+      line-height: 1.48;
+      margin-bottom: 8px;
+    }
+    .hp-topics {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+    }
+    .hp-tag {
+      font-size: 0.7rem;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: var(--chassis-dark);
+      border: 1px solid var(--chassis-border);
+      color: var(--muted);
+    }
+
     @media (max-width: 560px) {
       .wa-lcd-grid { grid-template-columns: 1fr; }
       .wa-clock { font-size: 1.3rem; }
@@ -788,6 +846,9 @@
   </div>
 
   <audio id="audioEl" preload="metadata" crossorigin="anonymous"></audio>
+
+  <!-- Floating Hover Summary Popout -->
+  <div id="hoverPopout" class="hover-popout"></div>
 
   <!-- Fullscreen Black-Screen Captions Overlay -->
   <div id="ccOverlay" class="cc-overlay">
@@ -1035,13 +1096,65 @@
         const p = progressMap[ep.id];
         const statusMark = p?.completed ? '✓ ' : (p?.time > 15 ? '◔ ' : '');
         const cc = ep.has_vtt ? '[CC] ' : '';
+        const notesIcon = ep.summary ? '📝 ' : '';
         return `
-          <div class="wa-track ${isCur ? 'active' : ''}" onclick="playEpisode('${ep.id}')">
-            <span class="wa-track-name">${idx + 1}. ${statusMark}${esc(displayTrackLabel(ep))}</span>
+          <div class="wa-track ${isCur ? 'active' : ''}"
+               onclick="playEpisode('${ep.id}')"
+               onmouseenter="showTrackPopout('${ep.id}', this)"
+               onmouseleave="hideTrackPopout()">
+            <span class="wa-track-name">${idx + 1}. ${statusMark}${notesIcon}${esc(displayTrackLabel(ep))}</span>
             <span class="wa-track-meta">${cc}${ep.size_mb ? ep.size_mb + ' MB' : ''}</span>
           </div>
         `;
       }).join('');
+    }
+
+    function showTrackPopout(id, rowEl) {
+      if (window.matchMedia('(hover: none)').matches) return;
+      const ep = episodes.find(e => e.id === id);
+      if (!ep) return;
+      const pop = document.getElementById('hoverPopout');
+      const topicsHtml = (ep.topics && ep.topics.length)
+        ? `<div class="hp-topics">${ep.topics.map(t => `<span class="hp-tag">#${esc(t)}</span>`).join('')}</div>`
+        : '';
+      const summaryHtml = ep.summary
+        ? `<div class="hp-summary">${esc(ep.summary)}</div>`
+        : `<div class="hp-summary" style="color:var(--muted); font-style:italic;">Original off-air broadcast recording (${ep.size_mb || '?'} MB). AI show notes pending transcript analysis.</div>`;
+      pop.innerHTML = `
+        <div class="hp-date">
+          <span>${esc(ep.air_date || 'Archive Broadcast')}</span>
+          <span>${ep.has_vtt ? 'CC Ready' : (ep.size_mb ? ep.size_mb + ' MB' : '')}</span>
+        </div>
+        <div class="hp-title">${esc(ep.subtitle || ep.original_title || ep.title)}</div>
+        ${summaryHtml}
+        ${topicsHtml}
+      `;
+
+      const rowRect = rowEl.getBoundingClientRect();
+      const plRect = document.getElementById('waPlaylist').getBoundingClientRect();
+      const popW = 320;
+      const margin = 14;
+      let left = plRect.right + margin;
+      if (left + popW > window.innerWidth - 10) {
+        left = plRect.left - popW - margin;
+      }
+      if (left < 10) {
+        left = Math.max(10, Math.min(window.innerWidth - popW - 10, rowRect.left + 20));
+      }
+      pop.style.left = `${left}px`;
+      pop.style.top = '0px';
+      pop.classList.add('show');
+
+      const popH = pop.offsetHeight || 160;
+      let top = rowRect.top - 10;
+      if (top + popH > window.innerHeight - 12) {
+        top = Math.max(12, window.innerHeight - popH - 12);
+      }
+      pop.style.top = `${Math.max(12, top)}px`;
+    }
+
+    function hideTrackPopout() {
+      document.getElementById('hoverPopout').classList.remove('show');
     }
 
     // ========= DEEP DIVE RENDER =========
