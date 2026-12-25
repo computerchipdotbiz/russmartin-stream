@@ -17,8 +17,12 @@ self.addEventListener('activate', (e) => {
 
 self.addEventListener('fetch', (e) => {
   const url = new URL(e.request.url);
-  // Never intercept cross-origin audio streams or catalog.json (always fresh)
-  if (url.origin !== self.location.origin || url.pathname.endsWith('/catalog.json')) {
+  // Never intercept cross-origin audio streams, API sync calls, or catalog.json
+  if (
+    url.origin !== self.location.origin ||
+    url.pathname.startsWith('/api/') ||
+    url.pathname.endsWith('/catalog.json')
+  ) {
     return;
   }
   e.respondWith(

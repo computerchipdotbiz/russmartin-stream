@@ -433,6 +433,137 @@
       opacity: 0.85;
     }
 
+    /* Car Mode Fullscreen Overlay */
+    .car-overlay {
+      position: fixed;
+      inset: 0;
+      background: #000000;
+      z-index: 110;
+      display: none;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 20px 18px calc(24px + env(safe-area-inset-bottom));
+    }
+    .car-overlay.open { display: flex; }
+    .car-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .car-info {
+      text-align: center;
+      padding: 12px 6px;
+    }
+    .car-date {
+      font-size: 1.05rem;
+      font-family: ui-monospace, Consolas, monospace;
+      color: var(--accent-2);
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+    .car-title {
+      font-size: 1.55rem;
+      font-weight: 800;
+      line-height: 1.25;
+      color: #ffffff;
+      margin-bottom: 10px;
+    }
+    .car-time {
+      font-size: 1.15rem;
+      font-family: ui-monospace, Consolas, monospace;
+      color: #9ca3af;
+    }
+    .car-controls {
+      display: grid;
+      grid-template-columns: 1fr 1.35fr 1fr;
+      gap: 14px;
+      max-width: 640px;
+      width: 100%;
+      margin: 0 auto;
+    }
+    .car-btn {
+      min-height: 96px;
+      font-size: 1.35rem;
+      font-weight: 800;
+      border-radius: 18px;
+      background: #181c26;
+      border: 2px solid #2d3748;
+      color: #ffffff;
+    }
+    .car-btn-play {
+      min-height: 116px;
+      font-size: 1.8rem;
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #090b10;
+    }
+    .car-row2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      max-width: 640px;
+      width: 100%;
+      margin: 14px auto 0;
+    }
+    .car-btn-sm {
+      min-height: 68px;
+      font-size: 1.05rem;
+      font-weight: 700;
+      border-radius: 14px;
+      background: #121620;
+      border: 1px solid #2d3748;
+      color: #e5e7eb;
+    }
+
+    /* Sync Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.72);
+      backdrop-filter: blur(4px);
+      z-index: 120;
+      display: none;
+      place-items: center;
+      padding: 16px;
+    }
+    .modal-backdrop.open { display: grid; }
+    .modal-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+      max-width: 420px;
+      width: 100%;
+    }
+    .modal-card h3 { margin: 0 0 8px; font-size: 1.05rem; }
+    .modal-card p { margin: 0 0 14px; font-size: 0.84rem; color: var(--muted); line-height: 1.45; }
+    .sync-input-row {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .sync-input-row input {
+      flex: 1;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 10px 12px;
+      border-radius: 9px;
+      font: inherit;
+      font-family: ui-monospace, Consolas, monospace;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+    .sync-badge {
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--success);
+      margin-right: 5px;
+    }
+
     .empty {
       text-align: center;
       padding: 48px 16px;
@@ -461,8 +592,10 @@
         </div>
       </div>
       <div class="top-actions">
-        <button onclick="playRandom()">🎲 Random Show</button>
-        <button id="installBtn" style="display:none;" class="btn-accent" onclick="installPWA()">📲 Install App</button>
+        <button id="syncBtn" onclick="openSyncModal()">☁️ Sync Devices</button>
+        <button onclick="openCarMode()">🚗 Car Mode</button>
+        <button onclick="playRandom()">🎲 Random</button>
+        <button id="installBtn" style="display:none;" class="btn-accent" onclick="installPWA()">📲 Install</button>
       </div>
     </header>
 
@@ -514,6 +647,7 @@
           <button id="speedBtn" onclick="cycleSpeed()" title="Playback Speed">1.0x</button>
           <button id="sleepBtn" onclick="cycleSleep()" title="Sleep Timer">💤</button>
           <button id="ccBtn" onclick="openCaptions()" title="Live Black-Screen Captions">CC</button>
+          <button onclick="openCarMode()" title="Car Mode">🚗</button>
         </div>
       </div>
       <div class="scrub-row">
@@ -541,8 +675,51 @@
     <div id="ccLines" class="cc-lines"></div>
   </div>
 
+  <!-- Car Mode Overlay -->
+  <div id="carOverlay" class="car-overlay">
+    <div class="car-top">
+      <span class="onair-pill">🚗 CAR MODE</span>
+      <button onclick="closeCarMode()" style="padding:10px 18px; font-size:1rem;">✕ Exit</button>
+    </div>
+    <div class="car-info">
+      <div id="carDate" class="car-date">The Russ Martin Show</div>
+      <div id="carTitle" class="car-title">Pick an episode to start</div>
+      <div id="carTime" class="car-time">0:00 / 0:00</div>
+    </div>
+    <div>
+      <div class="car-controls">
+        <button class="car-btn" onclick="skip(-15)">⏪ 15s</button>
+        <button id="carPlayBtn" class="car-btn car-btn-play" onclick="togglePlay()">▶</button>
+        <button class="car-btn" onclick="skip(30)">30s ⏩</button>
+      </div>
+      <div class="car-row2">
+        <button class="car-btn-sm" onclick="playAdjacent(-1)">⏮ Prev Show</button>
+        <button class="car-btn-sm" onclick="playAdjacent(1)">Next Show ⏭</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Device Sync Modal -->
+  <div id="syncModal" class="modal-backdrop" onclick="if(event.target===this) closeSyncModal()">
+    <div class="modal-card">
+      <h3>☁️ Cross-Device Sync</h3>
+      <p>Enter any short Sync Code (like <strong>CHIP</strong> or a random code) on your phone, car, and laptop. Your exact playback position and played shows sync automatically—no password needed.</p>
+      <div class="sync-input-row">
+        <input id="syncCodeInput" type="text" maxlength="24" placeholder="e.g. CHIP" />
+        <button onclick="generateSyncCode()">Random</button>
+      </div>
+      <div id="syncStatusMsg" style="font-size:0.8rem; color:var(--muted); margin-bottom:14px;"></div>
+      <div style="display:flex; gap:8px; justify-content:flex-end;">
+        <button class="btn-ghost" onclick="disconnectSync()">Disconnect</button>
+        <button onclick="closeSyncModal()">Cancel</button>
+        <button class="btn-accent" onclick="connectSync()">Save &amp; Sync</button>
+      </div>
+    </div>
+  </div>
+
   <script>
     const STORAGE_KEY = 'rms_player_progress_v1';
+    const SYNC_CODE_KEY = 'rms_sync_code_v1';
     const SPEEDS = [1.0, 1.25, 1.5, 1.75, 2.0];
     const SLEEP_OPTS = [0, 15, 30, 60];
 
@@ -559,6 +736,9 @@
     let ccCues = [];
     let ccFontSize = 20;
     let deferredPrompt = null;
+    let syncCode = localStorage.getItem(SYNC_CODE_KEY) || '';
+    let lastCloudPushTs = 0;
+    let wakeLock = null;
 
     const audio = document.getElementById('audioEl');
     let progressMap = {};
@@ -603,6 +783,10 @@
         document.getElementById('headerStats').textContent =
           `${episodes.length} episodes • ${withNotes} with AI show notes`;
         buildYearPills();
+        updateSyncButton();
+        if (syncCode) {
+          await pullFromCloud(syncCode);
+        }
         renderContinue();
         resetAndRender();
       } catch (err) {
@@ -854,14 +1038,163 @@
       navigator.mediaSession.setActionHandler('pause', () => audio.pause());
       navigator.mediaSession.setActionHandler('seekbackward', () => skip(-15));
       navigator.mediaSession.setActionHandler('seekforward', () => skip(30));
+      navigator.mediaSession.setActionHandler('previoustrack', () => playAdjacent(-1));
+      navigator.mediaSession.setActionHandler('nexttrack', () => playAdjacent(1));
+    }
+
+    function playAdjacent(delta) {
+      const list = filteredEpisodes.length ? filteredEpisodes : episodes;
+      if (!list.length) return;
+      if (!currentEp) {
+        playEpisode(list[0].id);
+        return;
+      }
+      const idx = list.findIndex(e => e.id === currentEp.id);
+      const nextIdx = idx + delta;
+      if (nextIdx >= 0 && nextIdx < list.length) {
+        playEpisode(list[nextIdx].id);
+      }
+    }
+
+    function updateCarUI() {
+      if (!currentEp) return;
+      document.getElementById('carDate').textContent = currentEp.air_date || 'The Russ Martin Show';
+      document.getElementById('carTitle').textContent = currentEp.subtitle || currentEp.original_title;
+      document.getElementById('carPlayBtn').textContent = audio.paused ? '▶' : '❚❚';
+      document.getElementById('carTime').textContent = `${fmtTime(audio.currentTime || 0)} / ${fmtTime(audio.duration || 0)}`;
+    }
+
+    async function openCarMode() {
+      if (!currentEp && episodes.length) {
+        const recent = episodes
+          .filter(e => progressMap[e.id]?.time > 15 && !progressMap[e.id]?.completed)
+          .sort((a, b) => (progressMap[b.id].updated || 0) - (progressMap[a.id].updated || 0))[0];
+        if (recent) playEpisode(recent.id);
+      }
+      updateCarUI();
+      document.getElementById('carOverlay').classList.add('open');
+      try {
+        if ('wakeLock' in navigator) wakeLock = await navigator.wakeLock.request('screen');
+      } catch {}
+    }
+
+    function closeCarMode() {
+      document.getElementById('carOverlay').classList.remove('open');
+      if (wakeLock) { wakeLock.release().catch(() => {}); wakeLock = null; }
+    }
+
+    // Cross-device Sync (Cloudflare KV)
+    function updateSyncButton() {
+      const btn = document.getElementById('syncBtn');
+      if (syncCode) {
+        btn.innerHTML = `<span class="sync-badge"></span>Sync: ${esc(syncCode)}`;
+      } else {
+        btn.textContent = '☁️ Sync Devices';
+      }
+    }
+
+    function openSyncModal() {
+      document.getElementById('syncCodeInput').value = syncCode || '';
+      document.getElementById('syncStatusMsg').textContent = syncCode
+        ? `Connected as ${syncCode}. Progress syncs automatically across devices.`
+        : 'Not connected yet. Pick any short code (3+ letters/numbers).';
+      document.getElementById('syncModal').classList.add('open');
+    }
+
+    function closeSyncModal() {
+      document.getElementById('syncModal').classList.remove('open');
+    }
+
+    function generateSyncCode() {
+      const chars = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+      let out = 'RMS-';
+      for (let i = 0; i < 4; i++) out += chars[Math.floor(Math.random() * chars.length)];
+      document.getElementById('syncCodeInput').value = out;
+    }
+
+    async function pullFromCloud(code) {
+      if (!code) return;
+      try {
+        const res = await fetch(`/api/sync/${encodeURIComponent(code)}`);
+        if (!res.ok) return;
+        const data = await res.json();
+        const remote = data.progress || {};
+        let changed = false;
+        for (const [id, entry] of Object.entries(remote)) {
+          const local = progressMap[id];
+          if (!local || (entry.updated || 0) > (local.updated || 0)) {
+            progressMap[id] = entry;
+            changed = true;
+          }
+        }
+        if (changed) saveProgressMap();
+        if (typeof data.speedIdx === 'number' && data.speedIdx >= 0 && data.speedIdx < SPEEDS.length) {
+          speedIdx = data.speedIdx;
+          audio.playbackRate = SPEEDS[speedIdx];
+          document.getElementById('speedBtn').textContent = `${SPEEDS[speedIdx].toFixed(2).replace(/\.00$/, '.0')}x`;
+        }
+      } catch {}
+    }
+
+    async function pushToCloud(force = false) {
+      if (!syncCode) return;
+      if (!force && Date.now() - lastCloudPushTs < 10000) return;
+      lastCloudPushTs = Date.now();
+      try {
+        await fetch(`/api/sync/${encodeURIComponent(syncCode)}`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            progress: progressMap,
+            lastEpisodeId: currentEp ? currentEp.id : null,
+            speedIdx,
+          })
+        });
+      } catch {}
+    }
+
+    async function connectSync() {
+      const raw = (document.getElementById('syncCodeInput').value || '').trim().toUpperCase().replace(/[^A-Z0-9_-]/g, '');
+      if (raw.length < 3) {
+        document.getElementById('syncStatusMsg').textContent = 'Enter at least 3 letters or numbers.';
+        return;
+      }
+      syncCode = raw;
+      localStorage.setItem(SYNC_CODE_KEY, syncCode);
+      updateSyncButton();
+      document.getElementById('syncStatusMsg').textContent = 'Syncing...';
+      await pullFromCloud(syncCode);
+      await pushToCloud(true);
+      renderContinue();
+      renderList();
+      closeSyncModal();
+    }
+
+    function disconnectSync() {
+      syncCode = '';
+      localStorage.removeItem(SYNC_CODE_KEY);
+      updateSyncButton();
+      closeSyncModal();
     }
 
     audio.addEventListener('play', () => {
       document.getElementById('playPauseBtn').textContent = '❚❚ Pause';
+      updateCarUI();
       renderList();
     });
     audio.addEventListener('pause', () => {
       document.getElementById('playPauseBtn').textContent = '▶ Play';
+      updateCarUI();
+      if (currentEp) {
+        progressMap[currentEp.id] = {
+          time: audio.currentTime || 0,
+          duration: audio.duration || 0,
+          completed: audio.duration > 0 && audio.currentTime >= audio.duration - 30,
+          updated: Date.now()
+        };
+        saveProgressMap();
+        pushToCloud(true);
+      }
       renderList();
       renderContinue();
     });
@@ -892,6 +1225,10 @@
           updated: Date.now()
         };
         saveProgressMap();
+        pushToCloud(false);
+      }
+      if (document.getElementById('carOverlay').classList.contains('open')) {
+        updateCarUI();
       }
       if (document.getElementById('ccOverlay').classList.contains('open')) {
         highlightActiveCue(cur);

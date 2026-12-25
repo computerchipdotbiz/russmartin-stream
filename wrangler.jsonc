@@ -1,10 +1,18 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "russmartin-stream",
+  "main": "src/index.js",
   "compatibility_date": "2026-12-24",
   "assets": {
-    "directory": "./public"
+    "directory": "./public",
+    "binding": "ASSETS"
   },
+  "kv_namespaces": [
+    {
+      "binding": "RMS_SYNC",
+      "id": "c86189fda5e44a9d8b03938e80f40b81"
+    }
+  ],
   "routes": [
     { "pattern": "russmartin.stream", "custom_domain": true },
     { "pattern": "www.russmartin.stream", "custom_domain": true }
