@@ -1,7 +1,7 @@
 {
   "audio_base_url": "https://russmartin.stream/media",
-  "updated_at": "2026-12-24 22:13:15",
-  "count": 132,
+  "updated_at": "2026-12-24 22:59:10",
+  "count": 141,
   "episodes": [
     {
       "id": "owKudwX6x9A",
@@ -490,11 +490,19 @@
       "id": "nkuCc1N9OdQ",
       "air_date": "2002-11-21",
       "original_title": "The Russ Martin Show 2002-11-21",
-      "title": "2002-11-21 — Full Off-Air Broadcast",
-      "subtitle": "Full Off-Air Broadcast",
-      "has_ai_notes": false,
-      "summary": "",
-      "topics": [],
+      "title": "2002-11-21 — Sponsor Threat, Steve Blow & Nitrous Gun",
+      "subtitle": "Sponsor Threat, Steve Blow & Nitrous Gun",
+      "has_ai_notes": true,
+      "summary": "Russ dares a smug New York transplant to follow through on his email threat to pull his golf buddies' ads from the station, then blasts Dallas Morning News writer Steve Blow for printing one-sided dog-theft accusations against a rescue shelter. Elsewhere, the crew plays clips of Scott Sams's Channel 8 chair mishap, previews a menacing stainless-steel nitrous gun Eddie brought in, and plugs New Year's Eve VIP auctions.",
+      "topics": [
+        "New York Transplant",
+        "Steve Blow",
+        "Dog and Kitty City",
+        "Scott Sams",
+        "Nitrous Gun",
+        "Batmobile",
+        "Trey Trenholm"
+      ],
       "filename": "The Russ Martin Show 11-21-2002 [nkuCc1N9OdQ].mp3",
       "size_mb": 147.6,
       "has_vtt": true
@@ -523,11 +531,19 @@
       "id": "R1rlyXnWU1M",
       "air_date": "2002-11-26",
       "original_title": "The Russ Martin Show 2002-11-26",
-      "title": "2002-11-26 — Full Off-Air Broadcast",
-      "subtitle": "Full Off-Air Broadcast",
-      "has_ai_notes": false,
-      "summary": "",
-      "topics": [],
+      "title": "2002-11-26 — Learjet Offer, SWAT Raid & Glamour Gift Guide",
+      "subtitle": "Learjet Offer, SWAT Raid & Glamour Gift Guide",
+      "has_ai_notes": true,
+      "summary": "Russ grills a new Wild 100 temp from Shreveport and suspects his Batmobile builder is stalling, then blasts a rude caller with turn-by-turn directions to a grande bag of shut up. The guys also debate Dallas Cowboys salary-cap fixes, review Glamour's holiday gift guide for men, weigh a free Learjet trip despite Payne Stewart's crash, and question how homeowners can survive a wrong-address SWAT raid.",
+      "topics": [
+        "Batmobile",
+        "Learjet",
+        "Payne Stewart",
+        "SWAT Raid",
+        "Glamour Gift Guide",
+        "Dallas Cowboys",
+        "Wild 100"
+      ],
       "filename": "The Russ Martin Show 11-26-2002 [R1rlyXnWU1M].mp3",
       "size_mb": 151.4,
       "has_vtt": true
@@ -892,11 +908,19 @@
       "id": "PIf8anDDQqw",
       "air_date": "2003-01-30",
       "original_title": "The Russ Martin Show 2003-01-30",
-      "title": "2003-01-30 — Full Off-Air Broadcast",
-      "subtitle": "Full Off-Air Broadcast",
-      "has_ai_notes": false,
-      "summary": "",
-      "topics": [],
+      "title": "2003-01-30 — Telemarketer Ambush, JD's C-Bomb & College Degree Demand",
+      "subtitle": "Telemarketer Ambush, JD's C-Bomb & College Degree Demand",
+      "has_ai_notes": true,
+      "summary": "After turning away quirky caller Corey and consulting a security rep about installing a hidden clock camera and home-theater seats, Russ explodes on the air at a telemarketer who called his house. The crew also catches JD Ryan dropping a rare C-bomb about a public official, jokes about belly-button door knockers, and banishes producer Trey from the studio until he scores Russ a college degree and a frat kegger.",
+      "topics": [
+        "Telemarketer",
+        "Hidden Cameras",
+        "JD Ryan",
+        "Piercings",
+        "Trey Trenholm",
+        "Diet Sunkist",
+        "Caller Corey"
+      ],
       "filename": "The Russ Martin Show 01-30-2003 [PIf8anDDQqw].mp3",
       "size_mb": 154.5,
       "has_vtt": true
@@ -1142,6 +1166,27 @@
       "has_vtt": true
     },
     {
+      "id": "oOJvJFZJnWI",
+      "air_date": "2003-10-21",
+      "original_title": "The Russ Martin Show 2003-10-21",
+      "title": "2003-10-21 — Ed Gein, World Series Bets & Loverboy Fight",
+      "subtitle": "Ed Gein, World Series Bets & Loverboy Fight",
+      "has_ai_notes": true,
+      "summary": "Russ offers listeners a crisp dollar bill if they can let him take one day off without flooding his inbox over best-of reruns and station imaging changes. The crew also debunks Texas Chainsaw Massacre myths by tracing them to Ed Gein, places World Series bets on the Marlins and Yankees, and hears about an explosive Loverboy-concert limo fight while ordering JD to get his loud chomping hypnotized away.",
+      "topics": [
+        "Texas Chainsaw Massacre",
+        "Ed Gein",
+        "World Series",
+        "Loverboy Concert",
+        "Valerie",
+        "Hypnosis",
+        "Craig Ludwig"
+      ],
+      "filename": "The Russ Martin Show 10-21-2003 [oOJvJFZJnWI].mp3",
+      "size_mb": 163.5,
+      "has_vtt": true
+    },
+    {
       "id": "drrOSvw0oUA",
       "air_date": "2003-10-22",
       "original_title": "The Russ Martin Show 2003-10-22",
@@ -1162,69 +1207,214 @@
       "has_vtt": true
     },
     {
+      "id": "ALTY6boCPMA",
+      "air_date": "2003-10-24",
+      "original_title": "The Russ Martin Show 2003-10-24",
+      "title": "2003-10-24 — GTA Lawsuit Debate, Big Gay Stephen & Paintball",
+      "subtitle": "GTA Lawsuit Debate, Big Gay Stephen & Paintball",
+      "has_ai_notes": true,
+      "summary": "After pouring 90-proof whiskey on a shaving cut, Russ welcomes author David Kushner to debate Jack Thompson's crusades against Grand Theft Auto and video game ratings. Big Gay Stephen stops by with his dog Nina, the news covers a frozen-paintball cheerleader rivalry and Sharon Osbourne's charity auction, and Russ charms a local actress with plans for a Batmobile ride.",
+      "topics": [
+        "Grand Theft Auto",
+        "David Kushner",
+        "Big Gay Stephen",
+        "Cheerleader Paintball",
+        "Sharon Osbourne",
+        "Batmobile",
+        "Mansfield"
+      ],
+      "filename": "The Russ Martin Show 10-24-2003 [ALTY6boCPMA].mp3",
+      "size_mb": 159.4,
+      "has_vtt": true
+    },
+    {
+      "id": "dIxtCjo3Jf0",
+      "air_date": "2003-10-27",
+      "original_title": "The Russ Martin Show 2003-10-27",
+      "title": "2003-10-27 — Hospital Vigil, Jefferson Ghost Rally & Dead Celebs",
+      "subtitle": "Hospital Vigil, Jefferson Ghost Rally & Dead Celebs",
+      "has_ai_notes": true,
+      "summary": "In an unusually heavy broadcast after a late-night hospital vigil, Russ struggles to keep the show moving while mourning a dying friend and vowing the episode will never air as a best-of. Between reflections on a haunted-hotel weekend in Jefferson during a 300-bike rally, the crew covers Forbes' top-earning dead celebrities, a controversial Reagan biopic, and Spencer Tunick's 450-person nude shoot at Grand Central.",
+      "topics": [
+        "Hospital Vigil",
+        "Jefferson Texas",
+        "Motorcycle Rally",
+        "Dead Celebrities",
+        "Forbes List",
+        "Spencer Tunick",
+        "Batmobile"
+      ],
+      "filename": "The Russ Martin Show 10-27-2003 [dIxtCjo3Jf0].mp3",
+      "size_mb": 171.2,
+      "has_vtt": true
+    },
+    {
+      "id": "cfh0vA2gdhk",
+      "air_date": "2003-10-29",
+      "original_title": "The Russ Martin Show 2003-10-29",
+      "title": "2003-10-29 — Bromley Memorial, Bar Privacy Law & Snake Dance",
+      "subtitle": "Bromley Memorial, Bar Privacy Law & Snake Dance",
+      "has_ai_notes": true,
+      "summary": "The crew plans memorial arrangements for Bromley at Sparkman Hillcrest and takes an emotional call from Bromley's sister reflecting on his life. Attorney Everett Newton weighs in on Fourth Amendment privacy expectations at private clubs and Dallas mayoral politics, while the studio erupts over a spitting feud, billionaire-boyfriend drama, and Everett's plan to haul a truckload of snakes for a stunt.",
+      "topics": [
+        "Bromley Memorial",
+        "Sparkman Hillcrest",
+        "Fourth Amendment",
+        "Everett Newton",
+        "Dallas Mayor",
+        "Snake Stunt",
+        "Spitting Feud"
+      ],
+      "filename": "The Russ Martin Show 10-29-2003 [cfh0vA2gdhk].mp3",
+      "size_mb": 158.8,
+      "has_vtt": true
+    },
+    {
+      "id": "ii-_V6IRNn4",
+      "air_date": "2003-10-30",
+      "original_title": "The Russ Martin Show 2003-10-30",
+      "title": "2003-10-30 — Dead-Body Code Fight, O'Malley & WWE Ticket Tease",
+      "subtitle": "Dead-Body Code Fight, O'Malley & WWE Ticket Tease",
+      "has_ai_notes": true,
+      "summary": "Russ clashes with station brass over whether bringing a corpse into the studio violates building or health codes, then warns producer O'Malley not to turn into another Trey extravaganza. After a sobering call about the crushing cost of chemotherapy, Russ reads greedy listener email requests and playfully teases—then revokes—ringside WWE tickets hidden inside a Macho Man book.",
+      "topics": [
+        "Building Code",
+        "O'Malley",
+        "Chemotherapy Costs",
+        "WWE Tickets",
+        "Macho Man",
+        "Liz Wilde",
+        "Listener Emails"
+      ],
+      "filename": "The Russ Martin Show 10-30-2003 [ii-_V6IRNn4].mp3",
+      "size_mb": 155.3,
+      "has_vtt": true
+    },
+    {
+      "id": "144W6oD7Y4w",
+      "air_date": "2003-10-31",
+      "original_title": "The Russ Martin Show 2003-10-31",
+      "title": "2003-10-31 — Hearse Delivery, Halon Trunk & NYC Flight Plans",
+      "subtitle": "Hearse Delivery, Halon Trunk & NYC Flight Plans",
+      "has_ai_notes": true,
+      "summary": "On Halloween, Russ waits on a hearse delivery for the Bromley family while fuming over corporate wall-painting priorities and someone yanking the Halon fire extinguisher inside his car trunk. The crew also debates a Terri Schiavo feeding tube poll, recalls Russ smarting off to FBI agents about a KLIF death threat, and roasts his confused plans to fly to LaGuardia in New York.",
+      "topics": [
+        "Halloween",
+        "Hearse Delivery",
+        "Halon Extinguisher",
+        "Terri Schiavo",
+        "FBI Story",
+        "New York Trip",
+        "GA Construction"
+      ],
+      "filename": "The Russ Martin Show 10-31-2003 [144W6oD7Y4w].mp3",
+      "size_mb": 131.7,
+      "has_vtt": true
+    },
+    {
       "id": "SH2NWrWgdj4",
       "air_date": "2003-12-15",
       "original_title": "The Russ Martin Show 2003-12-15",
-      "title": "2003-12-15 — Full Off-Air Broadcast",
-      "subtitle": "Full Off-Air Broadcast",
-      "has_ai_notes": false,
-      "summary": "",
-      "topics": [],
+      "title": "2003-12-15 — Champagne Shoe Story, Saddam Capture & Skin-Tag Dare",
+      "subtitle": "Champagne Shoe Story, Saddam Capture & Skin-Tag Dare",
+      "has_ai_notes": true,
+      "summary": "Fighting a hangover after a wild weekend party, Russ defends drinking Dom Perignon from a woman's shoe before berating JD Ryan for overlooking Saddam Hussein's capture in the morning news. The crew also dares someone $500 to swallow a skin tag, slams suggestive Heart Breaker kids' underwear, promotes the Lingerie Bowl halftime show, and shares a low-carb turnip soup recipe.",
+      "topics": [
+        "Saddam Hussein",
+        "JD Ryan",
+        "Skin Tag Dare",
+        "Lingerie Bowl",
+        "Double Agent",
+        "Low Carb Cooking",
+        "Dom Perignon"
+      ],
       "filename": "The Russ Martin Show 12-15-2003 [SH2NWrWgdj4].mp3",
       "size_mb": 152.3,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "d_oqYqfaO-A",
       "air_date": "2003-12-15",
       "original_title": "The Russ Martin Show 2003-12-15",
-      "title": "2003-12-15 — Full Off-Air Broadcast",
-      "subtitle": "Full Off-Air Broadcast",
-      "has_ai_notes": false,
-      "summary": "",
-      "topics": [],
+      "title": "2003-12-15 — Saddam Capture Snub, Skin-Tag Dare & Lingerie Bowl",
+      "subtitle": "Saddam Capture Snub, Skin-Tag Dare & Lingerie Bowl",
+      "has_ai_notes": true,
+      "summary": "Hungover from a weekend party involving Dom Perignon and stray Polaroids, Russ tears into JD Ryan for completely leaving Saddam Hussein's capture out of the morning news. The crew also pitches a $500 dare to swallow a skin tag, recoils at inappropriate pre-teen Heart Breaker underwear, and previews the Lingerie Bowl halftime pay-per-view before swapping low-carb turnip soup tips.",
+      "topics": [
+        "Saddam Hussein",
+        "JD Ryan",
+        "Skin Tag Dare",
+        "Lingerie Bowl",
+        "Double Agent",
+        "Low Carb Cooking",
+        "Strip Club Rules"
+      ],
       "filename": "The Russ Martin Show 12-15-2003 [d_oqYqfaO-A].mp3",
       "size_mb": 152.3,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "MZNc9ME95FI",
       "air_date": "2003-12-16",
       "original_title": "The Russ Martin Show 2003-12-16",
-      "title": "2003-12-16 — Full Off-Air Broadcast",
-      "subtitle": "Full Off-Air Broadcast",
-      "has_ai_notes": false,
-      "summary": "",
-      "topics": [],
+      "title": "2003-12-16 — Staffer Quits, Calling New Zealand & Star Registry",
+      "subtitle": "Staffer Quits, Calling New Zealand & Star Registry",
+      "has_ai_notes": true,
+      "summary": "Russ reads an email from a staffer quitting over the stress of jokes about his mother, then tasks Dan with cracking New Zealand's phone codes to track down internet singing oddity Wing. The show also tackles FDA debate over non-prescription morning-after pills, a woman showing up with $50 hoping to see Russ naked, and a call to an international star registry.",
+      "topics": [
+        "Wing",
+        "New Zealand",
+        "Morning-After Pill",
+        "Star Registry",
+        "Dr Fettner",
+        "Staff Drama",
+        "Listener Visit"
+      ],
       "filename": "The Russ Martin Show 12-16-2003 [MZNc9ME95FI].mp3",
       "size_mb": 147.1,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "af7kC6QoMcg",
       "air_date": "2003-12-16",
       "original_title": "The Russ Martin Show 2003-12-16",
-      "title": "2003-12-16 — Full Off-Air Broadcast",
-      "subtitle": "Full Off-Air Broadcast",
-      "has_ai_notes": false,
-      "summary": "",
-      "topics": [],
+      "title": "2003-12-16 — Calling Wing, Morning-After Pill & Buying Stars",
+      "subtitle": "Calling Wing, Morning-After Pill & Buying Stars",
+      "has_ai_notes": true,
+      "summary": "After a staffer quits over the stress of Russ's on-air mom jokes, Dan scrambles to find New Zealand's country code to call quirky karaoke singer Wing. The crew debates homely versus hot women and non-prescription morning-after pill access, fields a studio visit from a woman offering $50 to see Russ naked, and quizzes a star-registry rep about buying a star far from black holes.",
+      "topics": [
+        "Wing",
+        "New Zealand",
+        "Morning-After Pill",
+        "Star Registry",
+        "Dr Fettner",
+        "Dating",
+        "Listener Visit"
+      ],
       "filename": "The Russ Martin Show 12-16-2003 [af7kC6QoMcg].mp3",
       "size_mb": 147.0,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "MLdngF0alMk",
       "air_date": "2003-12-17",
       "original_title": "The Russ Martin Show 2003-12-17",
-      "title": "2003-12-17 — Full Off-Air Broadcast",
-      "subtitle": "Full Off-Air Broadcast",
-      "has_ai_notes": false,
-      "summary": "",
-      "topics": [],
+      "title": "2003-12-17 — Russ's Rear-End Wreck, P.O.D. & Wing's Mariah Cover",
+      "subtitle": "Russ's Rear-End Wreck, P.O.D. & Wing's Mariah Cover",
+      "has_ai_notes": true,
+      "summary": "A rattled Russ comes on the air with an ice pack after rear-ending a van in his truck, crediting Dallas firefighters with crowbarring his fender free while accusing the other driver of milking the crash. Later, the crew decodes Wing's bizarre cover of Mariah Carey's Vision of Love, reviews P.O.D., confronts Gavin for breaking studio-entry rules, and fields a bizarre call from Ronnie about an anal elasticity test.",
+      "topics": [
+        "Car Wreck",
+        "Dallas Fire Department",
+        "Wing",
+        "P.O.D.",
+        "Gavin",
+        "Ronnie",
+        "Relationship Drama"
+      ],
       "filename": "The Russ Martin Show 12-17-2003 [MLdngF0alMk].mp3",
       "size_mb": 147.7,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "viJh7VRkero",
@@ -1237,20 +1427,28 @@
       "topics": [],
       "filename": "The Russ Martin Show 12-17-2003 [viJh7VRkero].mp3",
       "size_mb": 147.7,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "3p7a_esLdHo",
       "air_date": "2003-12-18",
       "original_title": "The Russ Martin Show 2003-12-18",
-      "title": "2003-12-18 — Full Off-Air Broadcast",
-      "subtitle": "Full Off-Air Broadcast",
-      "has_ai_notes": false,
-      "summary": "",
-      "topics": [],
+      "title": "2003-12-18 — Three Forks Fight, A-Rod Trade & Wing",
+      "subtitle": "Three Forks Fight, A-Rod Trade & Wing",
+      "has_ai_notes": true,
+      "summary": "Russ dishes on a confrontation at Three Forks involving a local TV personality's relative while waiting for an on-air apology and ribbing JD Ryan for missing the massive A-Rod and Manny Ramirez Texas Rangers trade talks. The crew also mocks New Zealand singer Wing—floating the idea of flying her in for the White Trash Party—and covers the new Dallas High Five ramp opening and the annual Toy Run.",
+      "topics": [
+        "Three Forks",
+        "Alex Rodriguez",
+        "Texas Rangers",
+        "Wing",
+        "High Five Interchange",
+        "Toy Run",
+        "White Trash Party"
+      ],
       "filename": "The Russ Martin Show 12-18-2003 [3p7a_esLdHo].mp3",
       "size_mb": 147.2,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "VGvrn2R7_VE",
@@ -1263,72 +1461,111 @@
       "topics": [],
       "filename": "The Russ Martin Show 12-18-2003 [VGvrn2R7_VE].mp3",
       "size_mb": 147.2,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "GCyOfiim_vM",
       "air_date": "2003-12-19",
       "original_title": "The Russ Martin Show 2003-12-19",
-      "title": "2003-12-19 — Full Off-Air Broadcast",
-      "subtitle": "Full Off-Air Broadcast",
-      "has_ai_notes": false,
-      "summary": "",
-      "topics": [],
+      "title": "2003-12-19 — Wing Karaoke, 2004 Psychic & Three Forks Trio",
+      "subtitle": "Wing Karaoke, 2004 Psychic & Three Forks Trio",
+      "has_ai_notes": true,
+      "summary": "Russ riffs on New Zealand karaoke sensation Wing and local band Mother Load before recalling Dan Lewis's sloppy appearance at the Infinity Christmas party. The show also includes a bizarre Christmas song parody, a live acoustic set from sign-maker Henry Munoz, and psychic DeWana Byrd sharing ominous 2004 predictions about power plants and chemical attacks.",
+      "topics": [
+        "Wing",
+        "Infinity Christmas Party",
+        "Dan Lewis",
+        "Henry Munoz",
+        "DeWana Byrd",
+        "2004 Predictions",
+        "Michael Jackson"
+      ],
       "filename": "The Russ Martin Show 12-19-2003 [GCyOfiim_vM].mp3",
       "size_mb": 156.3,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "PW8z32PgisA",
       "air_date": "2003-12-19",
       "original_title": "The Russ Martin Show 2003-12-19",
-      "title": "2003-12-19 — Full Off-Air Broadcast",
-      "subtitle": "Full Off-Air Broadcast",
-      "has_ai_notes": false,
-      "summary": "",
-      "topics": [],
+      "title": "2003-12-19 — Human Pinata News, Christmas Parody & Psychic DeWana",
+      "subtitle": "Human Pinata News, Christmas Parody & Psychic DeWana",
+      "has_ai_notes": true,
+      "summary": "Russ tears into New Zealand karaoke oddity Wing and plays a local Mother Load CD before the news turns grim with a Michael Jackson website update and a deadly human-pinata stunt in Mexico. The guys also rib Dan Lewis for getting hammered at the Infinity Christmas party, perform a raunchy Christmas carol parody, host musician Henry Munoz, and get 2004 disaster predictions from psychic DeWana Byrd.",
+      "topics": [
+        "Wing",
+        "Michael Jackson",
+        "Dan Lewis",
+        "Christmas Parody",
+        "Henry Munoz",
+        "DeWana Byrd",
+        "2004 Predictions"
+      ],
       "filename": "The Russ Martin Show 12-19-2003 [PW8z32PgisA].mp3",
       "size_mb": 156.3,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "JBrtrIuZ6Qk",
       "air_date": "2004-05-24",
       "original_title": "The Russ Martin Show 2004-05-24",
-      "title": "2004-05-24 — Full Off-Air Broadcast",
-      "subtitle": "Full Off-Air Broadcast",
-      "has_ai_notes": false,
-      "summary": "",
-      "topics": [],
+      "title": "2004-05-24 — Snake-Handling Churches, Relationship Denial & Fire Ant Ads",
+      "subtitle": "Snake-Handling Churches, Relationship Denial & Fire Ant Ads",
+      "has_ai_notes": true,
+      "summary": "After praising David Chase's latest Sopranos episode during the Pugs & Kelly handoff, Russ wishes Baptist churches were as wild as snake-handling, strychnine-drinking services. The bulk of the afternoon turns into a heated relationship post-mortem as Russ quizzes caller Amanda on why women deny past statements, recounts a weekend of unlogged missed calls, and jokes about making partners sign written argument contracts.",
+      "topics": [
+        "The Sopranos",
+        "Snake-Handling Church",
+        "Relationship Arguments",
+        "Caller Amanda",
+        "Fire Ant Killer",
+        "Pugs and Kelly"
+      ],
       "filename": "The Russ Martin Show 05-24-2004 [JBrtrIuZ6Qk].mp3",
       "size_mb": 233.9,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "9DVmcZseC2s",
       "air_date": "2004-05-25",
       "original_title": "The Russ Martin Show 2004-05-25",
-      "title": "2004-05-25 — Full Off-Air Broadcast",
-      "subtitle": "Full Off-Air Broadcast",
-      "has_ai_notes": false,
-      "summary": "",
-      "topics": [],
+      "title": "2004-05-25 — Exploding Monitors, SUV Slump & Cedar Hill HOA",
+      "subtitle": "Exploding Monitors, SUV Slump & Cedar Hill HOA",
+      "has_ai_notes": true,
+      "summary": "The gang heads outside to blow up a computer monitor with a short fuse between two trailers while also covering surging gas prices tanking SUV sales, McDonald's testing DVD rental kiosks, and Snoop Dogg's divorce. Back in the studio, Russ recounts faking LA radio job interest to keep a 1990s girlfriend around and fumes over neighboring builders bulldozing trees and a realtor sign on his Cedar Hill property.",
+      "topics": [
+        "Exploding Monitor",
+        "Gas Prices",
+        "McDonalds DVD Kiosks",
+        "Snoop Dogg",
+        "Cedar Hill Land",
+        "HOA Dispute",
+        "Dating"
+      ],
       "filename": "The Russ Martin Show 05-25-2004 [9DVmcZseC2s].mp3",
       "size_mb": 233.8,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "pN7K3KHMHfo",
       "air_date": "2004-05-26",
       "original_title": "The Russ Martin Show 2004-05-26",
-      "title": "2004-05-26 — Full Off-Air Broadcast",
-      "subtitle": "Full Off-Air Broadcast",
-      "has_ai_notes": false,
-      "summary": "",
-      "topics": [],
+      "title": "2004-05-26 — Swinger Site, Hybrid Mustangs & Topless Bar Law",
+      "subtitle": "Swinger Site, Hybrid Mustangs & Topless Bar Law",
+      "has_ai_notes": true,
+      "summary": "Everett fields a listener's legal question about getting bounced from a topless bar before Russ gets sidetracked exploring a wild swingers website—creating a fake profile under Myrtle Stannis just to peek at the membership price. The guys also debate why automakers don't put hybrid engines in retro Mustangs instead of awkward-looking compacts, chalking high gas prices up to American comfort.",
+      "topics": [
+        "Swingers Website",
+        "Hybrid Cars",
+        "Ford Mustang",
+        "Gas Prices",
+        "Everett Newton",
+        "Topless Bars",
+        "Living Air"
+      ],
       "filename": "The Russ Martin Show 05-26-2004 [pN7K3KHMHfo].mp3",
       "size_mb": 229.3,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "hKLdeqwWROI",
@@ -1354,14 +1591,22 @@
       "id": "IizgdB10hpk",
       "air_date": "2004-05-28",
       "original_title": "The Russ Martin Show 2004-05-28",
-      "title": "2004-05-28 — Full Off-Air Broadcast",
-      "subtitle": "Full Off-Air Broadcast",
-      "has_ai_notes": false,
-      "summary": "",
-      "topics": [],
+      "title": "2004-05-28 — Doorstep Shart, $1,000 Gas Giveaway & Email Feud",
+      "subtitle": "Doorstep Shart, $1,000 Gas Giveaway & Email Feud",
+      "has_ai_notes": true,
+      "summary": "Russ kicks off the Memorial Day weekend broadcast with a humiliating story about trusting a toot at his front door in shorts with the blinds wide open. Later, he hands $1,000 of his own cash to the station's new marketing director to pump free gas for listeners—demanding a tax receipt—while sparring with a bitter emailer and groaning through Phil Collins before a live outdoor set.",
+      "topics": [
+        "Free Gas Giveaway",
+        "Embarrassing Stories",
+        "Tax Write-Off",
+        "Phil Collins",
+        "Email Feud",
+        "Street Team",
+        "Memorial Day"
+      ],
       "filename": "The Russ Martin Show 05-28-2004 [IizgdB10hpk].mp3",
       "size_mb": 172.1,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "1JJB1Wp1SyI",
@@ -1387,14 +1632,22 @@
       "id": "BpLMctqN1AA",
       "air_date": "2004-12-02",
       "original_title": "The Russ Martin Show 2004-12-02",
-      "title": "2004-12-02 — Full Off-Air Broadcast",
-      "subtitle": "Full Off-Air Broadcast",
-      "has_ai_notes": false,
-      "summary": "",
-      "topics": [],
+      "title": "2004-12-02 — Vasodilator Pills, Channel 8 Roasts & Desk Prank",
+      "subtitle": "Vasodilator Pills, Channel 8 Roasts & Desk Prank",
+      "has_ai_notes": true,
+      "summary": "Russ pops massive vasodilator supplement pills at the top of the show and spends the afternoon nervously tracking every stomach bubble and kidney twinge on the air. Between mocking Channel 8's morning anchors over Scott Sams and Debbie Denman's tortilla-soup gaffe, the crew pulls off a disgusting melted-chocolate desk prank and discusses a tragic Garland SUV backup-camera lawsuit against Nissan.",
+      "topics": [
+        "Supplements",
+        "Channel 8 News",
+        "Scott Sams",
+        "Studio Prank",
+        "Backup Cameras",
+        "Nissan Lawsuit",
+        "Kidney Stones"
+      ],
       "filename": "The Russ Martin Show 12-02-2004 [BpLMctqN1AA].mp3",
       "size_mb": 233.6,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "yyjIPw_eyBE",
@@ -1407,7 +1660,7 @@
       "topics": [],
       "filename": "The Russ Martin Show 12-03-2004 [yyjIPw_eyBE].mp3",
       "size_mb": 234.6,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "QDubOL7sIbM",
@@ -1455,27 +1708,42 @@
       "id": "7CKMxsgclWY",
       "air_date": "2004-12-08",
       "original_title": "The Russ Martin Show 2004-12-08",
-      "title": "2004-12-08 — Full Off-Air Broadcast",
-      "subtitle": "Full Off-Air Broadcast",
-      "has_ai_notes": false,
-      "summary": "",
-      "topics": [],
+      "title": "2004-12-08 — HGH Shots, Ron Artest Brawl & FCC Letters",
+      "subtitle": "HGH Shots, Ron Artest Brawl & FCC Letters",
+      "has_ai_notes": true,
+      "summary": "Russ interviews a doctor about HGH anti-aging injections and pricing, debating whether to try the shots himself for show material. The guys dissect Ron Artest charging into the stands during the NBA Palace brawl, trade nipple-shocking prank ideas after Dan bungles a hotline screener, and blast a politician's office for dodging calls with canned FCC form letters.",
+      "topics": [
+        "HGH",
+        "Ron Artest",
+        "NBA Brawl",
+        "FCC",
+        "Shock Pranks",
+        "Phone Screening",
+        "Steroids"
+      ],
       "filename": "The Russ Martin Show 12-08-2004 [7CKMxsgclWY].mp3",
       "size_mb": 235.0,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "mv0TjgLPqO8",
       "air_date": "2004-12-09",
       "original_title": "The Russ Martin Show 2004-12-09",
-      "title": "2004-12-09 — Full Off-Air Broadcast",
-      "subtitle": "Full Off-Air Broadcast",
-      "has_ai_notes": false,
-      "summary": "",
-      "topics": [],
+      "title": "2004-12-09 — O'Malley's Warning, Sex-Ed Audio Clips & Christmas Begging",
+      "subtitle": "O'Malley's Warning, Sex-Ed Audio Clips & Christmas Begging",
+      "has_ai_notes": true,
+      "summary": "Russ recounts visiting a shoulder surgeon and laughs over a backstage tale where someone ignored O'Malley's explicit warning not to kiss a woman fresh off Russ. The guys also dissect hilarious edited clips from a bizarre safety seminar Q&A where the moderator dodged an anatomy question, and read a stack of pathetic listener emails begging for Christmas handouts.",
+      "topics": [
+        "O'Malley",
+        "Shoulder Surgery",
+        "Seminar Audio",
+        "Listener Emails",
+        "Christmas Charity",
+        "Grand Dragon"
+      ],
       "filename": "The Russ Martin Show 12-09-2004 [mv0TjgLPqO8].mp3",
       "size_mb": 232.1,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "EpdacKgmbPI",
@@ -1501,40 +1769,64 @@
       "id": "oBRvUiaif8I",
       "air_date": "2004-12-13",
       "original_title": "The Russ Martin Show 2004-12-13",
-      "title": "2004-12-13 — Full Off-Air Broadcast",
-      "subtitle": "Full Off-Air Broadcast",
-      "has_ai_notes": false,
-      "summary": "",
-      "topics": [],
+      "title": "2004-12-13 — Dimebag Bodyguard Tribute, Scott Peterson & Bulletproof Glass",
+      "subtitle": "Dimebag Bodyguard Tribute, Scott Peterson & Bulletproof Glass",
+      "has_ai_notes": true,
+      "summary": "Following a 1960s and '70s oldies intro from Chuck Brinkman, Russ researches bulletproof glass for the studio in the wake of Dimebag Darrell's murder and pays tribute to heroic bodyguard Mayhem, who died shielding Vinnie Paul. The crew also covers the jury's Scott Peterson penalty deliberations, pushes back on a caller's relationship power theories, and roasts a friend overwhelmed by foster kids.",
+      "topics": [
+        "Dimebag Darrell",
+        "Vinnie Paul",
+        "Bulletproof Glass",
+        "Scott Peterson",
+        "Chuck Brinkman",
+        "Foster Kids",
+        "Dating"
+      ],
       "filename": "The Russ Martin Show 12-13-2004 [oBRvUiaif8I].mp3",
       "size_mb": 228.5,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "pusvDMoXLyM",
       "air_date": "2004-12-14",
       "original_title": "The Russ Martin Show 2004-12-14",
-      "title": "2004-12-14 — Full Off-Air Broadcast",
-      "subtitle": "Full Off-Air Broadcast",
-      "has_ai_notes": false,
-      "summary": "",
-      "topics": [],
+      "title": "2004-12-14 — LA's Ticket Call, Prison Advice & \"Monkey Toes\"",
+      "subtitle": "LA's Ticket Call, Prison Advice & \"Monkey Toes\"",
+      "has_ai_notes": true,
+      "summary": "Russ roasts rival station Jack FM's lack of promo swag and recounts a Grand Prairie appearance overlap with The Bone's Humble Billy Hayes. Things get tense when ex-flame LA calls the hotline demanding Russ stop talking about her after her Ticket appearance, followed by Russ offering grim prison survival advice to a soon-to-be inmate and awkwardly blanking on an old date he nicknamed Monkey Toes.",
+      "topics": [
+        "Jack FM",
+        "Humble Billy Hayes",
+        "LA Drama",
+        "Prison Advice",
+        "Monkey Toes",
+        "Batmobile",
+        "Listeners Foundation"
+      ],
       "filename": "The Russ Martin Show 12-14-2004 [pusvDMoXLyM].mp3",
       "size_mb": 235.0,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "CexTly0vbPI",
       "air_date": "2004-12-15",
       "original_title": "The Russ Martin Show 2004-12-15",
-      "title": "2004-12-15 — Full Off-Air Broadcast",
-      "subtitle": "Full Off-Air Broadcast",
-      "has_ai_notes": false,
-      "summary": "",
-      "topics": [],
+      "title": "2004-12-15 — HGH Bloodwork, Zero-Tolerance Scissors & Meat-Smoking Radio",
+      "subtitle": "HGH Bloodwork, Zero-Tolerance Scissors & Meat-Smoking Radio",
+      "has_ai_notes": true,
+      "summary": "Russ celebrates clean bloodwork and plans to start HGH treatments in the new year while also poking fun at a traveling ideas-man motivational speaker. The crew tears into a zero-tolerance school arrest of a student carrying supply-list scissors, hears from a new Austin listener on 104.3 The Coyote, and pitches a four-hour theater-of-the-mind broadcast featuring nothing but Russ smoking meat.",
+      "topics": [
+        "HGH",
+        "Bloodwork",
+        "Zero Tolerance Policy",
+        "Austin Radio",
+        "Hofbrau Steaks",
+        "Toy Drive",
+        "Radio Bits"
+      ],
       "filename": "The Russ Martin Show 12-15-2004 [CexTly0vbPI].mp3",
       "size_mb": 235.0,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "6yCMExug_T8",
@@ -1581,27 +1873,43 @@
       "id": "7x-q4spLQI0",
       "air_date": "2004-12-20",
       "original_title": "The Russ Martin Show 2004-12-20",
-      "title": "2004-12-20 — Full Off-Air Broadcast",
-      "subtitle": "Full Off-Air Broadcast",
-      "has_ai_notes": false,
-      "summary": "",
-      "topics": [],
+      "title": "2004-12-20 — Arlington PD Lawsuit, NFL History & Roofie Robberies",
+      "subtitle": "Arlington PD Lawsuit, NFL History & Roofie Robberies",
+      "has_ai_notes": true,
+      "summary": "The crew reacts to a lawsuit against the Arlington Police Department after a suspect kicked out a cruiser window on I-20 and was struck by patrol cars, then tries to give Russ a crash course on how the NFL merger created the Super Bowl. Later, Russ mocks a teacher asking him to fund a keyless-entry installation, riffs on a Fox News prayer poll, and covers bizarre news about seized wedding gifts for child support and a London roofie robber.",
+      "topics": [
+        "Arlington Police",
+        "NFL History",
+        "Charity Requests",
+        "Child Support",
+        "Roofie Robbery",
+        "Fox News Poll",
+        "New Years Eve Party"
+      ],
       "filename": "The Russ Martin Show 12-20-2004 [7x-q4spLQI0].mp3",
       "size_mb": 227.4,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "D04jGJeLgFM",
       "air_date": "2004-12-22",
       "original_title": "The Russ Martin Show 2004-12-22",
-      "title": "2004-12-22 — Full Off-Air Broadcast",
-      "subtitle": "Full Off-Air Broadcast",
-      "has_ai_notes": false,
-      "summary": "",
-      "topics": [],
+      "title": "2004-12-22 — 3 AM Email, Georgian Swing Singer & Gadgets",
+      "subtitle": "3 AM Email, Georgian Swing Singer & Gadgets",
+      "has_ai_notes": true,
+      "summary": "Fighting off a brutal cold with cough medicine, Russ gets roasted after JD Ryan reads aloud a surprisingly sentimental 3 a.m. email Russ sent during a medicated epiphany. The show also features banter with Gavin about Houston versus Austin and his Boston trip, an in-studio swing performance by Georgian musician Goga, and a rundown of CNET's top Christmas tech gifts.",
+      "topics": [
+        "JD Ryan",
+        "Gavin",
+        "Goga",
+        "Listeners Foundation",
+        "CNET Gadgets",
+        "Motorola Razr",
+        "New Years Eve Party"
+      ],
       "filename": "The Russ Martin Show 12-22-2004 [D04jGJeLgFM].mp3",
       "size_mb": 229.5,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "X78YNPqFNqo",
@@ -1614,20 +1922,28 @@
       "topics": [],
       "filename": "The Russ Martin Show 01-04-2005 [X78YNPqFNqo].mp3",
       "size_mb": 227.8,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "IF2dFDiEGPk",
       "air_date": "2005-01-07",
       "original_title": "The Russ Martin Show 2005-01-07",
-      "title": "2005-01-07 — Full Off-Air Broadcast",
-      "subtitle": "Full Off-Air Broadcast",
-      "has_ai_notes": false,
-      "summary": "",
-      "topics": [],
+      "title": "2005-01-07 — Toothbrush Etiquette, Dick Clark & Strong Mayor Vote",
+      "subtitle": "Toothbrush Etiquette, Dick Clark & Strong Mayor Vote",
+      "has_ai_notes": true,
+      "summary": "Russ fumes over a new girlfriend's lack of couth after she plants a toothbrush on his counter without asking, contrasting it with Joy's polite permission requests. Meanwhile, the crew runs through celebrity birthdays like Bob Denver's 70th, questions the severity of Dick Clark's post-stroke recovery, discusses a $2.5 million TV-rat lawsuit, and hears from a caller breaking down Dallas's strong-mayor charter vote.",
+      "topics": [
+        "Dating Etiquette",
+        "Dick Clark",
+        "Strong Mayor Amendment",
+        "Dallas Politics",
+        "Bob Denver",
+        "Austin Ratings",
+        "Lawsuits"
+      ],
       "filename": "The Russ Martin Show 01-07-2005 [IF2dFDiEGPk].mp3",
       "size_mb": 234.2,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "BKRjm0URvyw",
@@ -1660,7 +1976,7 @@
       "topics": [],
       "filename": "The Russ Martin Show 01-11-2005 [yry-nPtWOto].mp3",
       "size_mb": 233.5,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "jwuRhmPmnXE",
@@ -1686,27 +2002,43 @@
       "id": "Ql67oxfbosk",
       "air_date": "2005-01-13",
       "original_title": "The Russ Martin Show 2005-01-13",
-      "title": "2005-01-13 — Full Off-Air Broadcast",
-      "subtitle": "Full Off-Air Broadcast",
-      "has_ai_notes": false,
-      "summary": "",
-      "topics": [],
+      "title": "2005-01-13 — Austin Exit, JD Contract Tension & Blue Fish",
+      "subtitle": "Austin Exit, JD Contract Tension & Blue Fish",
+      "has_ai_notes": true,
+      "summary": "Russ explains why he pulled the plug on syndicating to Austin's 104.3 The Coyote after management refused to image it properly as a talk station. Back in the studio, an awkward old roommate-hookup story resurfaces, Russ interrogates a studio regular over a three-minute make-out session after sushi at Blue Fish, and contract friction boils over with JD Ryan ahead of a polygraph test.",
+      "topics": [
+        "Austin Radio",
+        "104.3 The Coyote",
+        "JD Ryan",
+        "Contract Negotiations",
+        "Polygraph Test",
+        "Blue Fish",
+        "Throat Coat"
+      ],
       "filename": "The Russ Martin Show 01-13-2005 [Ql67oxfbosk].mp3",
       "size_mb": 229.4,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "A8KgctMkzCk",
       "air_date": "2005-01-14",
       "original_title": "The Russ Martin Show 2005-01-14",
-      "title": "2005-01-14 — Full Off-Air Broadcast",
-      "subtitle": "Full Off-Air Broadcast",
-      "has_ai_notes": false,
-      "summary": "",
-      "topics": [],
+      "title": "2005-01-14 — Crown Vic Insurance, Polygraph Grilling & Eagle Memories",
+      "subtitle": "Crown Vic Insurance, Polygraph Grilling & Eagle Memories",
+      "has_ai_notes": true,
+      "summary": "Russ calls his insurance agent to figure out how to insure two old Crown Victoria sheriff cars for an upcoming TV project, only to get hit with commercial-policy reality. The show also features a Battle of the Sexes poker tournament guest, an on-air polygraph grilling about JD's contract and Dan & Tassos, and behind-the-scenes stories about the Eagle Morning Show's struggles after Russ left.",
+      "topics": [
+        "Crown Victoria",
+        "Insurance",
+        "Polygraph Test",
+        "Dan and Tassos",
+        "Poker Tournament",
+        "Eagle Morning Show",
+        "Contract Talks"
+      ],
       "filename": "The Russ Martin Show 01-14-2005 [A8KgctMkzCk].mp3",
       "size_mb": 234.5,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "FD5cuPuuH08",
@@ -1740,7 +2072,7 @@
       "topics": [],
       "filename": "The Russ Martin Show 01-18-2005 [VGorOwgBVR8].mp3",
       "size_mb": 234.5,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "ljCdiq03Rhk",
@@ -1774,7 +2106,7 @@
       "topics": [],
       "filename": "The Russ Martin Show 01-20-2005 [3PJvDHU5Hl4].mp3",
       "size_mb": 234.7,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "82LcnzzhCQE",
@@ -1829,7 +2161,7 @@
       "topics": [],
       "filename": "The Russ Martin Show 01-31-2005 [yvmUKh3S3tU].mp3",
       "size_mb": 237.1,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "XsivqSbKu5c",
@@ -1863,7 +2195,7 @@
       "topics": [],
       "filename": "The Russ Martin Show 02-02-2006 [rVYfU99N5WM].mp3",
       "size_mb": 248.7,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "blCgCaCqZic",
@@ -1876,7 +2208,7 @@
       "topics": [],
       "filename": "The Russ Martin Show 02-03-2006 [blCgCaCqZic].mp3",
       "size_mb": 234.3,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "7YxIK4M7wls",
@@ -2294,6 +2626,69 @@
       ],
       "filename": "The Russ Martin Show 2-15-2007 [Mo-XFsZrtes].mp3",
       "size_mb": 239.0,
+      "has_vtt": true
+    },
+    {
+      "id": "oWfAUu8riYs",
+      "air_date": "2007-02-20",
+      "original_title": "The Russ Martin Show 2007-02-20",
+      "title": "2007-02-20 — Tarmac Fainting, Catch a Predator & Overnight Radio",
+      "subtitle": "Tarmac Fainting, Catch a Predator & Overnight Radio",
+      "has_ai_notes": true,
+      "summary": "Russ flips through radio trade rankings to roast bland syndicated hosts like John and Jeff and Rusty Humphries before taking a call from a passenger who passed out on an overheated plane stuck on the tarmac. Later, the crew previews David Fincher's Zodiac and makes sure the DVR is set for part two of Chris Hansen's local To Catch a Predator sting.",
+      "topics": [
+        "Talk Radio",
+        "Airline Tarmac",
+        "To Catch a Predator",
+        "Chris Hansen",
+        "Zodiac",
+        "John and Jeff",
+        "DVR"
+      ],
+      "filename": "The Russ Martin Show 2-20-2007 [oWfAUu8riYs].mp3",
+      "size_mb": 257.2,
+      "has_vtt": true
+    },
+    {
+      "id": "-S5yguZCgHE",
+      "air_date": "2007-02-26",
+      "original_title": "The Russ Martin Show 2007-02-26",
+      "title": "2007-02-26 — Anna Nicole Stay, Katrina Rebuilding & NHL Lockout",
+      "subtitle": "Anna Nicole Stay, Katrina Rebuilding & NHL Lockout",
+      "has_ai_notes": true,
+      "summary": "Russ and the crew debate the long-term damage of the NHL lockout before diving into the latest appellate court stay delaying Anna Nicole Smith's burial and Al Gore's Oscar win for An Inconvenient Truth. They contrast post-Katrina rebuilding in New Orleans with Governor Haley Barbour's efforts in Mississippi, argue over a bizarre flashing arrest and laundromat math, and wrap up with Smokey and the Bandit quotes and a closing song with Black Stacy.",
+      "topics": [
+        "NHL Lockout",
+        "Anna Nicole Smith",
+        "Hurricane Katrina",
+        "Al Gore",
+        "Mississippi Gulf Coast",
+        "Smokey and the Bandit",
+        "Black Stacy"
+      ],
+      "filename": "The Russ Martin Show 2-26-2007 [-S5yguZCgHE].mp3",
+      "size_mb": 238.5,
+      "has_vtt": true
+    },
+    {
+      "id": "Kqkf2LHQrjQ",
+      "air_date": "2007-02-27",
+      "original_title": "The Russ Martin Show 2007-02-27",
+      "title": "2007-02-27 — Stars Trade Deadline, Cotton Bowl & NASCAR Cheating",
+      "subtitle": "Stars Trade Deadline, Cotton Bowl & NASCAR Cheating",
+      "has_ai_notes": true,
+      "summary": "Russ chats about classic Rockford Files grand-jury episodes and gets Trey's take on Richard Petty's famous if-you're-not-cheating rule in NASCAR. The crew then breaks down the Dallas Stars' trade-deadline acquisition of Kings captain Mattias Norstrom, laments Dallas botching a stadium deal and losing Texas-OU Cotton Bowl revenue, and begins a wild Flagler Beach police interrogation story.",
+      "topics": [
+        "Dallas Stars",
+        "Mattias Norstrom",
+        "Cotton Bowl",
+        "Texas-OU",
+        "NASCAR Cheating",
+        "The Rockford Files",
+        "Flagler Beach"
+      ],
+      "filename": "The Russ Martin Show 2-27-2007 [Kqkf2LHQrjQ].mp3",
+      "size_mb": 234.3,
       "has_vtt": true
     }
   ]
