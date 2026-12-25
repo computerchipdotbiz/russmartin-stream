@@ -1,174 +1,65 @@
 <!DOCTYPE html>
-<html lang="en" data-skin="winamp">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>RussMartin.Stream — Classic Archive Player</title>
-  <meta name="description" content="Stream classic Russ Martin Show audio episodes in a Winamp-inspired player with AI show notes, Car Mode, cross-device sync, and live synced captions." />
-  <meta name="theme-color" content="#090b10" />
+  <meta name="description" content="Stream classic Russ Martin Show audio episodes with 30-minute segment tracking, AI show notes, Car Mode, cross-device sync, and live synced captions." />
+  <meta name="theme-color" content="#1e2329" />
   <link rel="manifest" href="/manifest.json" />
   <link rel="icon" href="/icon.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="/icon.svg" />
   <style>
-    /* ========= SKINS ========= */
-    :root, [data-skin="winamp"] {
-      --page-bg: #0b0d14;
-      --chassis: #242636;
-      --chassis-dark: #171926;
-      --chassis-border: #3d425c;
-      --stripe: #e8d28c;
-      --lcd-bg: #0a0c14;
-      --lcd-text: #74f24b;
-      --lcd-sub: #a3e635;
-      --accent: #f5b841;
-      --accent-fg: #11131b;
-      --btn-top: #e2e6f0;
-      --btn-bot: #9aa3b8;
-      --btn-text: #151822;
-      --pl-bg: #0b0d15;
-      --pl-text: #7ef249;
-      --pl-active-bg: #263078;
-      --pl-active-text: #ffffff;
-      --text: #eef2f8;
-      --muted: #94a0b8;
-      --card: #151824;
-      --spec-low: #22c55e;
-      --spec-mid: #facc15;
-      --spec-hi: #ef4444;
-    }
-
-    [data-skin="eagle"] {
-      --page-bg: #09080a;
-      --chassis: #1b1719;
-      --chassis-dark: #100d0f;
-      --chassis-border: #4a2228;
-      --stripe: #ef4444;
-      --lcd-bg: #0c0708;
-      --lcd-text: #fbbf24;
-      --lcd-sub: #f87171;
-      --accent: #ef4444;
-      --accent-fg: #ffffff;
-      --btn-top: #382c30;
-      --btn-bot: #21191c;
-      --btn-text: #f9fafb;
-      --pl-bg: #0c090a;
-      --pl-text: #fbbf24;
-      --pl-active-bg: #7f1d1d;
-      --pl-active-text: #ffffff;
-      --text: #f8f5f5;
-      --muted: #a69095;
-      --card: #161113;
-      --spec-low: #f59e0b;
-      --spec-mid: #ef4444;
-      --spec-hi: #fecaca;
-    }
-
-    [data-skin="matrix"] {
-      --page-bg: #020804;
-      --chassis: #07140b;
-      --chassis-dark: #030a05;
-      --chassis-border: #14532d;
-      --stripe: #22c55e;
-      --lcd-bg: #010502;
-      --lcd-text: #4ade80;
-      --lcd-sub: #22c55e;
-      --accent: #22c55e;
-      --accent-fg: #020804;
-      --btn-top: #0f2918;
-      --btn-bot: #07170d;
-      --btn-text: #86efac;
-      --pl-bg: #020804;
-      --pl-text: #4ade80;
-      --pl-active-bg: #14532d;
-      --pl-active-text: #ecfdf5;
-      --text: #dcfce7;
-      --muted: #4ade8099;
-      --card: #061209;
-      --spec-low: #15803d;
-      --spec-mid: #22c55e;
-      --spec-hi: #bbf7d0;
-    }
-
-    [data-skin="synthwave"] {
-      --page-bg: #0b0618;
-      --chassis: #1d1136;
-      --chassis-dark: #120a24;
-      --chassis-border: #581c87;
-      --stripe: #f472b6;
-      --lcd-bg: #090414;
-      --lcd-text: #22d3ee;
-      --lcd-sub: #f472b6;
-      --accent: #ec4899;
-      --accent-fg: #ffffff;
-      --btn-top: #3b1d66;
-      --btn-bot: #231040;
-      --btn-text: #f5d0fe;
-      --pl-bg: #0b0517;
-      --pl-text: #38bdf8;
-      --pl-active-bg: #86198f;
-      --pl-active-text: #ffffff;
-      --text: #f5f3ff;
-      --muted: #a78bfa;
-      --card: #160d2b;
-      --spec-low: #06b6d4;
-      --spec-mid: #c084fc;
-      --spec-hi: #f43f5e;
-    }
-
-    [data-skin="silver"] {
-      --page-bg: #d8dee9;
-      --chassis: #cfd6e2;
-      --chassis-dark: #aeb8c9;
-      --chassis-border: #8d99ae;
-      --stripe: #2563eb;
-      --lcd-bg: #0f172a;
-      --lcd-text: #38bdf8;
-      --lcd-sub: #93c5fd;
-      --accent: #2563eb;
-      --accent-fg: #ffffff;
-      --btn-top: #f8fafc;
-      --btn-bot: #cbd5e1;
-      --btn-text: #0f172a;
-      --pl-bg: #0f172a;
-      --pl-text: #7dd3fc;
-      --pl-active-bg: #1d4ed8;
-      --pl-active-text: #ffffff;
-      --text: #0f172a;
-      --muted: #475569;
-      --card: #e5eaf2;
-      --spec-low: #0ea5e9;
-      --spec-mid: #38bdf8;
-      --spec-hi: #fbbf24;
+    :root {
+      --bg: #2f343a;
+      --bg-grad-1: #3b4148;
+      --bg-grad-2: #22262b;
+      --bezel-top: #636f7c;
+      --bezel-mid: #3c454f;
+      --bezel-bot: #262c33;
+      --lcd-top: #1f272f;
+      --lcd-bot: #13181d;
+      --wing-top: #9aa4ae;
+      --wing-bot: #7d8791;
+      --wing-light-top: #d6dde3;
+      --wing-light-bot: #b7c0c8;
+      --cyan: #18e4f5;
+      --cyan-glow: rgba(24, 228, 245, 0.45);
+      --text: #eef3f8;
+      --muted: #9aa7b4;
+      --dark-text: #1c2228;
+      --card: #222830;
+      --border: #3d4752;
     }
 
     * { box-sizing: border-box; }
     html, body {
       margin: 0;
       padding: 0;
-      background: var(--page-bg);
+      min-height: 100%;
+      background: radial-gradient(circle at 50% 0%, var(--bg-grad-1), var(--bg-grad-2) 75%);
       color: var(--text);
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
       -webkit-font-smoothing: antialiased;
-      transition: background 0.2s ease, color 0.2s ease;
     }
     .shell {
-      max-width: 920px;
+      max-width: 1220px;
       margin: 0 auto;
-      padding: 14px 14px 48px;
+      padding: 16px 14px 54px;
     }
 
     /* Fancy Logo Header */
     .logo-wrap {
       text-align: center;
-      margin-bottom: 12px;
+      margin-bottom: 14px;
     }
     .logo-banner {
-      max-width: 520px;
+      max-width: 480px;
       width: 100%;
       height: auto;
-      border-radius: 12px;
-      border: 1px solid var(--chassis-border);
-      box-shadow: 0 8px 28px rgba(0, 0, 0, 0.45);
+      border-radius: 11px;
+      border: 1px solid #485360;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.48);
       display: inline-block;
     }
 
@@ -179,317 +70,423 @@
       align-items: center;
       justify-content: space-between;
       gap: 8px;
-      margin-bottom: 14px;
+      margin-bottom: 20px;
       padding-bottom: 10px;
-      border-bottom: 1px solid var(--chassis-border);
+      border-bottom: 1px solid rgba(255,255,255,0.1);
     }
-    .tabs {
-      display: flex;
-      gap: 6px;
-    }
+    .tabs { display: flex; gap: 6px; }
     .tab-btn {
       font: inherit;
       cursor: pointer;
-      padding: 8px 14px;
-      border-radius: 9px;
+      padding: 8px 15px;
+      border-radius: 8px;
       font-size: 0.85rem;
       font-weight: 650;
-      border: 1px solid var(--chassis-border);
-      background: var(--card);
-      color: var(--muted);
+      border: 1px solid #4d5866;
+      background: linear-gradient(180deg, #3a434e, #282f37);
+      color: #c5cfd9;
     }
     .tab-btn.active {
-      background: var(--accent);
-      border-color: var(--accent);
-      color: var(--accent-fg);
+      background: linear-gradient(180deg, #27d7e8, #0ea5b8);
+      border-color: var(--cyan);
+      color: #06171a;
+      box-shadow: 0 0 14px var(--cyan-glow);
     }
-    .util-btns {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-    }
+    .util-btns { display: flex; flex-wrap: wrap; gap: 6px; }
     .util-btn {
       font: inherit;
       cursor: pointer;
-      padding: 7px 11px;
+      padding: 7px 12px;
       border-radius: 8px;
       font-size: 0.8rem;
       font-weight: 600;
-      border: 1px solid var(--chassis-border);
-      background: var(--card);
+      border: 1px solid #4d5866;
+      background: linear-gradient(180deg, #3c4550, #2a313a);
       color: var(--text);
     }
     .util-btn:hover { filter: brightness(1.12); }
 
-    /* ========= WINAMP CLASSIC PLAYER VIEW ========= */
-    .winamp-stack {
-      max-width: 620px;
-      margin: 0 auto;
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
-    .wa-window {
-      background: linear-gradient(180deg, var(--chassis), var(--chassis-dark));
-      border: 2px solid var(--chassis-border);
-      border-radius: 10px;
-      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255,255,255,0.12);
-      overflow: hidden;
-    }
-    .wa-titlebar {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      padding: 6px 12px;
-      background: var(--chassis-dark);
-      border-bottom: 1px solid var(--chassis-border);
-      font-size: 0.72rem;
-      font-weight: 800;
-      letter-spacing: 0.14em;
-      color: var(--text);
-      text-transform: uppercase;
-      user-select: none;
-    }
-    .wa-stripes {
-      flex: 1;
-      height: 7px;
-      background: repeating-linear-gradient(
-        180deg,
-        var(--stripe) 0px,
-        var(--stripe) 2px,
-        transparent 2px,
-        transparent 5px
-      );
-      opacity: 0.85;
-    }
-    .wa-deck {
-      padding: 12px;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
-    .wa-lcd-grid {
-      display: grid;
-      grid-template-columns: 170px 1fr;
-      gap: 10px;
-      align-items: stretch;
-    }
-    .wa-lcd-left {
-      background: var(--lcd-bg);
-      border: 2px inset rgba(0, 0, 0, 0.65);
-      border-radius: 6px;
-      padding: 8px 10px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      min-height: 82px;
-    }
-    .wa-time-row {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-    }
-    .wa-state-icon {
-      font-size: 0.82rem;
-      color: var(--lcd-text);
-      font-weight: 800;
-    }
-    .wa-clock {
-      font-family: "Cascadia Mono", Consolas, ui-monospace, monospace;
-      font-size: 1.45rem;
-      font-weight: 800;
-      color: var(--lcd-text);
-      letter-spacing: 0.04em;
-      text-shadow: 0 0 8px rgba(116, 242, 75, 0.35);
-    }
-    #spectrumCanvas {
-      width: 100%;
-      height: 30px;
-      display: block;
-      margin-top: 4px;
-    }
-    .wa-lcd-right {
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 7px;
-      min-width: 0;
-    }
-    .wa-marquee-box {
-      background: var(--lcd-bg);
-      border: 2px inset rgba(0, 0, 0, 0.65);
-      border-radius: 6px;
-      padding: 6px 10px;
-      overflow: hidden;
-      white-space: nowrap;
-      font-family: "Cascadia Mono", Consolas, ui-monospace, monospace;
-      font-size: 0.82rem;
-      color: var(--lcd-text);
-    }
-    .wa-marquee-text {
-      display: inline-block;
-      min-width: 100%;
-    }
-    .wa-tech-row {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 6px;
-      flex-wrap: wrap;
-      font-size: 0.72rem;
-      font-family: ui-monospace, Consolas, monospace;
-      color: var(--muted);
-    }
-    .wa-badge {
-      background: var(--lcd-bg);
-      border: 1px solid var(--chassis-border);
-      color: var(--lcd-sub);
-      padding: 2px 6px;
-      border-radius: 4px;
-      font-weight: 700;
-    }
-    .wa-sliders-row {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      flex-wrap: wrap;
-    }
-    .wa-vol-wrap {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      flex: 1;
-      min-width: 120px;
-      font-size: 0.75rem;
-      color: var(--muted);
-    }
-    .wa-vol-wrap input, .wa-seek-bar {
-      width: 100%;
-      accent-color: var(--accent);
-      cursor: pointer;
-    }
-    .wa-mini-toggle {
-      font-family: ui-monospace, Consolas, monospace;
-      font-size: 0.7rem;
-      font-weight: 800;
-      padding: 4px 8px;
-      border-radius: 5px;
-      border: 1px solid var(--chassis-border);
-      background: linear-gradient(180deg, var(--btn-top), var(--btn-bot));
-      color: var(--btn-text);
-      cursor: pointer;
-    }
-    .wa-mini-toggle.lit {
-      box-shadow: 0 0 8px var(--accent);
-      border-color: var(--accent);
-    }
-    .wa-seek-wrap {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      font-size: 0.72rem;
-      font-family: ui-monospace, Consolas, monospace;
-      color: var(--muted);
-    }
-    .wa-transport {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 6px;
-      flex-wrap: wrap;
-    }
-    .wa-btn-group {
-      display: flex;
-      gap: 4px;
-      flex-wrap: wrap;
-    }
-    .wa-btn {
-      font: inherit;
-      font-size: 0.85rem;
-      font-weight: 800;
-      padding: 7px 12px;
-      border-radius: 6px;
-      border: 1px solid rgba(0,0,0,0.45);
-      background: linear-gradient(180deg, var(--btn-top), var(--btn-bot));
-      color: var(--btn-text);
-      cursor: pointer;
-      box-shadow: inset 0 1px 0 rgba(255,255,255,0.55), 0 2px 4px rgba(0,0,0,0.35);
-    }
-    .wa-btn:active { transform: translateY(1px); }
-    .wa-btn.on {
-      background: var(--accent);
-      color: var(--accent-fg);
-    }
-
-    /* Playlist Editor / Tracklist */
-    .wa-playlist-box {
-      background: var(--pl-bg);
-      margin: 10px 10px 0;
-      border: 2px inset rgba(0, 0, 0, 0.7);
-      border-radius: 6px;
-      max-height: 410px;
-      overflow-y: auto;
-      font-family: "Cascadia Mono", Consolas, ui-monospace, monospace;
-      font-size: 0.8rem;
-    }
-    .wa-track {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      padding: 7px 10px;
-      color: var(--pl-text);
-      cursor: pointer;
-      border-bottom: 1px solid rgba(255,255,255,0.03);
-    }
-    .wa-track:hover { background: rgba(255, 255, 255, 0.06); }
-    .wa-track.active {
-      background: var(--pl-active-bg);
-      color: var(--pl-active-text);
-      font-weight: 700;
-    }
-    .wa-track-name {
-      min-width: 0;
-      overflow: hidden;
-      text-overflow: ellipsis;
-      white-space: nowrap;
-      flex: 1;
-    }
-    .wa-track-meta {
-      white-space: nowrap;
-      font-size: 0.74rem;
-      opacity: 0.85;
-    }
-    .wa-pl-footer {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      padding: 8px 10px 10px;
-      flex-wrap: wrap;
-    }
-    .wa-pl-search {
-      flex: 1;
-      min-width: 150px;
-      background: var(--lcd-bg);
-      border: 1px solid var(--chassis-border);
-      color: var(--lcd-text);
-      padding: 5px 9px;
-      border-radius: 5px;
-      font-family: ui-monospace, Consolas, monospace;
-      font-size: 0.78rem;
-    }
-    .wa-pl-search:focus { outline: none; border-color: var(--accent); }
-    .wa-pl-count {
-      font-family: ui-monospace, Consolas, monospace;
-      font-size: 0.74rem;
-      color: var(--lcd-sub);
-    }
-
-    /* ========= DEEP DIVE INTERFACE TAB ========= */
     .view-panel { display: none; }
     .view-panel.active { display: block; }
 
+    /* ========= GUNMETAL HEAD-UNIT + SLIDE-OUT WINGS ========= */
+    .deck-stage {
+      display: flex;
+      align-items: stretch;
+      justify-content: center;
+      gap: 0;
+      margin: 12px auto 0;
+      max-width: 1180px;
+    }
+
+    /* Slide-Out Wing Base */
+    .wing {
+      width: 280px;
+      min-width: 260px;
+      max-width: 300px;
+      background: linear-gradient(180deg, var(--wing-top), var(--wing-bot));
+      border: 1px solid #59636d;
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.45), 0 12px 26px rgba(0,0,0,0.45);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      transition: width 0.25s ease, opacity 0.2s ease, min-width 0.25s ease;
+      margin: 12px 0;
+      height: 330px;
+    }
+    .wing-left {
+      border-radius: 10px 0 0 10px;
+      border-right: none;
+      color: var(--dark-text);
+    }
+    .wing-right {
+      border-radius: 0 10px 10px 0;
+      border-left: none;
+      background: linear-gradient(180deg, var(--wing-light-top), var(--wing-light-bot));
+      color: var(--dark-text);
+    }
+    .wing.collapsed {
+      width: 0;
+      min-width: 0;
+      opacity: 0;
+      border: none;
+      pointer-events: none;
+    }
+
+    .wing-header {
+      padding: 7px 10px;
+      font-size: 0.7rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      background: rgba(0, 0, 0, 0.14);
+      border-bottom: 1px solid rgba(0,0,0,0.18);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    /* Left Wing: 30-Min Segment Tracker + Sliders */
+    .segment-list {
+      flex: 1;
+      overflow-y: auto;
+      padding: 6px 8px;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+    .seg-item {
+      background: rgba(18, 24, 30, 0.14);
+      border: 1px solid rgba(0, 0, 0, 0.16);
+      border-radius: 6px;
+      padding: 6px 8px;
+      cursor: pointer;
+      transition: background 0.15s, border-color 0.15s;
+    }
+    .seg-item:hover { background: rgba(18, 24, 30, 0.24); }
+    .seg-item.active {
+      background: #18212a;
+      border-color: var(--cyan);
+      color: #eef6fb;
+      box-shadow: 0 0 10px rgba(24, 228, 245, 0.25);
+    }
+    .seg-time {
+      font-family: ui-monospace, Consolas, monospace;
+      font-size: 0.68rem;
+      font-weight: 800;
+      color: #0e3842;
+      display: flex;
+      justify-content: space-between;
+    }
+    .seg-item.active .seg-time { color: var(--cyan); }
+    .seg-desc {
+      font-size: 0.73rem;
+      line-height: 1.32;
+      margin-top: 2px;
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .wing-sliders {
+      padding: 7px 10px;
+      background: rgba(0,0,0,0.14);
+      border-top: 1px solid rgba(0,0,0,0.18);
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+    }
+    .wing-slider-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .wing-slider-row span { width: 46px; }
+    .wing-slider-row input { flex: 1; accent-color: #18212a; cursor: pointer; }
+
+    /* Right Wing: Brushed Silver Tracklist */
+    .pl-scroll {
+      flex: 1;
+      overflow-y: auto;
+      padding: 4px 0;
+      font-family: "Segoe UI", system-ui, sans-serif;
+      font-size: 0.77rem;
+    }
+    .pl-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      padding: 5px 10px;
+      cursor: pointer;
+      color: #1f262d;
+      border-bottom: 1px solid rgba(0,0,0,0.06);
+    }
+    .pl-row:hover { background: rgba(0,0,0,0.08); }
+    .pl-row.active {
+      background: #1b242d;
+      color: var(--cyan);
+      font-weight: 700;
+    }
+    .pl-row-title {
+      flex: 1;
+      min-width: 0;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .pl-row-size {
+      font-family: ui-monospace, Consolas, monospace;
+      font-size: 0.68rem;
+      opacity: 0.75;
+      white-space: nowrap;
+    }
+    .pl-bottom {
+      padding: 6px 8px;
+      background: rgba(0,0,0,0.12);
+      border-top: 1px solid rgba(0,0,0,0.16);
+      display: flex;
+      gap: 5px;
+      align-items: center;
+    }
+    .pl-bottom input {
+      flex: 1;
+      min-width: 0;
+      border: 1px solid rgba(0,0,0,0.28);
+      border-radius: 5px;
+      padding: 4px 7px;
+      font-size: 0.74rem;
+      background: rgba(255,255,255,0.72);
+      color: #111;
+    }
+    .pl-bottom input:focus { outline: none; border-color: #0e7490; background: #fff; }
+
+    /* Center Gunmetal Head Unit */
+    .head-unit-wrap {
+      display: flex;
+      align-items: center;
+      position: relative;
+      z-index: 2;
+    }
+    .pull-tab {
+      width: 18px;
+      height: 290px;
+      background: linear-gradient(180deg, #8b96a1, #5a646f);
+      border: 1px solid #3c444d;
+      color: #1b2128;
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      font-size: 10px;
+      font-weight: 900;
+      padding: 0;
+      user-select: none;
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.45);
+    }
+    .pull-tab:hover { filter: brightness(1.1); }
+    .pull-tab-left { border-radius: 6px 0 0 6px; border-right: none; }
+    .pull-tab-right { border-radius: 0 6px 6px 0; border-left: none; }
+
+    .head-unit {
+      width: 540px;
+      max-width: calc(100vw - 54px);
+      background: linear-gradient(180deg, var(--bezel-top) 0%, var(--bezel-mid) 14%, var(--bezel-bot) 100%);
+      border: 2px solid #20252b;
+      border-radius: 16px;
+      padding: 14px;
+      box-shadow:
+        0 18px 44px rgba(0, 0, 0, 0.65),
+        inset 0 2px 1px rgba(255, 255, 255, 0.28),
+        inset 0 -2px 4px rgba(0, 0, 0, 0.55);
+    }
+    .lcd-screen {
+      background: linear-gradient(180deg, var(--lcd-top), var(--lcd-bot));
+      border: 2px solid #101419;
+      border-radius: 10px;
+      padding: 14px;
+      box-shadow: inset 0 3px 12px rgba(0,0,0,0.75), 0 1px 0 rgba(255,255,255,0.12);
+      display: grid;
+      grid-template-columns: 112px 1fr;
+      gap: 14px;
+      min-height: 215px;
+    }
+    .lcd-art-col {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .album-art {
+      width: 110px;
+      height: 110px;
+      border-radius: 7px;
+      background: linear-gradient(135deg, #253447, #0e1721);
+      border: 1px solid #3c4e61;
+      overflow: hidden;
+      display: grid;
+      place-items: center;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.45);
+    }
+    .album-art img { width: 100%; height: 100%; object-fit: cover; }
+    .art-meta {
+      font-size: 0.72rem;
+      line-height: 1.38;
+      color: #b4c2cf;
+    }
+    .art-meta strong { color: #ffffff; display: block; font-size: 0.76rem; }
+
+    .lcd-main-col {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-width: 0;
+    }
+    .lcd-top-row {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .lcd-clock {
+      font-family: "Cascadia Mono", Consolas, ui-monospace, monospace;
+      font-size: 2.35rem;
+      font-weight: 500;
+      letter-spacing: 0.03em;
+      color: #eaf4fb;
+      line-height: 1;
+      text-shadow: 0 0 12px rgba(24, 228, 245, 0.22);
+    }
+    .lcd-specs {
+      display: flex;
+      gap: 14px;
+      font-family: ui-monospace, Consolas, monospace;
+      font-size: 0.7rem;
+      line-height: 1.35;
+      color: #8899a8;
+      text-transform: uppercase;
+    }
+    .lcd-specs .lit { color: #e2eff8; font-weight: 700; }
+
+    .lcd-track-title {
+      font-family: "Cascadia Mono", Consolas, ui-monospace, monospace;
+      font-size: 0.92rem;
+      color: #cfe0ec;
+      text-align: center;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      padding: 6px 4px;
+      border-top: 1px solid rgba(255,255,255,0.06);
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+      margin: 6px 0;
+    }
+    #spectrumCanvas {
+      width: 100%;
+      height: 44px;
+      display: block;
+    }
+
+    /* Bottom Transport + Cyan Progress Bar */
+    .hu-controls-row {
+      margin-top: 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .hu-btns {
+      display: flex;
+      gap: 4px;
+    }
+    .hu-btn {
+      width: 34px;
+      height: 30px;
+      border-radius: 5px;
+      border: 1px solid #1b2026;
+      background: linear-gradient(180deg, #98a3ae, #5d6772);
+      color: #101418;
+      font-size: 0.82rem;
+      font-weight: 900;
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+      padding: 0;
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.55), 0 2px 3px rgba(0,0,0,0.45);
+    }
+    .hu-btn:hover { filter: brightness(1.1); }
+    .hu-btn:active { transform: translateY(1px); }
+    .hu-btn.wide { width: auto; padding: 0 8px; font-size: 0.72rem; }
+    .hu-btn.active {
+      background: linear-gradient(180deg, #43f0ff, #0cb8cc);
+      color: #05161a;
+      box-shadow: 0 0 10px var(--cyan-glow);
+    }
+
+    .cyan-scrub-wrap {
+      flex: 1;
+      min-width: 140px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .cyan-track {
+      position: relative;
+      flex: 1;
+      height: 12px;
+      background: #12171c;
+      border-radius: 999px;
+      border: 1px solid #485461;
+      box-shadow: inset 0 2px 4px rgba(0,0,0,0.8);
+      overflow: hidden;
+    }
+    .cyan-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #06b6d4, var(--cyan));
+      box-shadow: 0 0 10px var(--cyan-glow);
+      pointer-events: none;
+    }
+    .cyan-range {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      opacity: 0;
+      cursor: pointer;
+      margin: 0;
+    }
+    .hu-dur {
+      font-family: ui-monospace, Consolas, monospace;
+      font-size: 0.72rem;
+      color: #b4c2cf;
+      min-width: 44px;
+      text-align: right;
+    }
+
+    /* ========= DEEP DIVE INTERFACE TAB ========= */
     .section-title {
       font-size: 0.76rem;
       font-weight: 700;
@@ -500,209 +497,114 @@
     }
     .continue-strip { display: none; margin-bottom: 18px; }
     .continue-strip.has-items { display: block; }
-    .continue-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
-      gap: 10px;
-    }
+    .continue-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 10px; }
     .continue-card {
-      background: var(--card);
-      border: 1px solid var(--accent);
-      border-radius: 10px;
-      padding: 12px 14px;
-      cursor: pointer;
+      background: var(--card); border: 1px solid var(--cyan);
+      border-radius: 10px; padding: 12px 14px; cursor: pointer;
     }
-    .mini-bar {
-      height: 4px;
-      background: rgba(128,128,128,0.2);
-      border-radius: 999px;
-      overflow: hidden;
-      margin-top: 8px;
-    }
-    .mini-bar > div { height: 100%; background: var(--accent); }
-
+    .mini-bar { height: 4px; background: rgba(255,255,255,0.1); border-radius: 999px; overflow: hidden; margin-top: 8px; }
+    .mini-bar > div { height: 100%; background: var(--cyan); }
     .controls { display: flex; flex-direction: column; gap: 10px; margin-bottom: 14px; }
     .search-row { display: flex; gap: 8px; flex-wrap: wrap; }
     .search-input, select.sort-select {
-      background: var(--card);
-      border: 1px solid var(--chassis-border);
-      color: var(--text);
-      padding: 9px 12px;
-      border-radius: 9px;
-      font: inherit;
-      font-size: 0.88rem;
+      background: var(--card); border: 1px solid var(--border); color: var(--text);
+      padding: 9px 12px; border-radius: 9px; font: inherit; font-size: 0.88rem;
     }
     .search-input { flex: 1; min-width: 210px; }
     .pill-row { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 3px; scrollbar-width: none; }
     .pill-row::-webkit-scrollbar { display: none; }
     .pill {
-      white-space: nowrap;
-      padding: 5px 12px;
-      border-radius: 999px;
-      font-size: 0.78rem;
-      background: var(--card);
-      border: 1px solid var(--chassis-border);
-      color: var(--muted);
-      cursor: pointer;
+      white-space: nowrap; padding: 5px 12px; border-radius: 999px; font-size: 0.78rem;
+      background: var(--card); border: 1px solid var(--border); color: var(--muted); cursor: pointer;
     }
-    .pill.active {
-      background: var(--accent);
-      border-color: var(--accent);
-      color: var(--accent-fg);
-      font-weight: 700;
-    }
+    .pill.active { background: var(--cyan); border-color: var(--cyan); color: #05161a; font-weight: 700; }
     .ep-list { display: flex; flex-direction: column; gap: 10px; }
     .ep-card {
-      background: var(--card);
-      border: 1px solid var(--chassis-border);
-      border-radius: 11px;
-      padding: 13px 15px;
-      display: flex;
-      gap: 12px;
-      align-items: flex-start;
+      background: var(--card); border: 1px solid var(--border); border-radius: 11px;
+      padding: 13px 15px; display: flex; gap: 12px; align-items: flex-start;
     }
-    .ep-card.playing { border-color: var(--accent); }
+    .ep-card.playing { border-color: var(--cyan); }
     .play-circle {
-      width: 40px; height: 40px; min-width: 40px;
-      border-radius: 50%;
-      background: var(--chassis);
-      border: 1px solid var(--chassis-border);
-      color: var(--accent);
-      display: grid; place-items: center;
-      cursor: pointer;
-      font-size: 14px;
+      width: 40px; height: 40px; min-width: 40px; border-radius: 50%;
+      background: #2f3842; border: 1px solid #4c5866; color: var(--cyan);
+      display: grid; place-items: center; cursor: pointer; font-size: 14px;
     }
-    .ep-card.playing .play-circle { background: var(--accent); color: var(--accent-fg); border-color: var(--accent); }
+    .ep-card.playing .play-circle { background: var(--cyan); color: #05161a; border-color: var(--cyan); }
     .ep-body { flex: 1; min-width: 0; }
     .ep-meta { display: flex; gap: 8px; flex-wrap: wrap; font-size: 0.75rem; color: var(--muted); margin-bottom: 4px; }
-    .date-badge { font-family: ui-monospace, Consolas, monospace; color: var(--accent); font-weight: 700; }
-    .cc-badge {
-      padding: 1px 6px; border-radius: 4px;
-      background: rgba(56, 189, 248, 0.16); color: #38bdf8;
-      font-weight: 700; font-size: 0.68rem;
-    }
+    .date-badge { font-family: ui-monospace, Consolas, monospace; color: var(--cyan); font-weight: 700; }
+    .cc-badge { padding: 1px 6px; border-radius: 4px; background: rgba(24,228,245,0.15); color: var(--cyan); font-weight: 700; font-size: 0.68rem; }
     .ep-title { font-size: 0.96rem; font-weight: 650; margin: 0 0 5px; }
     .ep-summary { margin: 0 0 8px; font-size: 0.85rem; opacity: 0.88; line-height: 1.48; }
     .topic-row { display: flex; gap: 6px; flex-wrap: wrap; }
     .topic-tag {
       font-size: 0.72rem; padding: 2px 8px; border-radius: 999px;
-      background: var(--chassis-dark); border: 1px solid var(--chassis-border);
-      color: var(--muted); cursor: pointer;
+      background: #1a2026; border: 1px solid var(--border); color: var(--muted); cursor: pointer;
     }
-    .topic-tag:hover { border-color: var(--accent); color: var(--accent); }
+    .topic-tag:hover { border-color: var(--cyan); color: var(--cyan); }
+
+    /* Hover Popout Card */
+    .hover-popout {
+      position: fixed; z-index: 90; width: 320px; max-width: calc(100vw - 24px);
+      background: #192027; border: 2px solid var(--cyan); border-radius: 11px;
+      padding: 13px 15px; box-shadow: 0 14px 36px rgba(0, 0, 0, 0.7);
+      pointer-events: none; opacity: 0; transform: translateY(4px);
+      transition: opacity 0.14s ease, transform 0.14s ease;
+    }
+    .hover-popout.show { opacity: 1; transform: translateY(0); }
+    .hp-date { font-family: ui-monospace, Consolas, monospace; font-size: 0.74rem; font-weight: 700; color: var(--cyan); margin-bottom: 4px; display: flex; justify-content: space-between; }
+    .hp-title { font-size: 0.92rem; font-weight: 700; color: #fff; margin-bottom: 6px; line-height: 1.3; }
+    .hp-summary { font-size: 0.8rem; color: #d5e0ea; line-height: 1.48; margin-bottom: 8px; }
+    .hp-topics { display: flex; flex-wrap: wrap; gap: 5px; }
+    .hp-tag { font-size: 0.7rem; padding: 2px 7px; border-radius: 999px; background: #10151a; border: 1px solid #35414d; color: #9eb0c0; }
 
     /* Overlays (CC, Car Mode, Sync Modal) */
     .cc-overlay, .car-overlay {
-      position: fixed; inset: 0; background: #000000; z-index: 100;
-      display: none; flex-direction: column;
+      position: fixed; inset: 0; background: #000000; z-index: 100; display: none; flex-direction: column;
     }
     .cc-overlay.open, .car-overlay.open { display: flex; }
-    .cc-header {
-      display: flex; align-items: center; justify-content: space-between;
-      gap: 10px; padding: 14px 18px; border-bottom: 1px solid #1a1a1a; background: #050505; color: #fff;
-    }
+    .cc-header { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 14px 18px; border-bottom: 1px solid #1a1a1a; background: #050505; color: #fff; }
     .cc-lines { flex: 1; overflow-y: auto; padding: 24px 20px 140px; max-width: 820px; width: 100%; margin: 0 auto; }
     .cc-cue { padding: 10px 14px; border-radius: 10px; margin-bottom: 6px; color: #6b7280; cursor: pointer; line-height: 1.45; }
-    .cc-cue.active { color: #ffffff; background: rgba(245, 158, 11, 0.16); font-weight: 600; }
-    .cc-time { font-size: 0.72em; font-family: ui-monospace, Consolas, monospace; color: #f5b841; margin-right: 10px; }
+    .cc-cue.active { color: #ffffff; background: rgba(24, 228, 245, 0.14); font-weight: 600; }
+    .cc-time { font-size: 0.72em; font-family: ui-monospace, Consolas, monospace; color: var(--cyan); margin-right: 10px; }
 
-    .car-overlay {
-      z-index: 110; justify-content: space-between;
-      padding: 20px 18px calc(24px + env(safe-area-inset-bottom)); color: #fff;
-    }
+    .car-overlay { z-index: 110; justify-content: space-between; padding: 20px 18px calc(24px + env(safe-area-inset-bottom)); color: #fff; }
     .car-top { display: flex; justify-content: space-between; align-items: center; }
     .car-info { text-align: center; padding: 12px 6px; }
-    .car-date { font-size: 1.05rem; font-family: ui-monospace, Consolas, monospace; color: #fbbf24; font-weight: 700; margin-bottom: 6px; }
+    .car-date { font-size: 1.05rem; font-family: ui-monospace, Consolas, monospace; color: var(--cyan); font-weight: 700; margin-bottom: 6px; }
     .car-title { font-size: 1.55rem; font-weight: 800; line-height: 1.25; margin-bottom: 10px; }
     .car-time { font-size: 1.15rem; font-family: ui-monospace, Consolas, monospace; color: #9ca3af; }
     .car-controls { display: grid; grid-template-columns: 1fr 1.35fr 1fr; gap: 14px; max-width: 640px; width: 100%; margin: 0 auto; }
-    .car-btn { min-height: 96px; font-size: 1.35rem; font-weight: 800; border-radius: 18px; background: #181c26; border: 2px solid #2d3748; color: #fff; cursor: pointer; }
-    .car-btn-play { min-height: 116px; font-size: 1.8rem; background: #f5b841; border-color: #f5b841; color: #090b10; }
+    .car-btn { min-height: 96px; font-size: 1.35rem; font-weight: 800; border-radius: 18px; background: #181e25; border: 2px solid #2d3748; color: #fff; cursor: pointer; }
+    .car-btn-play { min-height: 116px; font-size: 1.8rem; background: var(--cyan); border-color: var(--cyan); color: #05161a; }
     .car-row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; max-width: 640px; width: 100%; margin: 14px auto 0; }
-    .car-btn-sm { min-height: 68px; font-size: 1.05rem; font-weight: 700; border-radius: 14px; background: #121620; border: 1px solid #2d3748; color: #e5e7eb; cursor: pointer; }
+    .car-btn-sm { min-height: 68px; font-size: 1.05rem; font-weight: 700; border-radius: 14px; background: #12171d; border: 1px solid #2d3748; color: #e5e7eb; cursor: pointer; }
 
-    .modal-backdrop {
-      position: fixed; inset: 0; background: rgba(0, 0, 0, 0.72); backdrop-filter: blur(4px);
-      z-index: 120; display: none; place-items: center; padding: 16px;
-    }
+    .modal-backdrop { position: fixed; inset: 0; background: rgba(0,0,0,0.72); backdrop-filter: blur(4px); z-index: 120; display: none; place-items: center; padding: 16px; }
     .modal-backdrop.open { display: grid; }
-    .modal-card {
-      background: var(--card); border: 1px solid var(--chassis-border);
-      border-radius: 14px; padding: 20px; max-width: 420px; width: 100%; color: var(--text);
-    }
+    .modal-card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 20px; max-width: 420px; width: 100%; color: var(--text); }
     .modal-card h3 { margin: 0 0 8px; font-size: 1.05rem; }
     .modal-card p { margin: 0 0 14px; font-size: 0.84rem; color: var(--muted); line-height: 1.45; }
     .sync-input-row { display: flex; gap: 8px; margin-bottom: 12px; }
-    .sync-input-row input {
-      flex: 1; background: var(--lcd-bg); border: 1px solid var(--chassis-border); color: var(--lcd-text);
-      padding: 10px 12px; border-radius: 9px; font-family: ui-monospace, Consolas, monospace;
-      text-transform: uppercase; letter-spacing: 0.08em;
-    }
+    .sync-input-row input { flex: 1; background: #12171c; border: 1px solid var(--border); color: var(--cyan); padding: 10px 12px; border-radius: 9px; font-family: ui-monospace, Consolas, monospace; text-transform: uppercase; letter-spacing: 0.08em; }
     .sync-badge { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #22c55e; margin-right: 5px; }
-    .empty { text-align: center; padding: 36px 16px; color: var(--muted); }
+    .empty { text-align: center; padding: 28px 14px; color: var(--muted); font-size: 0.82rem; }
     .load-more-wrap { text-align: center; margin-top: 16px; }
 
-    /* Hover Side Popout Summary Card */
-    .hover-popout {
-      position: fixed;
-      z-index: 90;
-      width: 320px;
-      max-width: calc(100vw - 24px);
-      background: var(--card);
-      border: 2px solid var(--accent);
-      border-radius: 11px;
-      padding: 13px 15px;
-      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.65);
-      pointer-events: none;
-      opacity: 0;
-      transform: translateY(4px);
-      transition: opacity 0.14s ease, transform 0.14s ease;
+    /* Mobile & Tablet Responsive Stacking */
+    @media (max-width: 980px) {
+      .deck-stage { flex-direction: column; align-items: center; gap: 12px; }
+      .pull-tab { display: none; }
+      .head-unit { width: 100%; max-width: 600px; }
+      .wing { width: 100%; max-width: 600px; min-width: 0; margin: 0; border-radius: 12px !important; border: 1px solid #59636d !important; height: 290px; }
+      .wing.collapsed { display: none; }
     }
-    .hover-popout.show {
-      opacity: 1;
-      transform: translateY(0);
-    }
-    .hp-date {
-      font-family: ui-monospace, Consolas, monospace;
-      font-size: 0.74rem;
-      font-weight: 700;
-      color: var(--accent);
-      margin-bottom: 4px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-    .hp-title {
-      font-size: 0.92rem;
-      font-weight: 700;
-      color: var(--text);
-      margin-bottom: 6px;
-      line-height: 1.3;
-    }
-    .hp-summary {
-      font-size: 0.8rem;
-      color: var(--text);
-      opacity: 0.9;
-      line-height: 1.48;
-      margin-bottom: 8px;
-    }
-    .hp-topics {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 5px;
-    }
-    .hp-tag {
-      font-size: 0.7rem;
-      padding: 2px 7px;
-      border-radius: 999px;
-      background: var(--chassis-dark);
-      border: 1px solid var(--chassis-border);
-      color: var(--muted);
-    }
-
-    @media (max-width: 560px) {
-      .wa-lcd-grid { grid-template-columns: 1fr; }
-      .wa-clock { font-size: 1.3rem; }
+    @media (max-width: 520px) {
+      .lcd-screen { grid-template-columns: 1fr; }
+      .lcd-art-col { flex-direction: row; align-items: center; }
+      .album-art { width: 68px; height: 68px; }
+      .lcd-clock { font-size: 1.85rem; }
     }
   </style>
 </head>
@@ -720,94 +622,108 @@
         <button id="tabDeep" class="tab-btn" onclick="switchTab('deep')">🔍 Deep Dive Interface</button>
       </div>
       <div class="util-btns">
-        <button id="skinBtn" class="util-btn" onclick="cycleSkin()">🎨 Skin: Winamp</button>
         <button id="syncBtn" class="util-btn" onclick="openSyncModal()">☁️ Sync</button>
         <button class="util-btn" onclick="openCarMode()">🚗 Car Mode</button>
-        <button id="installBtn" class="util-btn" style="display:none; background:var(--accent); color:var(--accent-fg); border-color:var(--accent);" onclick="installPWA()">📲 Install</button>
+        <button id="installBtn" class="util-btn" style="display:none; background:var(--cyan); color:#05161a; border-color:var(--cyan);" onclick="installPWA()">📲 Install</button>
       </div>
     </nav>
 
-    <!-- ========= TAB 1: SIMPLE WINAMP-STYLE FRONT PAGE ========= -->
+    <!-- ========= TAB 1: SLEEK GUNMETAL HEAD-UNIT + SIDE WINGS ========= -->
     <section id="viewPlayer" class="view-panel active">
-      <div class="winamp-stack">
-        <!-- Main Player Deck -->
-        <div class="wa-window">
-          <div class="wa-titlebar">
-            <span>⚡</span>
-            <div class="wa-stripes"></div>
-            <span>RUSSMARTIN.STREAM</span>
-            <div class="wa-stripes"></div>
-            <span id="skinTag" style="opacity:0.75;">v1.0</span>
+      <div class="deck-stage">
+        <!-- LEFT WING: Live 30-Minute Segment Tracker + Controls -->
+        <aside id="wingLeft" class="wing wing-left">
+          <div class="wing-header">
+            <span>⏱ 30-Min Segment Tracker</span>
+            <span id="segBadge" style="opacity:0.75;">LIVE</span>
           </div>
-          <div class="wa-deck">
-            <div class="wa-lcd-grid">
-              <div class="wa-lcd-left">
-                <div class="wa-time-row">
-                  <span id="waStateIcon" class="wa-state-icon">⏹</span>
-                  <span id="waClock" class="wa-clock">0:00</span>
+          <div id="segmentList" class="segment-list">
+            <div class="empty" style="color:#2b3540;">Play an episode to track its 30-minute show segments here.</div>
+          </div>
+          <div class="wing-sliders">
+            <div class="wing-slider-row">
+              <span>VOLUME</span>
+              <input id="volSlider" type="range" min="0" max="1" step="0.02" value="1" oninput="setVolume(this.value)" />
+            </div>
+            <div class="wing-slider-row">
+              <span>SPEED</span>
+              <input id="speedSlider" type="range" min="0" max="4" step="1" value="0" oninput="setSpeedIdx(this.value)" />
+              <span id="speedLabel" style="width:32px; text-align:right;">1.0x</span>
+            </div>
+          </div>
+        </aside>
+
+        <!-- CENTER GUNMETAL HEAD UNIT -->
+        <div class="head-unit-wrap">
+          <button id="pullLeft" class="pull-tab pull-tab-left" onclick="toggleWing('left')" title="Toggle Segment Tracker">◀</button>
+
+          <div class="head-unit">
+            <div class="lcd-screen">
+              <div class="lcd-art-col">
+                <div class="album-art">
+                  <img src="/icon.svg" alt="RMS" />
                 </div>
-                <canvas id="spectrumCanvas" width="160" height="32"></canvas>
+                <div class="art-meta">
+                  <strong>Russ Martin Show</strong>
+                  <div id="lcdDate">Archive Ready</div>
+                  <div id="lcdSize" style="opacity:0.75;">120+ Shows</div>
+                </div>
               </div>
-              <div class="wa-lcd-right">
-                <div class="wa-marquee-box">
-                  <span id="waMarquee" class="wa-marquee-text">Select a show from the playlist below...</span>
-                </div>
-                <div class="wa-tech-row">
-                  <div><span class="wa-badge">128</span> kbps <span class="wa-badge">44</span> kHz</div>
-                  <div style="color:var(--lcd-text); font-weight:700;">stereo</div>
-                </div>
-                <div class="wa-sliders-row">
-                  <div class="wa-vol-wrap">
-                    <span>🔊</span>
-                    <input id="volSlider" type="range" min="0" max="1" step="0.02" value="1" oninput="setVolume(this.value)" />
+
+              <div class="lcd-main-col">
+                <div class="lcd-top-row">
+                  <div id="lcdClock" class="lcd-clock">00:00</div>
+                  <div class="lcd-specs">
+                    <div>44 KHZ<br>128 KBPS<br>MP3</div>
+                    <div>MONO<br><span class="lit">STEREO</span></div>
                   </div>
-                  <button id="speedBtn" class="wa-mini-toggle" onclick="cycleSpeed()">1.0x</button>
-                  <button id="sleepBtn" class="wa-mini-toggle" onclick="cycleSleep()">💤</button>
-                  <button id="ccBtn" class="wa-mini-toggle" onclick="openCaptions()" disabled>CC</button>
                 </div>
+
+                <div id="lcdTitle" class="lcd-track-title">Select a track from the playlist &rarr;</div>
+
+                <canvas id="spectrumCanvas" width="360" height="44"></canvas>
               </div>
             </div>
 
-            <!-- Seek Bar -->
-            <div class="wa-seek-wrap">
-              <span id="curTime">0:00</span>
-              <input id="scrubBar" class="wa-seek-bar" type="range" min="0" max="100" value="0" step="1" oninput="seekTo(this.value)" />
-              <span id="durTime">0:00</span>
-            </div>
-
-            <!-- Transport Controls -->
-            <div class="wa-transport">
-              <div class="wa-btn-group">
-                <button class="wa-btn" onclick="playAdjacent(-1)" title="Previous">⏮</button>
-                <button id="waPlayBtn" class="wa-btn" onclick="togglePlay()" title="Play / Pause">▶</button>
-                <button class="wa-btn" onclick="stopPlayback()" title="Stop">⏹</button>
-                <button class="wa-btn" onclick="playAdjacent(1)" title="Next">⏭</button>
-                <button class="wa-btn" onclick="skip(-15)" title="Back 15s">-15s</button>
-                <button class="wa-btn" onclick="skip(30)" title="Forward 30s">+30s</button>
+            <!-- Transport + Cyan Progress Bar -->
+            <div class="hu-controls-row">
+              <div class="hu-btns">
+                <button class="hu-btn" onclick="playAdjacent(-1)" title="Previous">⏮</button>
+                <button id="huPlayBtn" class="hu-btn" onclick="togglePlay()" title="Play / Pause">▶</button>
+                <button class="hu-btn" onclick="stopPlayback()" title="Stop">⏹</button>
+                <button class="hu-btn" onclick="playAdjacent(1)" title="Next">⏭</button>
+                <button class="hu-btn wide" onclick="skip(-15)" title="Back 15s">-15</button>
+                <button class="hu-btn wide" onclick="skip(30)" title="Forward 30s">+30</button>
+                <button id="ccBtn" class="hu-btn wide" onclick="openCaptions()" title="Live Captions" disabled>CC</button>
               </div>
-              <div class="wa-btn-group">
-                <button id="shuffleBtn" class="wa-btn" onclick="toggleShuffle()">SHUFFLE</button>
-                <button id="repeatBtn" class="wa-btn" onclick="toggleRepeat()">🔁</button>
+
+              <div class="cyan-scrub-wrap">
+                <div class="cyan-track">
+                  <div id="cyanFill" class="cyan-fill"></div>
+                  <input id="scrubBar" class="cyan-range" type="range" min="0" max="100" value="0" step="1" oninput="seekTo(this.value)" />
+                </div>
+                <span id="durTime" class="hu-dur">0:00</span>
               </div>
             </div>
           </div>
+
+          <button id="pullRight" class="pull-tab pull-tab-right" onclick="toggleWing('right')" title="Toggle Tracklist">▶</button>
         </div>
 
-        <!-- Playlist / Tracklist Window -->
-        <div class="wa-window">
-          <div class="wa-titlebar">
-            <div class="wa-stripes"></div>
-            <span>PLAYLIST TRACKLIST</span>
-            <div class="wa-stripes"></div>
+        <!-- RIGHT WING: Brushed Silver Tracklist -->
+        <aside id="wingRight" class="wing wing-right">
+          <div class="wing-header">
+            <span>Tracklist</span>
+            <span id="plCount">0 tracks</span>
           </div>
-          <div id="waPlaylist" class="wa-playlist-box">
-            <div class="empty">Loading archive tracks...</div>
+          <div id="plScroll" class="pl-scroll">
+            <div class="empty" style="color:#374151;">Loading tracks...</div>
           </div>
-          <div class="wa-pl-footer">
-            <input id="plFilter" class="wa-pl-search" type="search" placeholder="Quick filter tracklist (year, topic, date)..." oninput="renderPlaylist()" />
-            <span id="plCount" class="wa-pl-count">0 tracks</span>
+          <div class="pl-bottom">
+            <input id="plFilter" type="search" placeholder="Filter year, topic..." oninput="renderPlaylist()" />
+            <button class="hu-btn wide" id="shuffleBtn" onclick="toggleShuffle()" title="Shuffle">🔀</button>
           </div>
-        </div>
+        </aside>
       </div>
     </section>
 
@@ -846,8 +762,6 @@
   </div>
 
   <audio id="audioEl" preload="metadata" crossorigin="anonymous"></audio>
-
-  <!-- Floating Hover Summary Popout -->
   <div id="hoverPopout" class="hover-popout"></div>
 
   <!-- Fullscreen Black-Screen Captions Overlay -->
@@ -869,7 +783,7 @@
   <!-- Car Mode Overlay -->
   <div id="carOverlay" class="car-overlay">
     <div class="car-top">
-      <span style="font-weight:800; letter-spacing:0.08em; color:#fca5a5;">🚗 CAR MODE</span>
+      <span style="font-weight:800; letter-spacing:0.08em; color:var(--cyan);">🚗 CAR MODE</span>
       <button class="util-btn" onclick="closeCarMode()" style="padding:10px 18px; font-size:1rem;">✕ Exit</button>
     </div>
     <div class="car-info">
@@ -903,7 +817,7 @@
       <div style="display:flex; gap:8px; justify-content:flex-end;">
         <button class="util-btn" onclick="disconnectSync()">Disconnect</button>
         <button class="util-btn" onclick="closeSyncModal()">Cancel</button>
-        <button class="util-btn" style="background:var(--accent); color:var(--accent-fg); border-color:var(--accent);" onclick="connectSync()">Save &amp; Sync</button>
+        <button class="util-btn" style="background:var(--cyan); color:#05161a; border-color:var(--cyan);" onclick="connectSync()">Save &amp; Sync</button>
       </div>
     </div>
   </div>
@@ -911,18 +825,9 @@
   <script>
     const STORAGE_KEY = 'rms_player_progress_v1';
     const SYNC_CODE_KEY = 'rms_sync_code_v1';
-    const SKIN_KEY = 'rms_skin_v1';
-    const SKINS = [
-      { id: 'winamp', label: 'Winamp' },
-      { id: 'eagle', label: '97.1 Red' },
-      { id: 'matrix', label: 'Matrix' },
-      { id: 'synthwave', label: 'Synthwave' },
-      { id: 'silver', label: 'Silver' },
-    ];
     const SPEEDS = [1.0, 1.25, 1.5, 1.75, 2.0];
-    const SLEEP_OPTS = [0, 15, 30, 60];
 
-    let catalogMeta = { audio_base_url: 'https://audio.russmartin.stream', updated_at: '' };
+    let catalogMeta = { audio_base_url: 'https://russmartin.stream/media', updated_at: '' };
     let episodes = [];
     let filteredDeep = [];
     let visibleCount = 40;
@@ -930,11 +835,10 @@
     let selectedMode = 'all';
     let currentEp = null;
     let speedIdx = 0;
-    let sleepIdx = 0;
-    let sleepEndTime = null;
     let shuffleOn = false;
-    let repeatOn = false;
     let ccCues = [];
+    let segments30 = [];
+    let lastActiveSegIdx = -1;
     let ccFontSize = 20;
     let deferredPrompt = null;
     let syncCode = localStorage.getItem(SYNC_CODE_KEY) || '';
@@ -945,21 +849,14 @@
     let progressMap = {};
     try { progressMap = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}'); } catch {}
 
-    // Skin init
-    let skinIdx = Math.max(0, SKINS.findIndex(s => s.id === (localStorage.getItem(SKIN_KEY) || 'winamp')));
-    function applySkin() {
-      const s = SKINS[skinIdx];
-      document.documentElement.setAttribute('data-skin', s.id);
-      document.getElementById('skinBtn').textContent = `🎨 Skin: ${s.label}`;
-      localStorage.setItem(SKIN_KEY, s.id);
+    function toggleWing(side) {
+      const el = document.getElementById(side === 'left' ? 'wingLeft' : 'wingRight');
+      const collapsed = el.classList.toggle('collapsed');
+      const tab = document.getElementById(side === 'left' ? 'pullLeft' : 'pullRight');
+      if (side === 'left') tab.textContent = collapsed ? '▶' : '◀';
+      else tab.textContent = collapsed ? '◀' : '▶';
     }
-    function cycleSkin() {
-      skinIdx = (skinIdx + 1) % SKINS.length;
-      applySkin();
-    }
-    applySkin();
 
-    // Tabs
     function switchTab(tab) {
       document.getElementById('tabPlayer').classList.toggle('active', tab === 'player');
       document.getElementById('tabDeep').classList.toggle('active', tab === 'deep');
@@ -973,14 +870,14 @@
     }
 
     function fmtTime(sec) {
-      if (!isFinite(sec) || sec < 0) return '0:00';
+      if (!isFinite(sec) || sec < 0) return '00:00';
       const s = Math.floor(sec);
       const h = Math.floor(s / 3600);
       const m = Math.floor((s % 3600) / 60);
       const r = s % 60;
       return h > 0
         ? `${h}:${String(m).padStart(2, '0')}:${String(r).padStart(2, '0')}`
-        : `${m}:${String(r).padStart(2, '0')}`;
+        : `${String(m).padStart(2, '0')}:${String(r).padStart(2, '0')}`;
     }
 
     function esc(s) {
@@ -991,47 +888,42 @@
       return ep.title || (ep.air_date ? `${ep.air_date} — ${ep.subtitle || 'Full Off-Air Broadcast'}` : (ep.original_title || ep.id));
     }
 
-    // Animated Winamp Spectrum Analyzer
+    // Subtle Segmented Gunmetal LCD Equalizer Bars
     const specCanvas = document.getElementById('spectrumCanvas');
     const specCtx = specCanvas.getContext('2d');
-    const BAR_COUNT = 18;
-    const barHeights = new Array(BAR_COUNT).fill(2);
+    const BAR_COUNT = 26;
+    const barHeights = new Array(BAR_COUNT).fill(4);
     function drawSpectrum() {
-      const w = specCanvas.width;
-      const h = specCanvas.height;
+      const w = specCanvas.width, h = specCanvas.height;
       specCtx.clearRect(0, 0, w, h);
-      const style = getComputedStyle(document.documentElement);
-      const cLow = style.getPropertyValue('--spec-low').trim() || '#22c55e';
-      const cMid = style.getPropertyValue('--spec-mid').trim() || '#facc15';
-      const cHi = style.getPropertyValue('--spec-hi').trim() || '#ef4444';
-      const barW = Math.floor((w - BAR_COUNT * 2) / BAR_COUNT);
+      const barW = Math.floor((w - BAR_COUNT * 3) / BAR_COUNT);
       const playing = !audio.paused && !audio.ended && !!currentEp;
-
       for (let i = 0; i < BAR_COUNT; i++) {
         const target = playing
-          ? (Math.sin(Date.now() / 130 + i * 0.7) * 0.35 + Math.random() * 0.65) * h
-          : 2;
-        barHeights[i] += (target - barHeights[i]) * (playing ? 0.28 : 0.15);
-        const bh = Math.max(2, Math.min(h, barHeights[i]));
-        const x = i * (barW + 2) + 1;
-        const grad = specCtx.createLinearGradient(0, h, 0, 0);
-        grad.addColorStop(0, cLow);
-        grad.addColorStop(0.65, cMid);
-        grad.addColorStop(1, cHi);
-        specCtx.fillStyle = grad;
-        specCtx.fillRect(x, h - bh, barW, bh);
+          ? (Math.sin(Date.now() / 150 + i * 0.55) * 0.35 + Math.random() * 0.65) * h
+          : 5 + (i % 3) * 2;
+        barHeights[i] += (target - barHeights[i]) * (playing ? 0.24 : 0.12);
+        const bh = Math.max(4, Math.min(h, barHeights[i]));
+        const x = i * (barW + 3) + 2;
+        // Draw segmented horizontal blocks like a car-stereo LCD
+        const segH = 4, gap = 2;
+        const blocks = Math.floor(bh / (segH + gap));
+        for (let b = 0; b < blocks; b++) {
+          const y = h - (b + 1) * (segH + gap);
+          specCtx.fillStyle = playing
+            ? (b > 5 ? 'rgba(24, 228, 245, 0.72)' : 'rgba(130, 165, 190, 0.45)')
+            : 'rgba(120, 140, 160, 0.22)';
+          specCtx.fillRect(x, y, barW, segH);
+        }
       }
       requestAnimationFrame(drawSpectrum);
     }
     requestAnimationFrame(drawSpectrum);
 
     async function init() {
-      if ('serviceWorker' in navigator) {
-        navigator.serviceWorker.register('/sw.js').catch(() => {});
-      }
+      if ('serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js').catch(() => {});
       window.addEventListener('beforeinstallprompt', (e) => {
-        e.preventDefault();
-        deferredPrompt = e;
+        e.preventDefault(); deferredPrompt = e;
         document.getElementById('installBtn').style.display = 'inline-block';
       });
 
@@ -1041,38 +933,35 @@
         catalogMeta.audio_base_url = (data.audio_base_url || catalogMeta.audio_base_url).replace(/\/+$/, '');
         episodes = Array.isArray(data.episodes) ? data.episodes : Object.values(data.episodes || {});
         episodes.sort((a, b) => (a.air_date || '9999-99-99').localeCompare(b.air_date || '9999-99-99'));
+        document.getElementById('lcdSize').textContent = `${episodes.length} Shows`;
 
         buildYearPills();
         updateSyncButton();
         if (syncCode) await pullFromCloud(syncCode);
 
-        // Pre-select most recent paused episode (without auto-playing)
         const recent = episodes
           .filter(e => progressMap[e.id]?.time > 10 && !progressMap[e.id]?.completed)
           .sort((a, b) => (progressMap[b.id].updated || 0) - (progressMap[a.id].updated || 0))[0];
         if (recent) {
-          document.getElementById('waMarquee').textContent =
-            `Resume: ${displayTrackLabel(recent)} (${fmtTime(progressMap[recent.id].time)})`;
+          document.getElementById('lcdTitle').textContent = `Resume: ${displayTrackLabel(recent)}`;
+          document.getElementById('lcdDate').textContent = `${recent.air_date} (${fmtTime(progressMap[recent.id].time)})`;
         }
 
         renderPlaylist();
         renderContinue();
         resetAndRenderDeep();
       } catch {
-        document.getElementById('waPlaylist').innerHTML = `<div class="empty">Could not load catalog.json.</div>`;
+        document.getElementById('plScroll').innerHTML = `<div class="empty">Could not load catalog.json.</div>`;
       }
     }
 
     function installPWA() {
       if (!deferredPrompt) return;
       deferredPrompt.prompt();
-      deferredPrompt.userChoice.finally(() => {
-        deferredPrompt = null;
-        document.getElementById('installBtn').style.display = 'none';
-      });
+      deferredPrompt.userChoice.finally(() => { deferredPrompt = null; document.getElementById('installBtn').style.display = 'none'; });
     }
 
-    // ========= CLASSIC PLAYLIST RENDER =========
+    // ========= RIGHT WING PLAYLIST + HOVER POPOUT =========
     function getPlaylistTracks() {
       const q = (document.getElementById('plFilter')?.value || '').trim().toLowerCase();
       if (!q) return episodes;
@@ -1084,25 +973,20 @@
 
     function renderPlaylist() {
       const list = getPlaylistTracks();
-      const box = document.getElementById('waPlaylist');
+      const box = document.getElementById('plScroll');
       document.getElementById('plCount').textContent = `${list.length} tracks`;
-      if (!list.length) {
-        box.innerHTML = `<div class="empty">No matching tracks.</div>`;
-        return;
-      }
+      if (!list.length) { box.innerHTML = `<div class="empty" style="color:#374151;">No matching tracks.</div>`; return; }
       box.innerHTML = list.map((ep, idx) => {
         const isCur = currentEp && currentEp.id === ep.id;
         const p = progressMap[ep.id];
-        const statusMark = p?.completed ? '✓ ' : (p?.time > 15 ? '◔ ' : '');
-        const cc = ep.has_vtt ? '[CC] ' : '';
-        const notesIcon = ep.summary ? '📝 ' : '';
+        const mark = p?.completed ? '✓ ' : (p?.time > 15 ? '◔ ' : '');
         return `
-          <div class="wa-track ${isCur ? 'active' : ''}"
+          <div class="pl-row ${isCur ? 'active' : ''}"
                onclick="playEpisode('${ep.id}')"
                onmouseenter="showTrackPopout('${ep.id}', this)"
                onmouseleave="hideTrackPopout()">
-            <span class="wa-track-name">${idx + 1}. ${statusMark}${notesIcon}${esc(displayTrackLabel(ep))}</span>
-            <span class="wa-track-meta">${cc}${ep.size_mb ? ep.size_mb + ' MB' : ''}</span>
+            <span class="pl-row-title">${idx + 1}. ${mark}${esc(displayTrackLabel(ep))}</span>
+            <span class="pl-row-size">${ep.has_vtt ? 'CC' : (ep.size_mb ? ep.size_mb + 'M' : '')}</span>
           </div>
         `;
       }).join('');
@@ -1118,45 +1002,94 @@
         : '';
       const summaryHtml = ep.summary
         ? `<div class="hp-summary">${esc(ep.summary)}</div>`
-        : `<div class="hp-summary" style="color:var(--muted); font-style:italic;">Original off-air broadcast recording (${ep.size_mb || '?'} MB). AI show notes pending transcript analysis.</div>`;
+        : `<div class="hp-summary" style="color:#9eb0c0; font-style:italic;">Off-air broadcast (${ep.size_mb || '?'} MB). AI show notes pending transcription.</div>`;
       pop.innerHTML = `
-        <div class="hp-date">
-          <span>${esc(ep.air_date || 'Archive Broadcast')}</span>
-          <span>${ep.has_vtt ? 'CC Ready' : (ep.size_mb ? ep.size_mb + ' MB' : '')}</span>
-        </div>
+        <div class="hp-date"><span>${esc(ep.air_date || 'Archive')}</span><span>${ep.has_vtt ? 'CC Ready' : (ep.size_mb ? ep.size_mb + ' MB' : '')}</span></div>
         <div class="hp-title">${esc(ep.subtitle || ep.original_title || ep.title)}</div>
-        ${summaryHtml}
-        ${topicsHtml}
+        ${summaryHtml}${topicsHtml}
       `;
-
       const rowRect = rowEl.getBoundingClientRect();
-      const plRect = document.getElementById('waPlaylist').getBoundingClientRect();
+      const wingRect = document.getElementById('wingRight').getBoundingClientRect();
       const popW = 320;
-      const margin = 14;
-      let left = plRect.right + margin;
-      if (left + popW > window.innerWidth - 10) {
-        left = plRect.left - popW - margin;
-      }
-      if (left < 10) {
-        left = Math.max(10, Math.min(window.innerWidth - popW - 10, rowRect.left + 20));
-      }
+      let left = wingRect.right + 12;
+      if (left + popW > window.innerWidth - 10) left = wingRect.left - popW - 12;
+      if (left < 10) left = Math.max(10, Math.min(window.innerWidth - popW - 10, rowRect.left));
       pop.style.left = `${left}px`;
       pop.style.top = '0px';
       pop.classList.add('show');
-
       const popH = pop.offsetHeight || 160;
       let top = rowRect.top - 10;
-      if (top + popH > window.innerHeight - 12) {
-        top = Math.max(12, window.innerHeight - popH - 12);
-      }
+      if (top + popH > window.innerHeight - 12) top = Math.max(12, window.innerHeight - popH - 12);
       pop.style.top = `${Math.max(12, top)}px`;
     }
+    function hideTrackPopout() { document.getElementById('hoverPopout').classList.remove('show'); }
 
-    function hideTrackPopout() {
-      document.getElementById('hoverPopout').classList.remove('show');
+    // ========= LEFT WING: LIVE 30-MINUTE SEGMENT TRACKER =========
+    function buildSegments30(ep, cues, totalDur) {
+      const box = document.getElementById('segmentList');
+      const dur = isFinite(totalDur) && totalDur > 60 ? totalDur : 9000;
+      const blockSec = 1800; // 30 minutes
+      const count = Math.max(1, Math.ceil(dur / blockSec));
+      segments30 = [];
+
+      // Split episode summary sentences across blocks as fallback if no .vtt cues
+      const sumSentences = (ep.summary || '').split(/(?<=[.!?])\s+/).filter(Boolean);
+
+      for (let i = 0; i < count; i++) {
+        const start = i * blockSec;
+        const end = Math.min(dur, (i + 1) * blockSec);
+        let desc = '';
+        if (cues && cues.length) {
+          // Sample representative spoken highlight from middle of this 30-min block
+          const inBlock = cues.filter(c => c.start >= start && c.start < end && c.text.length > 18);
+          if (inBlock.length) {
+            const pickStart = Math.floor(inBlock.length * 0.25);
+            const snippet = inBlock.slice(pickStart, pickStart + 3).map(c => c.text).join(' ');
+            desc = `"${snippet.slice(0, 155)}${snippet.length > 155 ? '…' : ''}"`;
+          }
+        }
+        if (!desc) {
+          desc = sumSentences[i] || (i === 0 && ep.summary ? ep.summary : `Show Segment ${i + 1} (${fmtTime(start)} – ${fmtTime(end)})`);
+        }
+        segments30.push({ start, end, desc });
+      }
+
+      lastActiveSegIdx = -1;
+      document.getElementById('segBadge').textContent = cues && cues.length ? `${count} SEGMENTS` : `${count} BLOCKS`;
+      box.innerHTML = segments30.map((seg, idx) => `
+        <div class="seg-item" id="seg-${idx}" onclick="jumpSegment(${seg.start})">
+          <div class="seg-time"><span>${fmtTime(seg.start)} – ${fmtTime(seg.end)}</span><span>Seg ${idx + 1}</span></div>
+          <div class="seg-desc">${esc(seg.desc)}</div>
+        </div>
+      `).join('');
+      highlightActiveSegment(audio.currentTime || 0, true);
     }
 
-    // ========= DEEP DIVE RENDER =========
+    function highlightActiveSegment(curTime, forceScroll = false) {
+      if (!segments30.length) return;
+      let idx = 0;
+      for (let i = 0; i < segments30.length; i++) {
+        if (curTime >= segments30[i].start) idx = i;
+        else break;
+      }
+      if (idx === lastActiveSegIdx && !forceScroll) return;
+      if (lastActiveSegIdx >= 0) document.getElementById(`seg-${lastActiveSegIdx}`)?.classList.remove('active');
+      lastActiveSegIdx = idx;
+      const el = document.getElementById(`seg-${idx}`);
+      if (el) {
+        el.classList.add('active');
+        el.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      }
+    }
+
+    function jumpSegment(sec) {
+      if (!currentEp) return;
+      audio.currentTime = sec;
+      if (audio.paused) audio.play().catch(() => {});
+      highlightActiveSegment(sec, true);
+    }
+
+    // ========= DEEP DIVE INTERFACE =========
     function buildYearPills() {
       const years = Array.from(new Set(episodes.map(e => (e.air_date || '').slice(0, 4)).filter(Boolean))).sort();
       document.getElementById('yearPills').innerHTML =
@@ -1164,30 +1097,25 @@
           .concat(years.map(y => `<button class="pill" data-year="${y}" onclick="setYear('${y}')">${y}</button>`))
           .join('');
     }
-
     function setYear(y) {
       selectedYear = y;
       document.querySelectorAll('#yearPills .pill').forEach(p => p.classList.toggle('active', p.dataset.year === y));
       resetAndRenderDeep();
     }
-
     function setMode(m) {
       selectedMode = m;
       document.querySelectorAll('#modePills .pill').forEach(p => p.classList.toggle('active', p.dataset.mode === m));
       resetAndRenderDeep();
     }
-
     function filterByTopic(topic) {
       document.getElementById('searchBox').value = topic;
       resetAndRenderDeep();
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
-
     function resetAndRenderDeep() {
       visibleCount = 40;
       const q = (document.getElementById('searchBox').value || '').trim().toLowerCase();
       const sort = document.getElementById('sortSelect').value;
-
       filteredDeep = episodes.filter(ep => {
         if (selectedYear !== 'all' && !(ep.air_date || '').startsWith(selectedYear)) return false;
         if (selectedMode === 'notes' && !ep.summary) return false;
@@ -1199,16 +1127,11 @@
         }
         return true;
       });
-
-      filteredDeep.sort((a, b) => {
-        const da = a.air_date || '9999-99-99';
-        const db = b.air_date || '9999-99-99';
-        return sort === 'newest' ? db.localeCompare(da) : da.localeCompare(db);
-      });
-
+      filteredDeep.sort((a, b) => sort === 'newest'
+        ? (b.air_date || '').localeCompare(a.air_date || '')
+        : (a.air_date || '9999').localeCompare(b.air_date || '9999'));
       renderDeepList();
     }
-
     function renderContinue() {
       const inProg = episodes
         .filter(ep => progressMap[ep.id]?.time > 15 && !progressMap[ep.id]?.completed)
@@ -1229,14 +1152,9 @@
         `;
       }).join('');
     }
-
     function renderDeepList() {
       const el = document.getElementById('episodeList');
-      if (!filteredDeep.length) {
-        el.innerHTML = `<div class="empty">No episodes match your filter.</div>`;
-        document.getElementById('loadMoreWrap').style.display = 'none';
-        return;
-      }
+      if (!filteredDeep.length) { el.innerHTML = `<div class="empty">No episodes match your filter.</div>`; document.getElementById('loadMoreWrap').style.display = 'none'; return; }
       const slice = filteredDeep.slice(0, visibleCount);
       el.innerHTML = slice.map(ep => {
         const isCur = currentEp && currentEp.id === ep.id;
@@ -1262,15 +1180,28 @@
       }).join('');
       document.getElementById('loadMoreWrap').style.display = visibleCount < filteredDeep.length ? 'block' : 'none';
     }
-
     function showMore() { visibleCount += 50; renderDeepList(); }
 
     // ========= PLAYBACK ENGINE =========
-    function getAudioUrl(ep) {
-      return ep.audio_url || `${catalogMeta.audio_base_url}/audio/${encodeURIComponent(ep.filename)}`;
-    }
-    function getVttUrl(ep) {
-      return ep.vtt_url || `${catalogMeta.audio_base_url}/captions/${encodeURIComponent(ep.id)}.vtt`;
+    function getAudioUrl(ep) { return ep.audio_url || `${catalogMeta.audio_base_url}/audio/${encodeURIComponent(ep.filename)}`; }
+    function getVttUrl(ep) { return ep.vtt_url || `${catalogMeta.audio_base_url}/captions/${encodeURIComponent(ep.id)}.vtt`; }
+
+    async function loadEpisodeCues(ep) {
+      if (!ep.has_vtt) {
+        buildSegments30(ep, [], audio.duration);
+        return;
+      }
+      try {
+        const res = await fetch(getVttUrl(ep));
+        if (!res.ok) throw new Error();
+        const cues = parseVTT(await res.text());
+        if (currentEp && currentEp.id === ep.id) {
+          ccCues = cues;
+          buildSegments30(ep, cues, audio.duration);
+        }
+      } catch {
+        if (currentEp && currentEp.id === ep.id) buildSegments30(ep, [], audio.duration);
+      }
     }
 
     function playEpisode(id) {
@@ -1287,12 +1218,17 @@
       audio.addEventListener('loadedmetadata', function onMeta() {
         audio.removeEventListener('loadedmetadata', onMeta);
         if (resumeAt && resumeAt < audio.duration - 15) audio.currentTime = resumeAt;
+        buildSegments30(ep, ccCues, audio.duration);
       });
 
       audio.play().catch(() => {});
-      document.getElementById('waMarquee').textContent = displayTrackLabel(ep);
+      document.getElementById('lcdTitle').textContent = displayTrackLabel(ep);
+      document.getElementById('lcdDate').textContent = ep.air_date || 'Archive';
+      document.getElementById('lcdSize').textContent = ep.size_mb ? `${ep.size_mb} MB` : 'MP3';
       document.getElementById('ccBtn').disabled = !ep.has_vtt;
-      document.getElementById('ccBtn').classList.toggle('lit', !!ep.has_vtt);
+      document.getElementById('ccBtn').classList.toggle('active', !!ep.has_vtt);
+      buildSegments30(ep, [], 9000);
+      loadEpisodeCues(ep);
       updateMediaSession(ep);
       updateCarUI();
       renderPlaylist();
@@ -1311,63 +1247,41 @@
       if (audio.paused) audio.play().catch(() => {});
       else audio.pause();
     }
-
     function stopPlayback() {
-      audio.pause();
-      audio.currentTime = 0;
-      document.getElementById('waStateIcon').textContent = '⏹';
-      document.getElementById('waPlayBtn').textContent = '▶';
-      document.getElementById('waClock').textContent = '0:00';
+      audio.pause(); audio.currentTime = 0;
+      document.getElementById('huPlayBtn').textContent = '▶';
+      document.getElementById('lcdClock').textContent = '00:00';
+      document.getElementById('cyanFill').style.width = '0%';
     }
-
     function skip(delta) {
       if (!isFinite(audio.duration)) return;
       audio.currentTime = Math.max(0, Math.min(audio.duration, audio.currentTime + delta));
     }
-
     function seekTo(val) {
       if (!isFinite(audio.duration)) return;
       audio.currentTime = Number(val);
     }
-
     function setVolume(v) { audio.volume = Number(v); }
-
+    function setSpeedIdx(v) {
+      speedIdx = Number(v);
+      audio.playbackRate = SPEEDS[speedIdx];
+      document.getElementById('speedLabel').textContent = `${SPEEDS[speedIdx].toFixed(2).replace(/\.00$/, '.0')}x`;
+    }
     function toggleShuffle() {
       shuffleOn = !shuffleOn;
-      document.getElementById('shuffleBtn').classList.toggle('on', shuffleOn);
+      document.getElementById('shuffleBtn').classList.toggle('active', shuffleOn);
     }
-    function toggleRepeat() {
-      repeatOn = !repeatOn;
-      document.getElementById('repeatBtn').classList.toggle('on', repeatOn);
-    }
-
     function playRandom() {
       if (!episodes.length) return;
       playEpisode(episodes[Math.floor(Math.random() * episodes.length)].id);
     }
-
     function playAdjacent(delta) {
       const list = getPlaylistTracks();
       if (!list.length) return;
       if (shuffleOn) { playRandom(); return; }
       if (!currentEp) { playEpisode(list[0].id); return; }
       const idx = list.findIndex(e => e.id === currentEp.id);
-      const nextIdx = (idx + delta + list.length) % list.length;
-      playEpisode(list[nextIdx].id);
-    }
-
-    function cycleSpeed() {
-      speedIdx = (speedIdx + 1) % SPEEDS.length;
-      audio.playbackRate = SPEEDS[speedIdx];
-      document.getElementById('speedBtn').textContent = `${SPEEDS[speedIdx].toFixed(2).replace(/\.00$/, '.0')}x`;
-    }
-
-    function cycleSleep() {
-      sleepIdx = (sleepIdx + 1) % SLEEP_OPTS.length;
-      const mins = SLEEP_OPTS[sleepIdx];
-      sleepEndTime = mins ? Date.now() + mins * 60000 : null;
-      document.getElementById('sleepBtn').textContent = mins ? `💤${mins}m` : '💤';
-      document.getElementById('sleepBtn').classList.toggle('lit', !!mins);
+      playEpisode(list[(idx + delta + list.length) % list.length].id);
     }
 
     function updateMediaSession(ep) {
@@ -1387,55 +1301,35 @@
     }
 
     audio.addEventListener('play', () => {
-      document.getElementById('waStateIcon').textContent = '▶';
-      document.getElementById('waPlayBtn').textContent = '❚❚';
-      updateCarUI();
-      renderPlaylist();
-      renderDeepList();
+      document.getElementById('huPlayBtn').textContent = '❚❚';
+      updateCarUI(); renderPlaylist(); renderDeepList();
     });
     audio.addEventListener('pause', () => {
-      document.getElementById('waStateIcon').textContent = '❚❚';
-      document.getElementById('waPlayBtn').textContent = '▶';
+      document.getElementById('huPlayBtn').textContent = '▶';
       updateCarUI();
       if (currentEp) {
-        progressMap[currentEp.id] = {
-          time: audio.currentTime || 0,
-          duration: audio.duration || 0,
-          completed: audio.duration > 0 && audio.currentTime >= audio.duration - 30,
-          updated: Date.now()
-        };
-        saveProgressMap();
-        pushToCloud(true);
+        progressMap[currentEp.id] = { time: audio.currentTime || 0, duration: audio.duration || 0, completed: audio.duration > 0 && audio.currentTime >= audio.duration - 30, updated: Date.now() };
+        saveProgressMap(); pushToCloud(true);
       }
-      renderPlaylist();
-      renderContinue();
-      renderDeepList();
+      renderPlaylist(); renderContinue(); renderDeepList();
     });
 
     let lastSaveTs = 0;
     audio.addEventListener('timeupdate', () => {
-      const cur = audio.currentTime || 0;
-      const dur = audio.duration || 0;
-      document.getElementById('waClock').textContent = fmtTime(cur);
-      document.getElementById('curTime').textContent = fmtTime(cur);
+      const cur = audio.currentTime || 0, dur = audio.duration || 0;
+      document.getElementById('lcdClock').textContent = fmtTime(cur);
       document.getElementById('durTime').textContent = fmtTime(dur);
-      const scrub = document.getElementById('scrubBar');
-      if (dur > 0) { scrub.max = Math.floor(dur); scrub.value = Math.floor(cur); }
-      if (sleepEndTime && Date.now() >= sleepEndTime) {
-        audio.pause(); sleepEndTime = null; sleepIdx = 0;
-        document.getElementById('sleepBtn').textContent = '💤';
-        document.getElementById('sleepBtn').classList.remove('lit');
+      if (dur > 0) {
+        const scrub = document.getElementById('scrubBar');
+        scrub.max = Math.floor(dur); scrub.value = Math.floor(cur);
+        document.getElementById('cyanFill').style.width = `${Math.min(100, (cur / dur) * 100)}%`;
       }
       if (currentEp && Date.now() - lastSaveTs > 4000) {
         lastSaveTs = Date.now();
-        progressMap[currentEp.id] = {
-          time: cur, duration: dur,
-          completed: dur > 0 && cur >= dur - 30,
-          updated: Date.now()
-        };
-        saveProgressMap();
-        pushToCloud(false);
+        progressMap[currentEp.id] = { time: cur, duration: dur, completed: dur > 0 && cur >= dur - 30, updated: Date.now() };
+        saveProgressMap(); pushToCloud(false);
       }
+      highlightActiveSegment(cur);
       if (document.getElementById('carOverlay').classList.contains('open')) updateCarUI();
       if (document.getElementById('ccOverlay').classList.contains('open')) highlightActiveCue(cur);
     });
@@ -1443,10 +1337,8 @@
     audio.addEventListener('ended', () => {
       if (!currentEp) return;
       progressMap[currentEp.id] = { time: audio.duration || 0, duration: audio.duration || 0, completed: true, updated: Date.now() };
-      saveProgressMap();
-      pushToCloud(true);
-      if (repeatOn) { audio.currentTime = 0; audio.play().catch(() => {}); }
-      else playAdjacent(1);
+      saveProgressMap(); pushToCloud(true);
+      playAdjacent(1);
     });
 
     // ========= CAR MODE =========
@@ -1501,9 +1393,8 @@
         }
         if (changed) saveProgressMap();
         if (typeof data.speedIdx === 'number' && data.speedIdx >= 0 && data.speedIdx < SPEEDS.length) {
-          speedIdx = data.speedIdx;
-          audio.playbackRate = SPEEDS[speedIdx];
-          document.getElementById('speedBtn').textContent = `${SPEEDS[speedIdx].toFixed(2).replace(/\.00$/, '.0')}x`;
+          document.getElementById('speedSlider').value = data.speedIdx;
+          setSpeedIdx(data.speedIdx);
         }
       } catch {}
     }
@@ -1513,8 +1404,7 @@
       lastCloudPushTs = Date.now();
       try {
         await fetch(`/api/sync/${encodeURIComponent(syncCode)}`, {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
+          method: 'POST', headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({ progress: progressMap, lastEpisodeId: currentEp ? currentEp.id : null, speedIdx })
         });
       } catch {}
@@ -1522,18 +1412,12 @@
     async function connectSync() {
       const raw = (document.getElementById('syncCodeInput').value || '').trim().toUpperCase().replace(/[^A-Z0-9_-]/g, '');
       if (raw.length < 3) { document.getElementById('syncStatusMsg').textContent = 'Enter at least 3 letters or numbers.'; return; }
-      syncCode = raw;
-      localStorage.setItem(SYNC_CODE_KEY, syncCode);
-      updateSyncButton();
+      syncCode = raw; localStorage.setItem(SYNC_CODE_KEY, syncCode); updateSyncButton();
       document.getElementById('syncStatusMsg').textContent = 'Syncing...';
-      await pullFromCloud(syncCode);
-      await pushToCloud(true);
-      renderPlaylist(); renderContinue(); renderDeepList();
-      closeSyncModal();
+      await pullFromCloud(syncCode); await pushToCloud(true);
+      renderPlaylist(); renderContinue(); renderDeepList(); closeSyncModal();
     }
-    function disconnectSync() {
-      syncCode = ''; localStorage.removeItem(SYNC_CODE_KEY); updateSyncButton(); closeSyncModal();
-    }
+    function disconnectSync() { syncCode = ''; localStorage.removeItem(SYNC_CODE_KEY); updateSyncButton(); closeSyncModal(); }
 
     // ========= LIVE .VTT CAPTIONS =========
     function parseVttTime(ts) {
