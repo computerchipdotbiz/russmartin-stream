@@ -1,0 +1,17 @@
+{
+  "name": "The Russ Martin Show Archive",
+  "short_name": "RMS Stream",
+  "description": "Classic Russ Martin Show audio archive with AI show notes, topic search, and live synced captions.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#090b10",
+  "theme_color": "#090b10",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

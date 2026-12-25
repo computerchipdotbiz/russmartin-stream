@@ -1,0 +1,54 @@
+"""Build public/catalog.json from G:\My Drive\02_Media\Russ Martin Show\episodes_catalog.json."""
+import json
+import time
+from pathlib import Path
+
+ARCHIVE_DIR = Path(r"G:\My Drive\02_Media\Russ Martin Show")
+SOURCE_CATALOG = ARCHIVE_DIR / "episodes_catalog.json"
+CAPTIONS_DIR = ARCHIVE_DIR / "captions"
+OUT_CATALOG = Path(__file__).resolve().parent / "public" / "catalog.json"
+AUDIO_BASE_URL = "https://audio.russmartin.stream"
+
+
+def main() -> None:
+    if not SOURCE_CATALOG.exists():
+        raise SystemExit(f"Source catalog not found: {SOURCE_CATALOG}")
+
+    raw = json.loads(SOURCE_CATALOG.read_text(encoding="utf-8"))
+    ep_map = raw.get("episodes", {})
+    episodes_list = []
+
+    for vid, ep in ep_map.items():
+        filename = ep.get("filename", "")
+        if not filename:
+            continue
+        has_vtt = (CAPTIONS_DIR / f"{vid}.vtt").exists()
+        episodes_list.append(
+            {
+                "id": vid,
+                "air_date": ep.get("air_date", ""),
+                "original_title": ep.get("original_title", ""),
+                "title": ep.get("title", ""),
+                "subtitle": ep.get("subtitle", ""),
+                "summary": ep.get("summary", ""),
+                "topics": ep.get("topics", []),
+                "filename": filename,
+                "size_mb": ep.get("size_mb", 0),
+                "has_vtt": has_vtt,
+            }
+        )
+
+    episodes_list.sort(key=lambda e: (e["air_date"] or "9999-99-99", e["original_title"]))
+    payload = {
+        "audio_base_url": AUDIO_BASE_URL,
+        "updated_at": time.strftime("%Y-%m-%d %H:%M:%S"),
+        "count": len(episodes_list),
+        "episodes": episodes_list,
+    }
+    OUT_CATALOG.parent.mkdir(parents=True, exist_ok=True)
+    OUT_CATALOG.write_text(json.dumps(payload, indent=2, ensure_ascii=False), encoding="utf-8")
+    print(f"Built {OUT_CATALOG} with {len(episodes_list)} episodes.")
+
+
+if __name__ == "__main__":
+    main()
