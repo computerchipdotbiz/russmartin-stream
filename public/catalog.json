@@ -1,7 +1,7 @@
 {
   "audio_base_url": "https://russmartin.stream/media",
-  "updated_at": "2026-12-24 21:54:33",
-  "count": 128,
+  "updated_at": "2026-12-24 22:13:15",
+  "count": 132,
   "episodes": [
     {
       "id": "owKudwX6x9A",
@@ -368,11 +368,18 @@
       "id": "LzSU_NzrddA",
       "air_date": "2002-11-13",
       "original_title": "The Russ Martin Show 2002-11-13",
-      "title": "2002-11-13 — Full Off-Air Broadcast",
-      "subtitle": "Full Off-Air Broadcast",
-      "has_ai_notes": false,
-      "summary": "",
-      "topics": [],
+      "title": "2002-11-13 — Garland Cops, Fireworks Indoors & Everett's Breakup",
+      "subtitle": "Garland Cops, Fireworks Indoors & Everett's Breakup",
+      "has_ai_notes": true,
+      "summary": "Everett panics when Garland police show up outside the station looking for Russ, though Russ quickly smells a radio bit because Garland PD has no jurisdiction. The crew laughs at a national news story about a man trapped in a chimney, dodges whistling-chaser fireworks flying back through the studio door, and tests mystery sugar-blocking gum. Later, frequent critic Harold threatens FCC action over an irreverent bit, and Russ finally puts listener rumors to rest by announcing that Everett and Valerie have broken up—right before a caller asks Everett about a Halloween bar brawl in a priest-and-altar-boy costume.",
+      "topics": [
+        "Garland Police",
+        "Chimney Guy",
+        "Studio Fireworks",
+        "Harold the Critic",
+        "Everett and Valerie",
+        "Halloween Fight"
+      ],
       "filename": "The Russ Martin Show 11-13-2002 [LzSU_NzrddA].mp3",
       "size_mb": 155.9,
       "has_vtt": true
@@ -402,11 +409,18 @@
       "id": "91NAN7lk1IM",
       "air_date": "2002-11-15",
       "original_title": "The Russ Martin Show 2002-11-15",
-      "title": "2002-11-15 — Full Off-Air Broadcast",
-      "subtitle": "Full Off-Air Broadcast",
-      "has_ai_notes": false,
-      "summary": "",
-      "topics": [],
+      "title": "2002-11-15 — Mike Modano Encounter, Harry Potter & Missing Tape",
+      "subtitle": "Mike Modano Encounter, Harry Potter & Missing Tape",
+      "has_ai_notes": true,
+      "summary": "The crew checks in on a low-key birthday celebration that yielded a shop vac and family phone calls before JD plays news clips from Harry Potter and the Chamber of Secrets and Dennis Quaid's Far From Heaven. Tension spikes mid-show when Russ blasts the crew over missed recordings and an angry sponsor, George Burch, threatening to pull ads over commercial loads. Later, Russ shares a story about running into Dallas Stars captain Mike Modano at The Mercury in Plano, discusses pet cremation arrangements, recruits Eddie and Trey for Saturday Santa duty, and sweats out Dan Lewis getting stuck in traffic before handoff.",
+      "topics": [
+        "Mike Modano",
+        "Dallas Stars",
+        "Harry Potter",
+        "Sponsor Dispute",
+        "Pet Cremation",
+        "Dan Lewis"
+      ],
       "filename": "The Russ Martin Show 11-15-2002 [91NAN7lk1IM].mp3",
       "size_mb": 150.4,
       "has_vtt": true
@@ -415,11 +429,18 @@
       "id": "k6WBulhWAmw",
       "air_date": "2002-11-18",
       "original_title": "The Russ Martin Show 2002-11-18",
-      "title": "2002-11-18 — Full Off-Air Broadcast",
-      "subtitle": "Full Off-Air Broadcast",
-      "has_ai_notes": false,
-      "summary": "",
-      "topics": [],
+      "title": "2002-11-18 — Scott Sams, Hijacked House Party & Emmitt Smith",
+      "subtitle": "Scott Sams, Hijacked House Party & Emmitt Smith",
+      "has_ai_notes": true,
+      "summary": "Russ tees off on Channel 8's Scott Sams for cringey sweeps-week ad-libs before blowing up at promotion director Rob for inviting uninvited radio staffers—including Wild 100's PD—to Russ's private house party. The crew also pieces together how someone blacked out at the party after drinking straight from the bottle on an empty stomach, and debates whether Jerry Jones is forcing Emmitt Smith out of Dallas. Later, they dissect each member's role on the show and launch into a mock faith-healing prayer circle set to music to save Dan Lewis's overnight program.",
+      "topics": [
+        "Scott Sams",
+        "House Party Drama",
+        "Alcohol Blackout",
+        "Emmitt Smith",
+        "Dallas Cowboys",
+        "Dan Lewis"
+      ],
       "filename": "The Russ Martin Show 11-18-2002 [k6WBulhWAmw].mp3",
       "size_mb": 158.4,
       "has_vtt": true
@@ -428,11 +449,18 @@
       "id": "1TgQtWGUfVY",
       "air_date": "2002-11-19",
       "original_title": "The Russ Martin Show 2002-11-19",
-      "title": "2002-11-19 — Full Off-Air Broadcast",
-      "subtitle": "Full Off-Air Broadcast",
-      "has_ai_notes": false,
-      "summary": "",
-      "topics": [],
+      "title": "2002-11-19 — Mayor Laura Miller, Scuba Debate & Sumo Stunts",
+      "subtitle": "Mayor Laura Miller, Scuba Debate & Sumo Stunts",
+      "has_ai_notes": true,
+      "summary": "Russ argues with JD Ryan, Eddie Boyd, and Dan O'Malley that swimming to the bottom of a pool makes him scuba-certified ahead of a listener trip, and shares station paranoia about hidden office recorders and looming firings. The crew also dissects a suspicious death involving a man falling from an airplane and a British cancer charity's competitive urinal target game. Later, Dallas Mayor Laura Miller joins the studio to discuss reforming the Convention & Visitors Bureau after a Channel 8 report exposed $575,000 in unchecked employee credit card spending, before the guys put a sumo helmet on Trey and threaten to duct-tape Dr. Pepper cans to his head.",
+      "topics": [
+        "Dallas Mayor Laura Miller",
+        "Scuba Certification Debate",
+        "Dallas Spending Scandal",
+        "Station Paranoia",
+        "Trey Trenholm Stunts",
+        "New Year's Eve Party"
+      ],
       "filename": "The Russ Martin Show 11-19-2002 [1TgQtWGUfVY].mp3",
       "size_mb": 152.0,
       "has_vtt": true
@@ -469,20 +497,27 @@
       "topics": [],
       "filename": "The Russ Martin Show 11-21-2002 [nkuCc1N9OdQ].mp3",
       "size_mb": 147.6,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "D4XTAPXq07g",
       "air_date": "2002-11-23",
       "original_title": "The Russ Martin Show 2002-11-23",
-      "title": "2002-11-23 — Full Off-Air Broadcast",
-      "subtitle": "Full Off-Air Broadcast",
-      "has_ai_notes": false,
-      "summary": "",
-      "topics": [],
+      "title": "2002-11-23 — Boat Stereo, Teri Weigel & Foot-Rub Regret",
+      "subtitle": "Boat Stereo, Teri Weigel & Foot-Rub Regret",
+      "has_ai_notes": true,
+      "summary": "Russ celebrates getting his boat back with a booming four-speaker Kenwood stereo before JD runs through entertainment clips from Die Another Day and Friday After Next. Things take an awkward turn during a visit involving porn star Teri Weigel and a guest who got Russ to rub her feet on air for ten minutes—a segment Russ immediately regrets as a momentum-killer. Later, the crew grills a staffer who bailed on a listener-booked cruise and quietly ended his engagement.",
+      "topics": [
+        "Boat Stereo",
+        "Teri Weigel",
+        "Porn Star Interview",
+        "Listener Cruise",
+        "Die Another Day",
+        "Friday After Next"
+      ],
       "filename": "The Russ Martin Show 11-23-2002 [D4XTAPXq07g].mp3",
       "size_mb": 150.7,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "R1rlyXnWU1M",
@@ -495,20 +530,27 @@
       "topics": [],
       "filename": "The Russ Martin Show 11-26-2002 [R1rlyXnWU1M].mp3",
       "size_mb": 151.4,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "_yLr-92Q1B0",
       "air_date": "2002-11-27",
       "original_title": "The Russ Martin Show 2002-11-27",
-      "title": "2002-11-27 — Full Off-Air Broadcast",
-      "subtitle": "Full Off-Air Broadcast",
-      "has_ai_notes": false,
-      "summary": "",
-      "topics": [],
+      "title": "2002-11-27 — Private Jet Security, Batmobile Update & Show Funk",
+      "subtitle": "Private Jet Security, Batmobile Update & Show Funk",
+      "has_ai_notes": true,
+      "summary": "On Thanksgiving Eve, Russ and the crew expose a glaring security loophole in private aviation after realizing private Learjet flights skip baggage and passenger screening. Promotion director Rob calls in groveling with his car up on blocks, and Russ confesses he has been in an on-air slump while obsessing over his delayed Batmobile—even mixing up Nolan Ryan with former school superintendent Nolan Estes. After fielding a bizarre caller's take on homelessness, mocking naked cologne ads, and ribbing Dan Lewis's overnight promo, Russ reports the Batmobile just needs its red striping before arriving Monday.",
+      "topics": [
+        "Private Aviation Security",
+        "Batmobile",
+        "Show Slump",
+        "Dan Lewis",
+        "Nolan Estes Mix-Up",
+        "Thanksgiving Eve"
+      ],
       "filename": "The Russ Martin Show 11-27-2002 [_yLr-92Q1B0].mp3",
       "size_mb": 153.9,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "8oGvrh-H2zE",
@@ -556,27 +598,41 @@
       "id": "dvfIpoO2Aqk",
       "air_date": "2003-01-08",
       "original_title": "The Russ Martin Show 2003-01-08",
-      "title": "2003-01-08 — Full Off-Air Broadcast",
-      "subtitle": "Full Off-Air Broadcast",
-      "has_ai_notes": false,
-      "summary": "",
-      "topics": [],
+      "title": "2003-01-08 — Red Bull Taste Test, Bethany Date & Senkowski",
+      "subtitle": "Red Bull Taste Test, Bethany Date & Senkowski",
+      "has_ai_notes": true,
+      "summary": "Russ conducts an on-air blind taste test of the brand-new Sugar Free Red Bull after the company promises the studio a stocked cooler, then dishes on his date with Wild 100's Bethany—including taking her home to meet his dog Abby and pumping her for station gossip on Dan Lewis. A caller claims she knows the exact formula to win Russ's heart, prompting him to take her off the air for the secret. Later, Dr. John Senkowski of VeinTech gets discovered waiting outside in scrubs for 45 minutes to check Russ's veins, wrapping up before a round of classic rock trivia.",
+      "topics": [
+        "Sugar Free Red Bull",
+        "Blind Taste Test",
+        "Bethany Date",
+        "Dr. John Senkowski",
+        "VeinTech",
+        "Music Trivia"
+      ],
       "filename": "The Russ Martin Show 01-08-2003 [dvfIpoO2Aqk].mp3",
       "size_mb": 173.7,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "gU54g9rW6-U",
       "air_date": "2003-01-09",
       "original_title": "The Russ Martin Show 2003-01-09",
-      "title": "2003-01-09 — Full Off-Air Broadcast",
-      "subtitle": "Full Off-Air Broadcast",
-      "has_ai_notes": false,
-      "summary": "",
-      "topics": [],
+      "title": "2003-01-09 — Red Bull Cooler, Jamaica Snub & Vein Surgery",
+      "subtitle": "Red Bull Cooler, Jamaica Snub & Vein Surgery",
+      "has_ai_notes": true,
+      "summary": "Red Bull follows through by dropping off a four-foot-tall, sugar-free-stocked cooler right inside the studio next to the slot machine. The crew teases Russ about missing his own birthday trip to Jamaica while everyone else boarded the plane anyway, then hears out a guest pitching a wild \"fireman's pump\" sex toy invention. After Russ blasts parents blaming MTV's Jackass for kids' stunts and hosts a rapid-fire trivia round, he locks in JD to escort him in a limo to his Saturday varicose vein surgery.",
+      "topics": [
+        "Red Bull Cooler",
+        "Jamaica Trip",
+        "Jackass Lawsuit",
+        "Trivia Game",
+        "Varicose Vein Surgery",
+        "JD Ryan"
+      ],
       "filename": "The Russ Martin Show 01-09-2003 [gU54g9rW6-U].mp3",
       "size_mb": 169.3,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "XtAUQbzJRzI",
@@ -589,33 +645,47 @@
       "topics": [],
       "filename": "The Russ Martin Show 01-10-2003 [XtAUQbzJRzI].mp3",
       "size_mb": 169.3,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "HIoR7Wjbs1o",
       "air_date": "2003-01-13",
       "original_title": "The Russ Martin Show 2003-01-13",
-      "title": "2003-01-13 — Full Off-Air Broadcast",
-      "subtitle": "Full Off-Air Broadcast",
-      "has_ai_notes": false,
-      "summary": "",
-      "topics": [],
+      "title": "2003-01-13 — Vein Stripping Surgery, Crutches & Trey Backstab",
+      "subtitle": "Vein Stripping Surgery, Crutches & Trey Backstab",
+      "has_ai_notes": true,
+      "summary": "Returning on crutches in a freezing studio after his weekend vein surgery, Russ blasts Trey for promising a show tape to the Taboo game-show host without permission and plots an off-air ambush. Russ vividly describes lying on his stomach while surgeons tugged his varicose veins out piece by piece, calls out Billy Mullins over American Music Awards promo perks, and grills an adult performer who cannot remember the title of her latest Virtual Dreams DVD. Before signing off, Eddie inspects Russ's bruised, purple incision to tease a live scar reveal the next day.",
+      "topics": [
+        "Vein Surgery",
+        "Dr. John Senkowski",
+        "Trey Trenholm",
+        "American Music Awards",
+        "Virtual Dreams",
+        "Studio Crutches"
+      ],
       "filename": "The Russ Martin Show 01-13-2003 [HIoR7Wjbs1o].mp3",
       "size_mb": 173.0,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "eu_ZjzXg9-s",
       "air_date": "2003-01-14",
       "original_title": "The Russ Martin Show 2003-01-14",
-      "title": "2003-01-14 — Full Off-Air Broadcast",
-      "subtitle": "Full Off-Air Broadcast",
-      "has_ai_notes": false,
-      "summary": "",
-      "topics": [],
+      "title": "2003-01-14 — Parking Spot Eviction, Angry Caller & Stalker Stakeout",
+      "subtitle": "Parking Spot Eviction, Angry Caller & Stalker Stakeout",
+      "has_ai_notes": true,
+      "summary": "Russ boasts about having his parking spot freshly painted and forcing Wild 100 midday host Bethany to scramble off the air to move her car out of it. After flirting with a fan whose feathered-hair photo hit russmartin.com and shrugging off a furious first-time caller named Autumn, the crew debates Pat Boone's comments on Pete Townshend and settles American Music Awards bets. Later, Russ recounts receiving a creepy \"Nice house, see you Friday\" threat letter that ended with four unmarked police cars swarming his driveway.",
+      "topics": [
+        "Parking Spot",
+        "Bethany",
+        "Angry Caller",
+        "Pete Townshend",
+        "Death Threat Letter",
+        "American Music Awards"
+      ],
       "filename": "The Russ Martin Show 01-14-2003 [eu_ZjzXg9-s].mp3",
       "size_mb": 159.0,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "WavykuyMixk",
@@ -628,20 +698,27 @@
       "topics": [],
       "filename": "The Russ Martin Show 01-15-2003 [WavykuyMixk].mp3",
       "size_mb": 171.2,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "asivBpTSBs4",
       "air_date": "2003-01-16",
       "original_title": "The Russ Martin Show 2003-01-16",
-      "title": "2003-01-16 — Full Off-Air Broadcast",
-      "subtitle": "Full Off-Air Broadcast",
-      "has_ai_notes": false,
-      "summary": "",
-      "topics": [],
+      "title": "2003-01-16 — Dead Deer Head, Armed Cop & Death Threats",
+      "subtitle": "Dead Deer Head, Armed Cop & Death Threats",
+      "has_ai_notes": true,
+      "summary": "An armed police officer stands guard in the studio after death threats against Russ escalate, complete with a suspect list and a crew member wearing Russ's bulletproof vest. Things turn surreal when someone drops a severed deer head near Russ's parking spot without the front desk catching a description, and Trey prints out yet another threatening email mid-broadcast as an angry Rob storms in. Amid the chaos, JD reports on surgical tools left inside patients, GA Construction repairs the wall from Russ's scooter crash, and Russ declares all 47 building suspects are taking a polygraph test tomorrow.",
+      "topics": [
+        "Death Threats",
+        "Severed Deer Head",
+        "Armed Police Officer",
+        "Polygraph Suspects",
+        "Surgical Mistakes",
+        "Scooter Wall Crash"
+      ],
       "filename": "The Russ Martin Show 01-16-2003 [asivBpTSBs4].mp3",
       "size_mb": 171.8,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "TalIo5s61hc",
@@ -654,33 +731,47 @@
       "topics": [],
       "filename": "The Russ Martin Show 01-17-2003 [TalIo5s61hc].mp3",
       "size_mb": 165.8,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "24D41eISxcM",
       "air_date": "2003-01-20",
       "original_title": "The Russ Martin Show 2003-01-20",
-      "title": "2003-01-20 — Full Off-Air Broadcast",
-      "subtitle": "Full Off-Air Broadcast",
-      "has_ai_notes": false,
-      "summary": "",
-      "topics": [],
+      "title": "2003-01-20 — Death Threat Polygraph Prep & Vasectomy Stories",
+      "subtitle": "Death Threat Polygraph Prep & Vasectomy Stories",
+      "has_ai_notes": true,
+      "summary": "Ahead of an after-show polygraph session to uncover who sent death threats against Russ, the crew previews the secret test questions and puts Trey up first with the examiner already set up next door. Along the way, they trade vasectomy recovery tips, field a call from a listener with a swearing fetish, and tease a night out at the Rose Room. Russ also quizzes an Arlington high school teacher in a bizarre trivia game for Bon Jovi tickets before sending Trey into the lie detector chair.",
+      "topics": [
+        "Death Threats",
+        "Polygraph Test",
+        "Trey Trenholm",
+        "Vasectomy Recovery",
+        "Listener Trivia",
+        "Bon Jovi Tickets"
+      ],
       "filename": "The Russ Martin Show 01-20-2003 [24D41eISxcM].mp3",
       "size_mb": 181.3,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "860OI_49VUw",
       "air_date": "2003-01-21",
       "original_title": "The Russ Martin Show 2003-01-21",
-      "title": "2003-01-21 — Full Off-Air Broadcast",
-      "subtitle": "Full Off-Air Broadcast",
-      "has_ai_notes": false,
-      "summary": "",
-      "topics": [],
+      "title": "2003-01-21 — Dan Lewis Exit, Shane Scully & Eddie's Polygraph",
+      "subtitle": "Dan Lewis Exit, Shane Scully & Eddie's Polygraph",
+      "has_ai_notes": true,
+      "summary": "The guys react to Dan Lewis's departure from the station and recap an off-air clash involving urine and Trey refusing to sign a release for his death-threat polygraph results. An author joins the show to pitch his latest LAPD Sgt. Shane Scully thriller centered on mobsters infiltrating Hollywood's stagehand union. Later, the polygraph examiner breaks down Eddie's test: he is cleared of sending the threats, but honestly admits he has thought about killing Russ and JD before.",
+      "topics": [
+        "Dan Lewis",
+        "Polygraph Results",
+        "Death Threats",
+        "Shane Scully Novel",
+        "Eddie Boyd",
+        "Scooter Wall Crash"
+      ],
       "filename": "The Russ Martin Show 01-21-2003 [860OI_49VUw].mp3",
       "size_mb": 163.8,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "NplQ2QisMV8",
@@ -728,40 +819,61 @@
       "id": "_osV7QInexI",
       "air_date": "2003-01-24",
       "original_title": "The Russ Martin Show 2003-01-24",
-      "title": "2003-01-24 — Full Off-Air Broadcast",
-      "subtitle": "Full Off-Air Broadcast",
-      "has_ai_notes": false,
-      "summary": "",
-      "topics": [],
+      "title": "2003-01-24 — JLH Photo, Sharpie CD Hack & GPS Stalking",
+      "subtitle": "JLH Photo, Sharpie CD Hack & GPS Stalking",
+      "has_ai_notes": true,
+      "summary": "Russ and the crew inspect a revealing ballroom-gown photo of Jennifer Love Hewitt and debate whether it is real before transitioning to a grand jury case involving a homeowner who shot two intruders. They also cover why flight attendants cannot stop CPR mid-flight, a Sharpie marker trick to bypass Sony CD copy protection, and a man jailed for stalking after secretly attaching a GPS tracker to his girlfriend's car. The show closes with Operation Kindness showcasing bizarre Chihuahua mixes—including a \"stretch\" Dachshund cross—as \"Trey Week\" winds down.",
+      "topics": [
+        "Jennifer Love Hewitt",
+        "CD Copy Protection",
+        "GPS Tracking Stalking",
+        "Grand Jury Self-Defense",
+        "Operation Kindness",
+        "Chihuahua Mixes"
+      ],
       "filename": "The Russ Martin Show 01-24-2003 [_osV7QInexI].mp3",
       "size_mb": 171.5,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "ltqGRAHyZD8",
       "air_date": "2003-01-27",
       "original_title": "The Russ Martin Show 2003-01-27",
-      "title": "2003-01-27 — Full Off-Air Broadcast",
-      "subtitle": "Full Off-Air Broadcast",
-      "has_ai_notes": false,
-      "summary": "",
-      "topics": [],
+      "title": "2003-01-27 — Super Bowl Prop Losses, Shotgun Karma & Hygiene",
+      "subtitle": "Super Bowl Prop Losses, Shotgun Karma & Hygiene",
+      "has_ai_notes": true,
+      "summary": "Russ recaps the Super Bowl party at Players—pitching a future party inside Home Depot with free beer—and reads off a drunk crew member's meticulous list of Super Bowl prop bets that still ended in a $202 loss. JD covers the Chicago movie opening alongside a bizarre news story about a man fatally shooting himself while trying to beat his Shar-Pei with a shotgun. Later, Russ warns a rival over a \"no disrespect\" on-air mention, unleashes an explicit hygiene rant about bad dates and Jovan cologne, and laughs at a dramatic $100 begging letter from \"the British Prince.\"",
+      "topics": [
+        "Super Bowl Bets",
+        "Home Depot Party",
+        "Shar-Pei Shotgun",
+        "Chicago Movie",
+        "Hygiene Rant",
+        "British Prince Bit"
+      ],
       "filename": "The Russ Martin Show 01-27-2003 [ltqGRAHyZD8].mp3",
       "size_mb": 164.6,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "D5z-j5EZmpA",
       "air_date": "2003-01-28",
       "original_title": "The Russ Martin Show 2003-01-28",
-      "title": "2003-01-28 — Full Off-Air Broadcast",
-      "subtitle": "Full Off-Air Broadcast",
-      "has_ai_notes": false,
-      "summary": "",
-      "topics": [],
+      "title": "2003-01-28 — Mystery DFW Rapper, Promo Scam & \"Free Shot\"",
+      "subtitle": "Mystery DFW Rapper, Promo Scam & \"Free Shot\"",
+      "has_ai_notes": true,
+      "summary": "Ahead of a Thursday country-club outing, the crew debates starched jeans that stand on their own and teases the identity of a local DFW radio or TV personality who secretly charted a country-rap song ahead of Wednesday's reveal at the Bronco Bowl. Russ compares a surgeon sued for initialing a removed uterus to transmission mechanics working on his Batmobile, and the show corners a pushy promotional video-production salesman live on the phone. Later, Russ invents the basketball term \"free shot\" before regular caller Glenn chimes in to tell Russ he sucks—but shouldn't change.",
+      "topics": [
+        "DFW Country Rapper",
+        "Starched Jeans",
+        "Surgical Lawsuit",
+        "Promo Scam Call",
+        "Glenn the Caller",
+        "Bronco Bowl"
+      ],
       "filename": "The Russ Martin Show 01-28-2003 [D5z-j5EZmpA].mp3",
       "size_mb": 163.5,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "U1iDFA6MrBo",
@@ -774,7 +886,7 @@
       "topics": [],
       "filename": "The Russ Martin Show 01-29-2003 [U1iDFA6MrBo].mp3",
       "size_mb": 163.8,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "PIf8anDDQqw",
@@ -787,72 +899,107 @@
       "topics": [],
       "filename": "The Russ Martin Show 01-30-2003 [PIf8anDDQqw].mp3",
       "size_mb": 154.5,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "2dgrCSSClwM",
       "air_date": "2003-01-31",
       "original_title": "The Russ Martin Show 2003-01-31",
-      "title": "2003-01-31 — Full Off-Air Broadcast",
-      "subtitle": "Full Off-Air Broadcast",
-      "has_ai_notes": false,
-      "summary": "",
-      "topics": [],
+      "title": "2003-01-31 — Classic DJs, Search Rights & Staged Stunt Breakdown",
+      "subtitle": "Classic DJs, Search Rights & Staged Stunt Breakdown",
+      "has_ai_notes": true,
+      "summary": "The crew reminisces about old-school 1960s and '70s radio DJs before breaking down Texas Lotto odds changes and a driver's rights when police ask to search a car. Later, the guys mock a repetitive \"lost my voice for two years\" party story, gag over someone's stinky fiber chips before Penthouse Key Club visitors arrive, and discuss the rise of \"meth mouth.\" They finish by staging a studio injury bit and explaining how they once timed Dallas EMT response rates to make an on-air stunt sound authentic.",
+      "topics": [
+        "Classic Radio DJs",
+        "Police Search Rights",
+        "Texas Lottery",
+        "Meth Mouth",
+        "Staged Radio Stunts",
+        "Operation Kindness"
+      ],
       "filename": "The Russ Martin Show 01-31-2003 [2dgrCSSClwM].mp3",
       "size_mb": 161.9,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "mUFEV62yUio",
       "air_date": "2003-10-01",
       "original_title": "The Russ Martin Show 2003-10-01",
-      "title": "2003-10-01 — Full Off-Air Broadcast",
-      "subtitle": "Full Off-Air Broadcast",
-      "has_ai_notes": false,
-      "summary": "",
-      "topics": [],
+      "title": "2003-10-01 — Craig Ludwig's Kiss Ticket, GPS Coke & Airchecks",
+      "subtitle": "Craig Ludwig's Kiss Ticket, GPS Coke & Airchecks",
+      "has_ai_notes": true,
+      "summary": "The guys bet on whether Stars alum Craig Ludwig will ditch their Kiss concert box seats while Russ still has not laid eyes on the station's new program director—prompting wild \"dibs\" jokes about the incoming boss. Russ shares theories on oxytocin keeping couples bonded and Coca-Cola's plan to hide GPS trackers in soda cans to deliver Hummer H2s and gold in person. After awkward confessions about running into a crew member's undressed girlfriend at a topless club and someone waxing smooth while cutting water weight, word arrives that the new PD wants airchecks by Friday—and Russ practices saying \"I quit.\"",
+      "topics": [
+        "Craig Ludwig",
+        "New Program Director",
+        "Coca-Cola GPS",
+        "Oxytocin",
+        "Topless Club Story",
+        "Friday Airchecks"
+      ],
       "filename": "The Russ Martin Show 10-01-2003 [mUFEV62yUio].mp3",
       "size_mb": 150.2,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "4vOYFaZ3eA4",
       "air_date": "2003-10-02",
       "original_title": "The Russ Martin Show 2003-10-02",
-      "title": "2003-10-02 — Full Off-Air Broadcast",
-      "subtitle": "Full Off-Air Broadcast",
-      "has_ai_notes": false,
-      "summary": "",
-      "topics": [],
+      "title": "2003-10-02 — Schwarzenegger Scandal, Lobby Breast Exam & Oversized Casket",
+      "subtitle": "Schwarzenegger Scandal, Lobby Breast Exam & Oversized Casket",
+      "has_ai_notes": true,
+      "summary": "Russ and the crew discuss new PD Gavin flying home to sell his house, Heather Graham's icy morning-show appearance alongside co-host Samantha Harris, and whether Arnold Schwarzenegger's public apology will salvage his political campaign. Mid-show, a listener named Carolyn arrives in the lobby offering an on-air breast exam, sparking a debate over sending Eddie out to inspect her before Russ calls it off. The guys also dissect an Ohio funeral home lawsuit involving a 500-pound woman's casket that wouldn't latch and clash at the end over whether porn clips were brought onto the show.",
+      "topics": [
+        "Gavin Spittle",
+        "Arnold Schwarzenegger",
+        "Samantha Harris",
+        "Listener Lobby Visit",
+        "Ohio Casket Lawsuit",
+        "Studio Banter"
+      ],
       "filename": "The Russ Martin Show 10-02-2003 [4vOYFaZ3eA4].mp3",
       "size_mb": 160.2,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "h89rIpTt_Jc",
       "air_date": "2003-10-03",
       "original_title": "The Russ Martin Show 2003-10-03",
-      "title": "2003-10-03 — Full Off-Air Broadcast",
-      "subtitle": "Full Off-Air Broadcast",
-      "has_ai_notes": false,
-      "summary": "",
-      "topics": [],
+      "title": "2003-10-03 — Max Baer Jr., Birthday Chair & Tommy Chong",
+      "subtitle": "Max Baer Jr., Birthday Chair & Tommy Chong",
+      "has_ai_notes": true,
+      "summary": "On Russ's 43rd birthday, The Beverly Hillbillies star Max Baer Jr. calls in to swap stories about the classic sitcom's $80,000-a-week budget, and former sales rep Steve reminisces about a chaotic early-days studio dancer fiasco booked from the Dallas Observer. The crew debates Flowers for Algernon versus Walter Mitty, clears up rumors over Dan Lewis's return, and surprises Russ with a brand-new studio chair—before caller Billy exposes JD Ryan for name-dropping to sneak up to a concert stage. Russ wraps up by grilling attorney Everett on whether ordering \"aromatherapy\" paraphernalia online could land him in the same federal trouble as Tommy Chong.",
+      "topics": [
+        "Max Baer Jr.",
+        "Russ Birthday",
+        "Flowers for Algernon",
+        "JD Name-Dropping",
+        "Tommy Chong",
+        "Dan Lewis"
+      ],
       "filename": "The Russ Martin Show 10-03-2003 [h89rIpTt_Jc].mp3",
       "size_mb": 161.0,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "Nkqy5woT2Z8",
       "air_date": "2003-10-06",
       "original_title": "The Russ Martin Show 2003-10-06",
-      "title": "2003-10-06 — Full Off-Air Broadcast",
-      "subtitle": "Full Off-Air Broadcast",
-      "has_ai_notes": false,
-      "summary": "",
-      "topics": [],
+      "title": "2003-10-06 — Braces Scam Email, Banana Split & Cricket Stunt",
+      "subtitle": "Braces Scam Email, Banana Split & Cricket Stunt",
+      "has_ai_notes": true,
+      "summary": "Russ struggles to read a punctuation-free begging email asking for $4,000 for a girl's braces, then roasts a colleague over his surprisingly hot wife and mocks a crew member for planning to move from Fort Worth to Dallas for love. Things heat up when a 23-year-old caller named Christy offers to eat a banana split with whipped cream off Russ's lap live on air as a belated birthday gift. The show wraps with plans to eat stunned crickets in the studio and wild recaps of fans sneaking \"under the cape\" at Russ's weekend appearance.",
+      "topics": [
+        "Braces Email",
+        "Fort Worth Move",
+        "Banana Split Offer",
+        "Eating Crickets",
+        "Under the Cape",
+        "Weekend Appearance"
+      ],
       "filename": "The Russ Martin Show 10-06-2003 [Nkqy5woT2Z8].mp3",
       "size_mb": 166.3,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "jHf1PntSWCo",
@@ -872,6 +1019,26 @@
       ],
       "filename": "The Russ Martin Show 10-07-2003 [jHf1PntSWCo].mp3",
       "size_mb": 151.4,
+      "has_vtt": true
+    },
+    {
+      "id": "7emkJ2yoRLk",
+      "air_date": "2003-10-08",
+      "original_title": "The Russ Martin Show 2003-10-08",
+      "title": "2003-10-08 — Siegfried & Roy, Batman Photos & TP Prank",
+      "subtitle": "Siegfried & Roy, Batman Photos & TP Prank",
+      "has_ai_notes": true,
+      "summary": "The crew roasts new PD Gavin's Las Vegas move and Pete Rose-style haircut before covering Roy Horn's white tiger attack and Siegfried's upcoming Larry King interview. Russ cringes while reviewing slides and video from his Batman photo shoot, blaming O'Malley's harsh flash and black eye makeup for making him look 30 years older. After wrapping up fitness training talk with Larry North's team and buying a Cowboys squat rack for the station, the guys launch toilet paper rolls into trees and threaten to build a tetherball court to beat Gavin on.",
+      "topics": [
+        "Gavin Spittle",
+        "Siegfried and Roy",
+        "Batman Photo Shoot",
+        "Larry North Fitness",
+        "Toilet Paper Prank",
+        "Dan Lewis"
+      ],
+      "filename": "The Russ Martin Show 10-08-2003 [7emkJ2yoRLk].mp3",
+      "size_mb": 150.2,
       "has_vtt": true
     },
     {
@@ -932,6 +1099,46 @@
       ],
       "filename": "The Russ Martin Show 10-15-2003 [WTW6RO-rE5k].mp3",
       "size_mb": 150.2,
+      "has_vtt": true
+    },
+    {
+      "id": "3oKO5WnZ8Cc",
+      "air_date": "2003-10-16",
+      "original_title": "The Russ Martin Show 2003-10-16",
+      "title": "2003-10-16 — Gilley's Opening, Six-Foot Rule & Valerie Polygraph",
+      "subtitle": "Gilley's Opening, Six-Foot Rule & Valerie Polygraph",
+      "has_ai_notes": true,
+      "summary": "Russ recaps attending Gilley's opening night alongside Mayor Laura Miller and Mavericks owner Don Carter, then blasts Dallas's proposed six-foot distance rule for topless bars as a distraction from police pay and the city budget. The show also promotes a November charity motorcycle poker run before diving into shocking lie-detector test results for station management, Eddie, and Russ himself. Things get awkward when Russ's polygraph confirms he both had and acted on sexual thoughts about Valerie, while Gavin refuses to answer a question and Eddie insists he passed despite failing the machine.",
+      "topics": [
+        "Gilley's Dallas",
+        "Topless Bar Ordinance",
+        "Polygraph Results",
+        "Gavin Spittle",
+        "Valerie",
+        "Charity Poker Run"
+      ],
+      "filename": "The Russ Martin Show 10-16-2003 [3oKO5WnZ8Cc].mp3",
+      "size_mb": 146.3,
+      "has_vtt": true
+    },
+    {
+      "id": "C9US6AFjd9Y",
+      "air_date": "2003-10-17",
+      "original_title": "The Russ Martin Show 2003-10-17",
+      "title": "2003-10-17 — Botched House-Rolling Prank & Deion Car Dispute",
+      "subtitle": "Botched House-Rolling Prank & Deion Car Dispute",
+      "has_ai_notes": true,
+      "summary": "The guys crack up recapping a botched late-night mission to toilet-paper a house, which involved riding in a truck bed on top of a busted chainsaw, loudly backing up to read dark street numbers, and JD shining a bright halogen flashlight right at the target's window. The show also tackles Dallas's proposed topless club ordinance and nightclub door policies before interviewing an auto shop owner locked in a legal battle over unpaid repairs on Deion Sanders's Mercedes-Benz. Fitness guru Larry North stops by at the end to thank trainers Randy and Kevin and squeeze in an infomercial plug.",
+      "topics": [
+        "House Rolling Prank",
+        "Deion Sanders",
+        "Topless Bar Ordinance",
+        "Nightclub Door Policy",
+        "Larry North",
+        "JD Ryan"
+      ],
+      "filename": "The Russ Martin Show 10-17-2003 [C9US6AFjd9Y].mp3",
+      "size_mb": 159.2,
       "has_vtt": true
     },
     {
@@ -2067,6 +2274,26 @@
       ],
       "filename": "The Russ Martin Show 2-14-2007 [UurlPNn-Pmw].mp3",
       "size_mb": 251.0,
+      "has_vtt": true
+    },
+    {
+      "id": "Mo-XFsZrtes",
+      "air_date": "2007-02-15",
+      "original_title": "The Russ Martin Show 2007-02-15",
+      "title": "2007-02-15 — Dirty Studio Board, Anna Nicole & JetBlue Delays",
+      "subtitle": "Dirty Studio Board, Anna Nicole & JetBlue Delays",
+      "has_ai_notes": true,
+      "summary": "Returning from a week off in 2007, Russ demands to see Gavin after finding the studio board completely unmaintained in his absence. The crew rips into Prince Frédéric von Anhalt's bizarre post-mortem press conference claiming he might be the father of Anna Nicole Smith's baby, then roasts gym-mirror posers and revealing workout outfits at Larry North. Later, Russ slams JetBlue over the Valentine's storm fiasco that trapped honeymooners on the tarmac for up to 11 hours without working bathrooms or air.",
+      "topics": [
+        "Live 105.3 Free FM",
+        "Gavin Spittle",
+        "Anna Nicole Smith",
+        "Prince Frederic von Anhalt",
+        "Larry North Gym",
+        "JetBlue Delays"
+      ],
+      "filename": "The Russ Martin Show 2-15-2007 [Mo-XFsZrtes].mp3",
+      "size_mb": 239.0,
       "has_vtt": true
     }
   ]
