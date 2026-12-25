@@ -1,7 +1,7 @@
 {
   "audio_base_url": "https://russmartin.stream/media",
-  "updated_at": "2026-12-25 00:46:47",
-  "count": 152,
+  "updated_at": "2026-12-25 00:55:20",
+  "count": 156,
   "episodes": [
     {
       "id": "owKudwX6x9A",
@@ -2954,6 +2954,48 @@
       "has_vtt": true
     },
     {
+      "id": "1UWSzwqGC-I",
+      "air_date": "2007-02-09",
+      "original_title": "The Russ Martin Show 2007-02-09",
+      "title": "2007-02-09 — Hawaii Five-O, Tarmac Delays & Aesthetician Caller",
+      "subtitle": "Hawaii Five-O, Tarmac Delays & Aesthetician Caller",
+      "has_ai_notes": true,
+      "summary": "Russ and the crew banter about classic TV like Hawaii Five-O and The Rockford Files while comparing show horn samples to The Newlywed Game theme. Later, they debate criminal prosecution for distracted-driving accidents, rant about airlines trapping passengers on the tarmac during a Chicago flight, and question a 28-year-old caller with $28,000 saved about her plans to become an aesthetician.",
+      "topics": [
+        "Hawaii Five-O",
+        "The Newlywed Game",
+        "vehicular homicide",
+        "airline tarmac delays",
+        "Chicago flight",
+        "aesthetician caller",
+        "Free FM"
+      ],
+      "filename": "The Russ Martin Show 2-09-2007 [1UWSzwqGC-I].mp3",
+      "size_mb": 248.7,
+      "has_vtt": true
+    },
+    {
+      "id": "T6-IkDiGgHQ",
+      "air_date": "2007-02-13",
+      "original_title": "The Russ Martin Show 2007-02-13",
+      "title": "2007-02-13 — Gavin's Desk, Boombox Prank & Asylum Detention",
+      "subtitle": "Gavin's Desk, Boombox Prank & Asylum Detention",
+      "has_ai_notes": true,
+      "summary": "Russ ribs Gavin for eyeing a bigger desk from another station before the crew hides a boombox playing a 10-minute looped sound effect in Gavin's office, which also spooks JD. The crew also checks freezing Dallas weather with Taylor, reacts to a report criticizing DHS detention of asylum-seeking families, and watches a local news story on internet predators.",
+      "topics": [
+        "Gavin",
+        "boombox prank",
+        "Dallas weather",
+        "DHS detention",
+        "internet predators",
+        "Billy Myrick",
+        "Free FM"
+      ],
+      "filename": "The Russ Martin Show 2-13-2007 [T6-IkDiGgHQ].mp3",
+      "size_mb": 231.9,
+      "has_vtt": true
+    },
+    {
       "id": "UurlPNn-Pmw",
       "air_date": "2007-02-14",
       "original_title": "The Russ Martin Show 2007-02-14",
@@ -3117,6 +3159,46 @@
       ],
       "filename": "The Russ Martin Show 1-14-2008 [O0BvKaWubwA].mp3",
       "size_mb": 159.2,
+      "has_vtt": true
+    },
+    {
+      "id": "2WVX5tShY64",
+      "air_date": "",
+      "original_title": "The Russ Martin Show - 2004 Christmas Clip Song",
+      "title": "2004 Holiday Soundbite & Meltdown Mashup",
+      "subtitle": "2004 Holiday Soundbite & Meltdown Mashup",
+      "has_ai_notes": true,
+      "summary": "A 2:29 holiday clip song splicing together memorable, heated, and profane Russ Martin Show soundbites from 2004. The musical montage strings together classic crew confrontations over job pressure, missing hammers, paychecks, drunk superiors on the beach, and chaotic phone calls.",
+      "topics": [
+        "Christmas clip song",
+        "2004",
+        "soundbite mashup",
+        "show highlights",
+        "holiday special",
+        "crew meltdowns"
+      ],
+      "filename": "The Russ Martin Show - 2004 Christmas Clip Song [2WVX5tShY64].mp3",
+      "size_mb": 2.4,
+      "has_vtt": true
+    },
+    {
+      "id": "fD6stL2HgC0",
+      "air_date": "",
+      "original_title": "The Russ Martin Show - 2005 Christmas Clip Song",
+      "title": "2005 NSFW Holiday Parody & Soundbite Medley",
+      "subtitle": "2005 NSFW Holiday Parody & Soundbite Medley",
+      "has_ai_notes": true,
+      "summary": "A 2:53 holiday clip song weaving outrageous 2005 Russ Martin Show moments into raunchy Christmas carol parodies. Featured drops include afternoon day-drinking jokes, awkward family confessions with Amy, \"foreplay\" banter, and a listener's off-the-rails sermon line.",
+      "topics": [
+        "Christmas clip song",
+        "2005",
+        "holiday parody",
+        "soundbite mashup",
+        "show highlights",
+        "NSFW"
+      ],
+      "filename": "The Russ Martin Show - 2005 Christmas Clip Song [fD6stL2HgC0].mp3",
+      "size_mb": 2.8,
       "has_vtt": true
     }
   ]
