@@ -1,7 +1,7 @@
 {
   "audio_base_url": "https://russmartin.stream/media",
-  "updated_at": "2026-12-24 23:45:10",
-  "count": 148,
+  "updated_at": "2026-12-25 00:46:47",
+  "count": 152,
   "episodes": [
     {
       "id": "owKudwX6x9A",
@@ -2574,11 +2574,18 @@
       "id": "HNWTpPZXxV0",
       "air_date": "2006-02-16",
       "original_title": "The Russ Martin Show 2006-02-16",
-      "title": "2006-02-16 — Full Off-Air Broadcast",
-      "subtitle": "Full Off-Air Broadcast",
-      "has_ai_notes": false,
-      "summary": "",
-      "topics": [],
+      "title": "2006-02-16 — Trumpet Lips, Katrina Evacuees & Frog Soup",
+      "subtitle": "Trumpet Lips, Katrina Evacuees & Frog Soup",
+      "has_ai_notes": true,
+      "summary": "After opening with prostate-exam jokes and a SWAT shootout where police announced their raid over a PA, callers roast Gavin's \"thin pencil lips\" and coach him on playing the trumpet. Russ complains about contractor tile delays, holds his bladder for hours to avoid upstairs salespeople, and blasts PETA activists for throwing a \"flower bomb\" at Paris Hilton in London. The crew also sparks a heated debate over crime rates and housing for Hurricane Katrina evacuees in Texas before Russ warns a caller not to become \"frog soup\" by letting his girlfriend slowly move in.",
+      "topics": [
+        "Gavin's Trumpet",
+        "SWAT Standoff",
+        "Paris Hilton",
+        "PETA",
+        "Hurricane Katrina",
+        "Relationship Advice"
+      ],
       "filename": "The Russ Martin Show 02-16-2006 [HNWTpPZXxV0].mp3",
       "size_mb": 244.0,
       "has_vtt": true
@@ -2587,14 +2594,21 @@
       "id": "syD5Awxzkvc",
       "air_date": "2006-02-17",
       "original_title": "The Russ Martin Show 2006-02-17",
-      "title": "2006-02-17 — Full Off-Air Broadcast",
-      "subtitle": "Full Off-Air Broadcast",
-      "has_ai_notes": false,
-      "summary": "",
-      "topics": [],
+      "title": "2006-02-17 — Suspected Drink Spiking, Cold-Feet Wedding & Ticket Dodger",
+      "subtitle": "Suspected Drink Spiking, Cold-Feet Wedding & Ticket Dodger",
+      "has_ai_notes": true,
+      "summary": "After talking to a caller sitting on hold inside Rooms To Go just to avoid furniture shopping with his wife, Russ pieces together a wild blackout night on stage where he played a 45-minute guitar set and had water thrown on him by an angry drummer—wondering if someone slipped GHB into his drink. Later, the crew pressures a guy with cold feet for backing out of an on-air wedding giveaway for a free trip. They also pan a leaked Guns N' Roses \"Chinese Democracy\" track (\"IRS\") and laugh with a caller who talked his way out of two traffic tickets in two days by name-dropping Russ.",
+      "topics": [
+        "Bar Blackout",
+        "GHB",
+        "On-Air Wedding",
+        "Guns N' Roses",
+        "Chinese Democracy",
+        "Traffic Tickets"
+      ],
       "filename": "The Russ Martin Show 02-17-2006 [syD5Awxzkvc].mp3",
       "size_mb": 236.0,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "A0LVMhFb81w",
@@ -2660,14 +2674,21 @@
       "id": "zTCtcWC4U2k",
       "air_date": "2006-02-24",
       "original_title": "The Russ Martin Show 2006-02-24",
-      "title": "2006-02-24 — Full Off-Air Broadcast",
-      "subtitle": "Full Off-Air Broadcast",
-      "has_ai_notes": false,
-      "summary": "",
-      "topics": [],
+      "title": "2006-02-24 — Shock Roulette, White Trash Party & Everett Roast",
+      "subtitle": "Shock Roulette, White Trash Party & Everett Roast",
+      "has_ai_notes": true,
+      "summary": "Russ breaks out the shocking-handle roulette machine after failing three times to pronounce \"ambidextrous\" during a discussion about using your non-dominant hand after shoulder surgery. Friction flares behind the scenes as Rob refuses interference on the \"White Trash Party\" remote and the crew realizes they lack the ISDN or Marti gear to broadcast from Russ's house, before shifting to plan open band auditions at Chloe's North Richland Hills hangout. Later, they debate city council surveillance cameras in high-crime neighborhoods and referee a hilarious phone roast pitting Everett against Gary and Jody.",
+      "topics": [
+        "Shock Roulette",
+        "White Trash Party",
+        "ISDN Broadcast",
+        "Band Auditions",
+        "Surveillance Cameras",
+        "Everett"
+      ],
       "filename": "The Russ Martin Show 02-24-2006 [zTCtcWC4U2k].mp3",
       "size_mb": 236.1,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "04hePCqaqRc",
@@ -2694,27 +2715,41 @@
       "id": "AX9AO42WrTc",
       "air_date": "2006-02-28",
       "original_title": "The Russ Martin Show 2006-02-28",
-      "title": "2006-02-28 — Full Off-Air Broadcast",
-      "subtitle": "Full Off-Air Broadcast",
-      "has_ai_notes": false,
-      "summary": "",
-      "topics": [],
+      "title": "2006-02-28 — Creepy Closet Ghosts, Chin Implants & Dashcam Shooting",
+      "subtitle": "Creepy Closet Ghosts, Chin Implants & Dashcam Shooting",
+      "has_ai_notes": true,
+      "summary": "Russ admits to being too spooked to go home alone as the crew swaps eerie ghost stories, from Amy's dog staring into an empty Plano closet to Joy's three-year-old waving at a ceiling corner while his grandfather was in the hospital. Later, Russ recounts a plastic surgeon trying to talk him into a chin implant and nose job using a \"Russ Martin discount,\" while questioning major cosmetic changes at age 45. Toward the end of the show, the mood turns serious as they react to harrowing dashcam audio and video of a deputy ambushed with a carbine during a traffic stop.",
+      "topics": [
+        "Ghost Stories",
+        "Plastic Surgery",
+        "Chin Implant",
+        "Dashcam Video",
+        "Police Shooting",
+        "Joy"
+      ],
       "filename": "The Russ Martin Show 02-28-2006 [AX9AO42WrTc].mp3",
       "size_mb": 248.7,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "Rvaks2P9FdA",
       "air_date": "2006-10-02",
       "original_title": "The Russ Martin Show 2006-10-02",
-      "title": "2006-10-02 — Full Off-Air Broadcast",
-      "subtitle": "Full Off-Air Broadcast",
-      "has_ai_notes": false,
-      "summary": "",
-      "topics": [],
+      "title": "2006-10-02 — NFL Cleat Stomp, Fallen Officer & Birthday Dread",
+      "subtitle": "NFL Cleat Stomp, Fallen Officer & Birthday Dread",
+      "has_ai_notes": true,
+      "summary": "Russ and the crew dissect the NFL cleat-stomping replay and resulting suspension without pay after Tennessee coach Jeff Fisher exploded on the sideline, plus a quick phone check with U-Haul. On a solemn note, Russ covers the dedication of Sgt. Greg L. Hunter Lane for a fallen Dallas officer killed near Walmart, explaining he missed the ceremony because he was sick in bed, and questions satellite radio subscriber numbers inflated by factory car installs. Before wrapping up, Russ complains about dreading his upcoming birthday show and surprise celebrity callers, though the crew teases one secret guest.",
+      "topics": [
+        "NFL Suspension",
+        "Jeff Fisher",
+        "Sgt. Greg L. Hunter",
+        "Dallas Police",
+        "Satellite Radio",
+        "Russ's Birthday"
+      ],
       "filename": "The Russ Martin Show 10-02-2006 [Rvaks2P9FdA].mp3",
       "size_mb": 240.1,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "qvoW8hMlhHA",
@@ -2760,14 +2795,21 @@
       "id": "4xk0HDfpZkE",
       "air_date": "2006-10-05",
       "original_title": "The Russ Martin Show 2006-10-05",
-      "title": "2006-10-05 — Full Off-Air Broadcast",
-      "subtitle": "Full Off-Air Broadcast",
-      "has_ai_notes": false,
-      "summary": "",
-      "topics": [],
+      "title": "2006-10-05 — Limo Chase, Flying Elvis & Lost Lottery Tickets",
+      "subtitle": "Limo Chase, Flying Elvis & Lost Lottery Tickets",
+      "has_ai_notes": true,
+      "summary": "Russ calls a local limo company trying to track down a stretch limo with \"CAR\" plates from Highway 114, only to have the dispatcher deny it and hang up—prompting Russ to vow months of retaliation. The crew also breaks down teacher contract \"for cause\" termination clauses around a McKinney dispute and cringes at video of a skydiving \"Flying Elvis\" who misjudged his landing in Montana and bounced onto his rear in the street. Later, they laugh at Iowa lottery callers claiming dogs or fired truckers lost their $200 million winning tickets and discuss a study linking college male binge drinking to higher earnings.",
+      "topics": [
+        "Stretch Limo",
+        "Highway 114",
+        "Flying Elvis",
+        "Iowa Lottery",
+        "Teacher Contracts",
+        "College Drinking Study"
+      ],
       "filename": "The Russ Martin Show 10-05-2006 [4xk0HDfpZkE].mp3",
       "size_mb": 233.0,
-      "has_vtt": false
+      "has_vtt": true
     },
     {
       "id": "Sp8o2_ZU9Fk",
@@ -2810,6 +2852,26 @@
       "has_vtt": true
     },
     {
+      "id": "8gN-3oVMnls",
+      "air_date": "2007-02-02",
+      "original_title": "The Russ Martin Show 2007-02-02",
+      "title": "2007-02-02 — Judge Bail Remarks, ADD Excuses & Sticky Guitar",
+      "subtitle": "Judge Bail Remarks, ADD Excuses & Sticky Guitar",
+      "has_ai_notes": true,
+      "summary": "The crew debates whether judges cross an ethical line by commenting on the strength of evidence when setting bail in front of the media. Russ jokes about auctioning off memorabilia for the Russ Martin Show Foundation after he dies, riffs on using ADD as a murder defense (\"compensation, not incarceration\"), and complains that calloused fingers and barbecue residue are making his guitar strings stick. Things wrap up with Russ confronting Chloe over mystery brown smudges—painter's tape or dog poop—and taking a call from Ace after three hours on hold.",
+      "topics": [
+        "Bail Hearings",
+        "Foundation Auction",
+        "Guitar Playing",
+        "ADD Joke",
+        "Barbecue",
+        "Chloe"
+      ],
+      "filename": "The Russ Martin Show 2-2-2007 [8gN-3oVMnls].mp3",
+      "size_mb": 248.0,
+      "has_vtt": true
+    },
+    {
       "id": "fPF7vYPFP_U",
       "air_date": "2007-02-05",
       "original_title": "The Russ Martin Show 2007-02-05",
@@ -2828,6 +2890,67 @@
       ],
       "filename": "The Russ Martin Show 2-5-2007 [fPF7vYPFP_U].mp3",
       "size_mb": 248.1,
+      "has_vtt": true
+    },
+    {
+      "id": "BH6mr5iViLk",
+      "air_date": "2007-02-06",
+      "original_title": "The Russ Martin Show 2007-02-06",
+      "title": "2007-02-06 — Weight-Loss Magnets, Russ's Misery & Midnight Proposal",
+      "subtitle": "Weight-Loss Magnets, Russ's Misery & Midnight Proposal",
+      "has_ai_notes": true,
+      "summary": "Russ mocks stress-relief and weight-loss ear magnets, telling JD that eating right and exercising works better than magic rocks—and joking about smuggling a hacksaw on prison visiting day. The conversation turns into a hilarious contrast between JD, who claims he's genuinely happy despite kids and past setbacks, and Russ, who insists he's miserable even though he's rich, fit, and running out of toys to buy. They also grill a caller who proposed at 11:59 PM mid-sex and spar with management in a bit over \"best of\" reruns versus live programming.",
+      "topics": [
+        "Weight-Loss Magnets",
+        "JD",
+        "Marriage Proposal",
+        "Best-Of Reruns",
+        "Radio Management",
+        "Happiness"
+      ],
+      "filename": "The Russ Martin Show 2-6-2007 [BH6mr5iViLk].mp3",
+      "size_mb": 228.0,
+      "has_vtt": true
+    },
+    {
+      "id": "1QMRHAAtaMA",
+      "air_date": "2007-02-07",
+      "original_title": "The Russ Martin Show 2007-02-07",
+      "title": "2007-02-07 — Pricey Wine Dinner, Grammy Fill-Ins & Snickers Ad",
+      "subtitle": "Pricey Wine Dinner, Grammy Fill-Ins & Snickers Ad",
+      "has_ai_notes": true,
+      "summary": "Russ fumes over paying full price for an expensive dinner with Dave, especially an untouched, pricey bottle of red wine he couldn't even put ice or Splenda in. During Dan O'Malley's 5:28 news segment, the crew fields sketchy links and notes that Gavin's buddy is filling in while Jagger is in Los Angeles with Pugs and Kelly for the Grammys. Later, they dissect the backlash and lawsuit predictions around the Super Bowl Snickers ad featuring two men kissing, plus Elisabeth Hasselbeck's \"alpha male\" defense on TV.",
+      "topics": [
+        "Super Bowl Commercials",
+        "Snickers Ad",
+        "Elisabeth Hasselbeck",
+        "Grammys",
+        "Jagger",
+        "Dan O'Malley",
+        "Wine"
+      ],
+      "filename": "The Russ Martin Show 2-07-2007 [1QMRHAAtaMA].mp3",
+      "size_mb": 237.7,
+      "has_vtt": true
+    },
+    {
+      "id": "1ddMSicSE0c",
+      "air_date": "2007-02-08",
+      "original_title": "The Russ Martin Show 2007-02-08",
+      "title": "2007-02-08 — Valentine Bears, Ted Haggard & Speed-Trap Warnings",
+      "subtitle": "Valentine Bears, Ted Haggard & Speed-Trap Warnings",
+      "has_ai_notes": true,
+      "summary": "Russ and the crew gear up for Valentine's Day by mocking novelty teddy bears—like the fig-leaf \"Let's Get Naked Bear\" and licensed Elvis bears—alongside a bizarre \"lollipop diet\" pitch. Mid-show, the guys bring up disgraced pastor Ted Haggard and debate with JD and Dan whether sexual orientation is a choice or innate. Later, they weigh in on Dallas Cowboys coaching stability under Jerry Jones and hear a caller explain how blaming a Loverboy song and Russ's show bumper got him out of a ticket for flashing his headlights at oncoming drivers to warn them of a speed trap.",
+      "topics": [
+        "Valentine's Day",
+        "Ted Haggard",
+        "Dallas Cowboys",
+        "Speed Traps",
+        "Lollipop Diet",
+        "Jerry Jones"
+      ],
+      "filename": "The Russ Martin Show 2-8-2007 [1ddMSicSE0c].mp3",
+      "size_mb": 237.4,
       "has_vtt": true
     },
     {
