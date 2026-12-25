@@ -661,7 +661,7 @@
             <div class="lcd-screen">
               <div class="lcd-art-col">
                 <div class="album-art">
-                  <img src="/icon.svg" alt="RMS" />
+                  <img src="/russ-art.jpg" alt="Russ Martin in the Batmobile" />
                 </div>
                 <div class="art-meta">
                   <strong>Russ Martin Show</strong>
@@ -1290,7 +1290,7 @@
         title: ep.subtitle || ep.original_title,
         artist: 'The Russ Martin Show',
         album: ep.air_date ? `RussMartin.Stream (${ep.air_date})` : 'RussMartin.Stream',
-        artwork: [{ src: '/icon.svg', sizes: '512x512', type: 'image/svg+xml' }]
+        artwork: [{ src: '/russ-art.jpg', sizes: '512x512', type: 'image/jpeg' }]
       });
       navigator.mediaSession.setActionHandler('play', () => audio.play());
       navigator.mediaSession.setActionHandler('pause', () => audio.pause());

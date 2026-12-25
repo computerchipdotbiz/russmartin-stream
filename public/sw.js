@@ -1,5 +1,5 @@
-const CACHE_NAME = 'rms-stream-v6';
-const ASSETS = ['/', '/index.html', '/manifest.json', '/icon.svg', '/logo.png'];
+const CACHE_NAME = 'rms-stream-v7';
+const ASSETS = ['/', '/index.html', '/manifest.json', '/icon.svg', '/logo.png', '/russ-art.jpg'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE_NAME).then((c) => c.addAll(ASSETS)));
