@@ -615,13 +615,10 @@
       <img src="/logo.png" alt="RussMartin.Stream" class="logo-banner" />
     </div>
 
-    <!-- Top Tabs & Controls -->
-    <nav class="nav-bar">
-      <div class="tabs">
-        <button id="tabPlayer" class="tab-btn active" onclick="switchTab('player')">▶ Classic Player</button>
-        <button id="tabDeep" class="tab-btn" onclick="switchTab('deep')">🔍 Deep Dive Interface</button>
-      </div>
+    <!-- Top Utility Bar (Deep Dive hidden behind #deep / ?deep=1 backdoor) -->
+    <nav class="nav-bar" style="justify-content:flex-end;">
       <div class="util-btns">
+        <button id="backdoorBackBtn" class="util-btn" style="display:none;" onclick="exitBackdoor()">&larr; Back to Player</button>
         <button id="syncBtn" class="util-btn" onclick="openSyncModal()">☁️ Sync</button>
         <button class="util-btn" onclick="openCarMode()">🚗 Car Mode</button>
         <button id="installBtn" class="util-btn" style="display:none; background:var(--cyan); color:#05161a; border-color:var(--cyan);" onclick="installPWA()">📲 Install</button>
@@ -858,12 +855,25 @@
     }
 
     function switchTab(tab) {
-      document.getElementById('tabPlayer').classList.toggle('active', tab === 'player');
-      document.getElementById('tabDeep').classList.toggle('active', tab === 'deep');
       document.getElementById('viewPlayer').classList.toggle('active', tab === 'player');
       document.getElementById('viewDeep').classList.toggle('active', tab === 'deep');
+      const backBtn = document.getElementById('backdoorBackBtn');
+      if (backBtn) backBtn.style.display = tab === 'deep' ? 'inline-block' : 'none';
       if (tab === 'deep') { renderContinue(); renderDeepList(); }
     }
+
+    function checkBackdoorRoute() {
+      const params = new URLSearchParams(window.location.search);
+      const isDeep = window.location.hash === '#deep' || params.get('deep') === '1';
+      switchTab(isDeep ? 'deep' : 'player');
+    }
+
+    function exitBackdoor() {
+      history.replaceState(null, '', '/');
+      switchTab('player');
+    }
+
+    window.addEventListener('hashchange', checkBackdoorRoute);
 
     function saveProgressMap() {
       try { localStorage.setItem(STORAGE_KEY, JSON.stringify(progressMap)); } catch {}
@@ -950,6 +960,7 @@
         renderPlaylist();
         renderContinue();
         resetAndRenderDeep();
+        checkBackdoorRoute();
       } catch {
         document.getElementById('plScroll').innerHTML = `<div class="empty">Could not load catalog.json.</div>`;
       }
