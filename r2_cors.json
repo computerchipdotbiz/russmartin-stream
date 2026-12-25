@@ -1,0 +1,19 @@
+{
+  "rules": [
+    {
+      "allowed": {
+        "origins": [
+          "https://russmartin.stream",
+          "https://www.russmartin.stream",
+          "https://russmartin-stream.pages.dev",
+          "http://127.0.0.1:8795",
+          "http://localhost:8788"
+        ],
+        "methods": ["GET", "HEAD"],
+        "headers": ["Range", "Origin", "Content-Type"]
+      },
+      "exposeHeaders": ["Content-Length", "Content-Range", "Accept-Ranges", "ETag"],
+      "maxAgeSeconds": 86400
+    }
+  ]
+}
