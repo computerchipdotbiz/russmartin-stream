@@ -109,17 +109,24 @@
     .view-panel { display: none; }
     .view-panel.active { display: block; }
 
-    /* ========= GUNMETAL HEAD-UNIT + SLIDE-OUT WINGS ========= */
+    /* ========= GUNMETAL HEAD-UNIT + LEFT WING + WIDE BOTTOM TRACKLIST ========= */
+    .player-column {
+      max-width: 860px;
+      margin: 10px auto 0;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      align-items: center;
+    }
     .deck-stage {
       display: flex;
       align-items: stretch;
       justify-content: center;
       gap: 0;
-      margin: 12px auto 0;
-      max-width: 1180px;
+      width: 100%;
     }
 
-    /* Slide-Out Wing Base */
+    /* Slide-Out Left Wing */
     .wing {
       width: 280px;
       min-width: 260px;
@@ -139,18 +146,34 @@
       border-right: none;
       color: var(--dark-text);
     }
-    .wing-right {
-      border-radius: 0 10px 10px 0;
-      border-left: none;
-      background: linear-gradient(180deg, var(--wing-light-top), var(--wing-light-bot));
-      color: var(--dark-text);
-    }
     .wing.collapsed {
       width: 0;
       min-width: 0;
       opacity: 0;
       border: none;
       pointer-events: none;
+    }
+
+    /* Wide Bottom Brushed-Silver Tracklist */
+    .bottom-tracklist {
+      width: 100%;
+      max-width: 838px;
+      background: linear-gradient(180deg, var(--wing-light-top), var(--wing-light-bot));
+      border: 1px solid #59636d;
+      border-radius: 12px;
+      color: var(--dark-text);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.55), 0 14px 30px rgba(0,0,0,0.48);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    .bottom-tracklist .pl-scroll {
+      max-height: 400px;
+      font-size: 0.85rem;
+    }
+    .bottom-tracklist .pl-row {
+      padding: 7px 14px;
+      gap: 12px;
     }
 
     .wing-header {
@@ -625,90 +648,90 @@
       </div>
     </nav>
 
-    <!-- ========= TAB 1: SLEEK GUNMETAL HEAD-UNIT + SIDE WINGS ========= -->
+    <!-- ========= TAB 1: SLEEK GUNMETAL HEAD-UNIT + LEFT WING + WIDE BOTTOM TRACKLIST ========= -->
     <section id="viewPlayer" class="view-panel active">
-      <div class="deck-stage">
-        <!-- LEFT WING: Live 30-Minute Segment Tracker + Controls -->
-        <aside id="wingLeft" class="wing wing-left">
-          <div class="wing-header">
-            <span>⏱ 30-Min Segment Tracker</span>
-            <span id="segBadge" style="opacity:0.75;">LIVE</span>
-          </div>
-          <div id="segmentList" class="segment-list">
-            <div class="empty" style="color:#2b3540;">Play an episode to track its 30-minute show segments here.</div>
-          </div>
-          <div class="wing-sliders">
-            <div class="wing-slider-row">
-              <span>VOLUME</span>
-              <input id="volSlider" type="range" min="0" max="1" step="0.02" value="1" oninput="setVolume(this.value)" />
+      <div class="player-column">
+        <div class="deck-stage">
+          <!-- LEFT WING: Live 30-Minute Segment Tracker + Controls -->
+          <aside id="wingLeft" class="wing wing-left">
+            <div class="wing-header">
+              <span>⏱ 30-Min Segment Tracker</span>
+              <span id="segBadge" style="opacity:0.75;">LIVE</span>
             </div>
-            <div class="wing-slider-row">
-              <span>SPEED</span>
-              <input id="speedSlider" type="range" min="0" max="4" step="1" value="0" oninput="setSpeedIdx(this.value)" />
-              <span id="speedLabel" style="width:32px; text-align:right;">1.0x</span>
+            <div id="segmentList" class="segment-list">
+              <div class="empty" style="color:#2b3540;">Play an episode to track its 30-minute show segments here.</div>
             </div>
-          </div>
-        </aside>
-
-        <!-- CENTER GUNMETAL HEAD UNIT -->
-        <div class="head-unit-wrap">
-          <button id="pullLeft" class="pull-tab pull-tab-left" onclick="toggleWing('left')" title="Toggle Segment Tracker">◀</button>
-
-          <div class="head-unit">
-            <div class="lcd-screen">
-              <div class="lcd-art-col">
-                <div class="album-art">
-                  <img src="/russ-art.jpg" alt="Russ Martin in the Batmobile" />
-                </div>
-                <div class="art-meta">
-                  <strong>Russ Martin Show</strong>
-                  <div id="lcdDate">Archive Ready</div>
-                  <div id="lcdSize" style="opacity:0.75;">120+ Shows</div>
-                </div>
+            <div class="wing-sliders">
+              <div class="wing-slider-row">
+                <span>VOLUME</span>
+                <input id="volSlider" type="range" min="0" max="1" step="0.02" value="1" oninput="setVolume(this.value)" />
               </div>
+              <div class="wing-slider-row">
+                <span>SPEED</span>
+                <input id="speedSlider" type="range" min="0" max="4" step="1" value="0" oninput="setSpeedIdx(this.value)" />
+                <span id="speedLabel" style="width:32px; text-align:right;">1.0x</span>
+              </div>
+            </div>
+          </aside>
 
-              <div class="lcd-main-col">
-                <div class="lcd-top-row">
-                  <div id="lcdClock" class="lcd-clock">00:00</div>
-                  <div class="lcd-specs">
-                    <div>44 KHZ<br>128 KBPS<br>MP3</div>
-                    <div>MONO<br><span class="lit">STEREO</span></div>
+          <!-- CENTER GUNMETAL HEAD UNIT -->
+          <div class="head-unit-wrap">
+            <button id="pullLeft" class="pull-tab pull-tab-left" onclick="toggleWing('left')" title="Toggle Segment Tracker">◀</button>
+
+            <div class="head-unit">
+              <div class="lcd-screen">
+                <div class="lcd-art-col">
+                  <div class="album-art">
+                    <img src="/russ-art.jpg" alt="Russ Martin in the Batmobile" />
+                  </div>
+                  <div class="art-meta">
+                    <strong>Russ Martin Show</strong>
+                    <div id="lcdDate">Archive Ready</div>
+                    <div id="lcdSize" style="opacity:0.75;">120+ Shows</div>
                   </div>
                 </div>
 
-                <div id="lcdTitle" class="lcd-track-title">Select a track from the playlist &rarr;</div>
+                <div class="lcd-main-col">
+                  <div class="lcd-top-row">
+                    <div id="lcdClock" class="lcd-clock">00:00</div>
+                    <div class="lcd-specs">
+                      <div>44 KHZ<br>128 KBPS<br>MP3</div>
+                      <div>MONO<br><span class="lit">STEREO</span></div>
+                    </div>
+                  </div>
 
-                <canvas id="spectrumCanvas" width="360" height="44"></canvas>
-              </div>
-            </div>
+                  <div id="lcdTitle" class="lcd-track-title">Select a track from the playlist &darr;</div>
 
-            <!-- Transport + Cyan Progress Bar -->
-            <div class="hu-controls-row">
-              <div class="hu-btns">
-                <button class="hu-btn" onclick="playAdjacent(-1)" title="Previous">⏮</button>
-                <button id="huPlayBtn" class="hu-btn" onclick="togglePlay()" title="Play / Pause">▶</button>
-                <button class="hu-btn" onclick="stopPlayback()" title="Stop">⏹</button>
-                <button class="hu-btn" onclick="playAdjacent(1)" title="Next">⏭</button>
-                <button class="hu-btn wide" onclick="skip(-15)" title="Back 15s">-15</button>
-                <button class="hu-btn wide" onclick="skip(30)" title="Forward 30s">+30</button>
-                <button id="ccBtn" class="hu-btn wide" onclick="openCaptions()" title="Live Captions" disabled>CC</button>
-              </div>
-
-              <div class="cyan-scrub-wrap">
-                <div class="cyan-track">
-                  <div id="cyanFill" class="cyan-fill"></div>
-                  <input id="scrubBar" class="cyan-range" type="range" min="0" max="100" value="0" step="1" oninput="seekTo(this.value)" />
+                  <canvas id="spectrumCanvas" width="360" height="44"></canvas>
                 </div>
-                <span id="durTime" class="hu-dur">0:00</span>
+              </div>
+
+              <!-- Transport + Cyan Progress Bar -->
+              <div class="hu-controls-row">
+                <div class="hu-btns">
+                  <button class="hu-btn" onclick="playAdjacent(-1)" title="Previous">⏮</button>
+                  <button id="huPlayBtn" class="hu-btn" onclick="togglePlay()" title="Play / Pause">▶</button>
+                  <button class="hu-btn" onclick="stopPlayback()" title="Stop">⏹</button>
+                  <button class="hu-btn" onclick="playAdjacent(1)" title="Next">⏭</button>
+                  <button class="hu-btn wide" onclick="skip(-15)" title="Back 15s">-15</button>
+                  <button class="hu-btn wide" onclick="skip(30)" title="Forward 30s">+30</button>
+                  <button id="ccBtn" class="hu-btn wide" onclick="openCaptions()" title="Live Captions" disabled>CC</button>
+                </div>
+
+                <div class="cyan-scrub-wrap">
+                  <div class="cyan-track">
+                    <div id="cyanFill" class="cyan-fill"></div>
+                    <input id="scrubBar" class="cyan-range" type="range" min="0" max="100" value="0" step="1" oninput="seekTo(this.value)" />
+                  </div>
+                  <span id="durTime" class="hu-dur">0:00</span>
+                </div>
               </div>
             </div>
           </div>
-
-          <button id="pullRight" class="pull-tab pull-tab-right" onclick="toggleWing('right')" title="Toggle Tracklist">▶</button>
         </div>
 
-        <!-- RIGHT WING: Brushed Silver Tracklist -->
-        <aside id="wingRight" class="wing wing-right">
+        <!-- WIDE BOTTOM TRACKLIST -->
+        <section id="tracklistPanel" class="bottom-tracklist">
           <div class="wing-header">
             <span>Tracklist</span>
             <span id="plCount">0 tracks</span>
@@ -717,10 +740,10 @@
             <div class="empty" style="color:#374151;">Loading tracks...</div>
           </div>
           <div class="pl-bottom">
-            <input id="plFilter" type="search" placeholder="Filter year, topic..." oninput="renderPlaylist()" />
+            <input id="plFilter" type="search" placeholder="Filter by year, date, topic, or show notes..." oninput="renderPlaylist()" />
             <button class="hu-btn wide" id="shuffleBtn" onclick="toggleShuffle()" title="Shuffle">🔀</button>
           </div>
-        </aside>
+        </section>
       </div>
     </section>
 
@@ -1020,11 +1043,11 @@
         ${summaryHtml}${topicsHtml}
       `;
       const rowRect = rowEl.getBoundingClientRect();
-      const wingRect = document.getElementById('wingRight').getBoundingClientRect();
+      const panelRect = document.getElementById('tracklistPanel').getBoundingClientRect();
       const popW = 320;
-      let left = wingRect.right + 12;
-      if (left + popW > window.innerWidth - 10) left = wingRect.left - popW - 12;
-      if (left < 10) left = Math.max(10, Math.min(window.innerWidth - popW - 10, rowRect.left));
+      let left = panelRect.right + 14;
+      if (left + popW > window.innerWidth - 10) left = panelRect.left - popW - 14;
+      if (left < 10) left = Math.max(10, Math.min(window.innerWidth - popW - 10, rowRect.left + 24));
       pop.style.left = `${left}px`;
       pop.style.top = '0px';
       pop.classList.add('show');
