@@ -13,6 +13,12 @@
       "id": "c86189fda5e44a9d8b03938e80f40b81"
     }
   ],
+  "r2_buckets": [
+    {
+      "binding": "RMS_BUCKET",
+      "bucket_name": "rms-archive"
+    }
+  ],
   "routes": [
     { "pattern": "russmartin.stream", "custom_domain": true },
     { "pattern": "www.russmartin.stream", "custom_domain": true }

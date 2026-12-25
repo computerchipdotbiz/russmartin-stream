@@ -7,7 +7,7 @@ ARCHIVE_DIR = Path(r"G:\My Drive\02_Media\Russ Martin Show")
 SOURCE_CATALOG = ARCHIVE_DIR / "episodes_catalog.json"
 CAPTIONS_DIR = ARCHIVE_DIR / "captions"
 OUT_CATALOG = Path(__file__).resolve().parent / "public" / "catalog.json"
-AUDIO_BASE_URL = "https://audio.russmartin.stream"
+AUDIO_BASE_URL = "https://russmartin.stream/media"
 
 
 def main() -> None:
