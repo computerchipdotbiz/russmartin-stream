@@ -1,7 +1,7 @@
 {
   "audio_base_url": "https://russmartin.stream/media",
-  "updated_at": "2026-12-25 11:28:48",
-  "count": 171,
+  "updated_at": "2026-12-25 23:35:40",
+  "count": 183,
   "episodes": [
     {
       "id": "owKudwX6x9A",
@@ -2732,6 +2732,86 @@
       "has_vtt": true
     },
     {
+      "id": "a9zDWOiCGns",
+      "air_date": "2006-06-01",
+      "original_title": "The Russ Martin Show 2006-06-01",
+      "title": "2006-06-01 — Stolen Banana Pudding, Backyard Anti-Aircraft Gun & Prom",
+      "subtitle": "Stolen Banana Pudding, Backyard Anti-Aircraft Gun & Prom",
+      "has_ai_notes": true,
+      "summary": "Ahead of the Sneaky Pete's Summer Kickoff Party on Lake Lewisville, Russ calls out a studio culprit who ate someone else's banana pudding and pitches doing a butt-bongo stunt on Gavin. The crew also puzzles over National Spelling Bee words like \"tokonoma\" and \"intarsia\" and covers a North Texas man in Irving with a rusted Korean War anti-aircraft gun pointed toward planes near DFW Airport. At the end of the broadcast, Russ talks a teenage caller out of spending money on a prom date.",
+      "topics": [
+        "Sneaky Pete's",
+        "banana pudding",
+        "spelling bee",
+        "anti-aircraft gun",
+        "prom advice",
+        "Gavin"
+      ],
+      "filename": "The Russ Martin Show 6-01-2006 [a9zDWOiCGns].mp3",
+      "size_mb": 243.1,
+      "has_vtt": true
+    },
+    {
+      "id": "Y6lNaFLAzQ8",
+      "air_date": "2006-06-02",
+      "original_title": "The Russ Martin Show 2006-06-02",
+      "title": "2006-06-02 — 11-Year-Old Caller, Broadcasting School & DISD Debate",
+      "subtitle": "11-Year-Old Caller, Broadcasting School & DISD Debate",
+      "has_ai_notes": true,
+      "summary": "Before tonight's Summer Kickoff Party at Sneaky Pete's, Russ fields a surprise call from 11-year-old Sabrina, who listens with her dad and asks about Kelly. Later, Russ advises aspiring radio hosts to skip broadcasting school in favor of learning at a small station, and blasts the Dallas Independent School District over suburban flight and pricey private school waitlists. He finishes the show by riffing on men hanging out at sports bars and flirting with a caller driving on the highway.",
+      "topics": [
+        "Sneaky Pete's",
+        "broadcasting school",
+        "DISD",
+        "Hollywood Squares",
+        "sports bars",
+        "callers"
+      ],
+      "filename": "The Russ Martin Show 6-02-2006 [Y6lNaFLAzQ8].mp3",
+      "size_mb": 241.7,
+      "has_vtt": true
+    },
+    {
+      "id": "sMtNp8lqP4Y",
+      "air_date": "2006-06-05",
+      "original_title": "The Russ Martin Show 2006-06-05",
+      "title": "2006-06-05 — Van Halen Reunion, Sonogram Scare & Exploding Smoker",
+      "subtitle": "Van Halen Reunion, Sonogram Scare & Exploding Smoker",
+      "has_ai_notes": true,
+      "summary": "Russ plays audio of David Lee Roth talking about a lucrative Van Halen reunion and Eddie Van Halen's reluctance, mocking the radio host's delivery along the way. In another segment, the crew laughs through a story about getting a sonogram for a mysterious groin bulge and finding out someone singed off his eyebrows when a new barbecue smoker blew up in his face. The broadcast closes with the usual lineup of crew website plugs.",
+      "topics": [
+        "Van Halen",
+        "David Lee Roth",
+        "sonogram",
+        "barbecue smoker",
+        "eyebrows",
+        "show plugs"
+      ],
+      "filename": "The Russ Martin Show 6-05-2006 [sMtNp8lqP4Y].mp3",
+      "size_mb": 227.9,
+      "has_vtt": true
+    },
+    {
+      "id": "yMvlwHzRmCg",
+      "air_date": "2006-06-08",
+      "original_title": "The Russ Martin Show 2006-06-08",
+      "title": "2006-06-08 — Hasselhoff Mavericks Shrine, Singer Audition & Bronzed Feet",
+      "subtitle": "Hasselhoff Mavericks Shrine, Singer Audition & Bronzed Feet",
+      "has_ai_notes": true,
+      "summary": "The crew discovers a bizarre David Hasselhoff poster-board shrine in the office meant as a good-luck charm for the Dallas Mavericks, sparking a hotline chat about Hasselhoff's infamous fish-biting music video. Later, a UT Austin college student auditions in-studio to sing backup for The Feds by belting out \"Son of a Preacher Man,\" prompting Russ to send her into the hallway while the guys gush over her. The broadcast ends with show plugs and a twisted joke about bronzing feet.",
+      "topics": [
+        "David Hasselhoff",
+        "Dallas Mavericks",
+        "The Feds",
+        "singer audition",
+        "Son of a Preacher Man",
+        "show plugs"
+      ],
+      "filename": "The Russ Martin Show 6-08-2006 [yMvlwHzRmCg].mp3",
+      "size_mb": 231.9,
+      "has_vtt": true
+    },
+    {
       "id": "Rvaks2P9FdA",
       "air_date": "2006-10-02",
       "original_title": "The Russ Martin Show 2006-10-02",
@@ -3452,6 +3532,26 @@
       "has_vtt": true
     },
     {
+      "id": "1RsVrW5-mHg",
+      "air_date": "2008-01-21",
+      "original_title": "The Russ Martin Show 2008-01-21",
+      "title": "2008-01-21 — Miniature Cannon Blast, Credit Freezes & Teen Entitlement",
+      "subtitle": "Miniature Cannon Blast, Credit Freezes & Teen Entitlement",
+      "has_ai_notes": true,
+      "summary": "Russ reminisces about telling his high school guidance counselor he wanted to work in radio and jokes about becoming a small-town reserve cop before trading tips on freezing credit reports. The studio also gets a visit from a 10-gauge miniature cast-iron cannon, discusses upcoming secret billboards in Fort Worth, and debates whether teens deserve cash for grades or a car for graduating high school. The show closes with Trey heading outside with a wireless mic for a countdown to fire the cannon.",
+      "topics": [
+        "miniature cannon",
+        "credit freeze",
+        "teen entitlement",
+        "billboards",
+        "guidance counselor",
+        "white trash party"
+      ],
+      "filename": "The Russ Martin Show 1-21-2008 [1RsVrW5-mHg].mp3",
+      "size_mb": 154.7,
+      "has_vtt": true
+    },
+    {
       "id": "6lwyby6LTU4",
       "air_date": "2008-01-22",
       "original_title": "The Russ Martin Show 2008-01-22",
@@ -3470,6 +3570,148 @@
       ],
       "filename": "The Russ Martin Show 1-22-2008 [6lwyby6LTU4].mp3",
       "size_mb": 148.7,
+      "has_vtt": true
+    },
+    {
+      "id": "UxeyPE2FWU0",
+      "air_date": "2008-01-23",
+      "original_title": "The Russ Martin Show 2008-01-23",
+      "title": "2008-01-23 — Non-Surgical Facelifts, Stanley Cup & Cannon Encore",
+      "subtitle": "Non-Surgical Facelifts, Stanley Cup & Cannon Encore",
+      "has_ai_notes": true,
+      "summary": "Russ talks with a Channel 8 guest about temporary non-surgical facelifts and notorious celebrity plastic surgery like Joan Rivers and Burt Reynolds, then hears JD's wild story of a drunk guy flicking a cigarette ash into the Stanley Cup at a Dallas Stars party. The crew also clears up a listener's question about the previous day's cannon scare—revealing it was neighboring security, not cops—and debates marriage with Dr. Thornton. They finish the show by setting off the 10-gauge cannon outside again.",
+      "topics": [
+        "non-surgical facelift",
+        "Stanley Cup",
+        "Dallas Stars",
+        "miniature cannon",
+        "Dr. Thornton",
+        "marriage"
+      ],
+      "filename": "The Russ Martin Show 1-23-2008 [UxeyPE2FWU0].mp3",
+      "size_mb": 158.4,
+      "has_vtt": true
+    },
+    {
+      "id": "NLMXWmAMgeU",
+      "air_date": "2008-01-24",
+      "original_title": "The Russ Martin Show 2008-01-24",
+      "title": "2008-01-24 — Marriage Ultimatums, Tony Romo Split & Traffic Stop",
+      "subtitle": "Marriage Ultimatums, Tony Romo Split & Traffic Stop",
+      "has_ai_notes": true,
+      "summary": "While nursing a chest bug, Russ thanks Connie on the phone for a gift package, teases Gavin about his hockey-game antics and girlfriend, and hears Trey's plans to meet roller derby girls at Lee Harvey's. Russ also opens up about resisting marriage after six years with Joy, reacts to Tony Romo reportedly dumping Jessica Simpson, and listens to someone's childhood crush on Mary Lou Retton. Later, the crew analyzes tense traffic-stop audio and trades absurd prison slang jokes.",
+      "topics": [
+        "Joy",
+        "Tony Romo",
+        "Jessica Simpson",
+        "Mary Lou Retton",
+        "traffic stop",
+        "Lee Harvey's",
+        "Stanley Cup"
+      ],
+      "filename": "The Russ Martin Show 1-24-2008 [NLMXWmAMgeU].mp3",
+      "size_mb": 152.4,
+      "has_vtt": true
+    },
+    {
+      "id": "oU8Nk3ffKGo",
+      "air_date": "2008-01-25",
+      "original_title": "The Russ Martin Show 2008-01-25",
+      "title": "2008-01-25 — Shock Roulette, Stars Heckling & Flaming Hacky Sack",
+      "subtitle": "Shock Roulette, Stars Heckling & Flaming Hacky Sack",
+      "has_ai_notes": true,
+      "summary": "The show kicks off with the crew playing an electric-shock roulette game before grilling Gavin about sitting 12 feet from NHL players and potentially jinxing the Dallas Stars by heckling Buffalo. Russ plans a Saturday call to gardening host Neil Sperry, debates who deserves the $600 federal stimulus checks with JD, and laughs over a flaming hacky sack incident in Gavin's office. At sign-off, Trey heads outside to fire the cannon while Chuck hurries through the show plugs.",
+      "topics": [
+        "shock roulette",
+        "Dallas Stars",
+        "Gavin",
+        "Neil Sperry",
+        "economic stimulus",
+        "hacky sack",
+        "cannon"
+      ],
+      "filename": "The Russ Martin Show 1-25-2008 [oU8Nk3ffKGo].mp3",
+      "size_mb": 160.0,
+      "has_vtt": true
+    },
+    {
+      "id": "xrG2YIM5DpA",
+      "air_date": "2008-01-28",
+      "original_title": "The Russ Martin Show 2008-01-28",
+      "title": "2008-01-28 — Crape Murder, Band Drama & Moment of Truth",
+      "subtitle": "Crape Murder, Band Drama & Moment of Truth",
+      "has_ai_notes": true,
+      "summary": "Caller Bob confronts Russ over race relations and his legacy before the crew cracks up over a Texas A&M horticulture article campaigning to \"Stop the Crape Murder\" on overly pruned trees. Later, Chuck vents about bassist Carlos bombing Saturday's band rehearsal, Russ shares a bitter story about an ex who blew his $800 plane-ticket money on cocaine, and the guys dissect the lie-detector game show The Moment of Truth. They wrap up worried about the animal shelter's future without its longtime leader.",
+      "topics": [
+        "crape myrtle",
+        "band rehearsal",
+        "The Moment of Truth",
+        "animal shelter",
+        "caller confrontation",
+        "ex-girlfriend"
+      ],
+      "filename": "The Russ Martin Show 1-28-2008 [xrG2YIM5DpA].mp3",
+      "size_mb": 155.2,
+      "has_vtt": true
+    },
+    {
+      "id": "akDL80lEZsE",
+      "air_date": "2008-01-29",
+      "original_title": "The Russ Martin Show 2008-01-29",
+      "title": "2008-01-29 — Tarmac Plane Delays, Boxers Stunt & Energy Drink",
+      "subtitle": "Tarmac Plane Delays, Boxers Stunt & Energy Drink",
+      "has_ai_notes": true,
+      "summary": "After debating relationship fallout over not dancing with Joy, Dan plays back a hilarious misspoken clip from the previous show as the crew compares prescriptions like hydrocodone and testosterone cream. The guys derail into a bizarre boxers stunt with Gavin, mock Dr. Phil's sagging-pants episode, and recount getting loud trying to start \"the wave\" while trapped on a snow-delayed plane for hours without drinks. They close the show by taste-testing a foul, dry-mouth energy drink.",
+      "topics": [
+        "airplane delay",
+        "Dr. Phil",
+        "energy drink",
+        "testosterone cream",
+        "Gavin",
+        "Joy"
+      ],
+      "filename": "The Russ Martin Show 1-29-2008 [akDL80lEZsE].mp3",
+      "size_mb": 161.8,
+      "has_vtt": true
+    },
+    {
+      "id": "VtBAGdZrmvQ",
+      "air_date": "2008-01-30",
+      "original_title": "The Russ Martin Show 2008-01-30",
+      "title": "2008-01-30 — The Ticket Rivalry, MySpace Visit & Weight Email",
+      "subtitle": "The Ticket Rivalry, MySpace Visit & Weight Email",
+      "has_ai_notes": true,
+      "summary": "Russ sizes up competing Dallas sports station The Ticket and dissects an angry female caller before flirting on the air with a listener from Arlington and inviting her to visit the studio. After a DFW traffic update, Trey breaks the news that the woman actually arrived—with her boyfriend in tow—prompting Russ to bail on meeting her. The crew also calls out a fake radio prank bit and fields a listener email from a husband worried about his wife gaining 20 pounds.",
+      "topics": [
+        "The Ticket",
+        "MySpace",
+        "listener visit",
+        "DFW traffic",
+        "testosterone cream",
+        "listener email"
+      ],
+      "filename": "The Russ Martin Show 1-30-2008 [VtBAGdZrmvQ].mp3",
+      "size_mb": 157.4,
+      "has_vtt": true
+    },
+    {
+      "id": "1PdhBsguofo",
+      "air_date": "2008-01-31",
+      "original_title": "The Russ Martin Show 2008-01-31",
+      "title": "2008-01-31 — Shelter Shakeup, Stimulus Checks & Female Groundhog",
+      "subtitle": "Shelter Shakeup, Stimulus Checks & Female Groundhog",
+      "has_ai_notes": true,
+      "summary": "Russ grills Rob and Trey over workplace directives before diving into an emotional shakeup at the animal shelter, where a 22-year veteran was blindsided by a board restructuring email. Later, the crew dissects Hillary Clinton standing by Bill alongside audio of Bill handling a 9/11 heckler, and sounds off on the $600 federal stimulus check eligibility rules. They wrap up with a story about Massachusetts nominating its first official female groundhog.",
+      "topics": [
+        "animal shelter",
+        "economic stimulus",
+        "Hillary Clinton",
+        "Bill Clinton",
+        "groundhog",
+        "workplace banter"
+      ],
+      "filename": "The Russ Martin Show 1-31-2008 [1PdhBsguofo].mp3",
+      "size_mb": 154.4,
       "has_vtt": true
     },
     {
