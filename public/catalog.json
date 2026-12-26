@@ -1,7 +1,7 @@
 {
   "audio_base_url": "https://russmartin.stream/media",
-  "updated_at": "2026-12-25 23:35:40",
-  "count": 183,
+  "updated_at": "2026-12-26 01:05:53",
+  "count": 177,
   "episodes": [
     {
       "id": "owKudwX6x9A",
@@ -21,6 +21,8 @@
       ],
       "filename": "The Russ Martin Show 2002 02 01 [owKudwX6x9A].mp3",
       "size_mb": 153.9,
+      "duration_sec": 10068,
+      "duration_str": "2:47:48",
       "has_vtt": false
     },
     {
@@ -41,6 +43,8 @@
       ],
       "filename": "The Russ Martin Show 2002 02 11 [w3Llm6uMNqo].mp3",
       "size_mb": 145.7,
+      "duration_sec": 9542,
+      "duration_str": "2:39:02",
       "has_vtt": true
     },
     {
@@ -61,6 +65,8 @@
       ],
       "filename": "The Russ Martin Show 2002 02 13 [64ENVv_XphY].mp3",
       "size_mb": 149.6,
+      "duration_sec": 9787,
+      "duration_str": "2:43:07",
       "has_vtt": false
     },
     {
@@ -81,6 +87,8 @@
       ],
       "filename": "The Russ Martin Show 2002 02 14 [qMUS7aJfcLM].mp3",
       "size_mb": 149.8,
+      "duration_sec": 9802,
+      "duration_str": "2:43:22",
       "has_vtt": false
     },
     {
@@ -101,6 +109,8 @@
       ],
       "filename": "The Russ Martin Show 2002 02 15 [0GlVqBq1x2c].mp3",
       "size_mb": 149.8,
+      "duration_sec": 9808,
+      "duration_str": "2:43:28",
       "has_vtt": true
     },
     {
@@ -121,6 +131,8 @@
       ],
       "filename": "The Russ Martin Show 2002 02 21 [g6KNjGav_-s].mp3",
       "size_mb": 153.9,
+      "duration_sec": 10068,
+      "duration_str": "2:47:48",
       "has_vtt": false
     },
     {
@@ -141,6 +153,8 @@
       ],
       "filename": "The Russ Martin Show 2002 02 22 [pmqVDE_fVds].mp3",
       "size_mb": 147.9,
+      "duration_sec": 9684,
+      "duration_str": "2:41:24",
       "has_vtt": true
     },
     {
@@ -161,6 +175,8 @@
       ],
       "filename": "The Russ Martin Show 2002 02 25 [QDUYqnQs5K0].mp3",
       "size_mb": 146.1,
+      "duration_sec": 9569,
+      "duration_str": "2:39:29",
       "has_vtt": true
     },
     {
@@ -181,6 +197,8 @@
       ],
       "filename": "The Russ Martin Show 2002 02 27 [ulfDhRDqpOc].mp3",
       "size_mb": 143.7,
+      "duration_sec": 9406,
+      "duration_str": "2:36:46",
       "has_vtt": true
     },
     {
@@ -201,6 +219,8 @@
       ],
       "filename": "The Russ Martin Show 2002 02 28 [wyB6Ym6D4_w].mp3",
       "size_mb": 137.8,
+      "duration_sec": 9013,
+      "duration_str": "2:30:13",
       "has_vtt": false
     },
     {
@@ -222,6 +242,8 @@
       ],
       "filename": "The Russ Martin Show 11-01-2002 [UhwqADd9E_c].mp3",
       "size_mb": 161.9,
+      "duration_sec": 10591,
+      "duration_str": "2:56:31",
       "has_vtt": false
     },
     {
@@ -242,6 +264,8 @@
       ],
       "filename": "The Russ Martin Show 11-04-2002 [e6WyKS6YMTQ].mp3",
       "size_mb": 142.9,
+      "duration_sec": 9345,
+      "duration_str": "2:35:45",
       "has_vtt": true
     },
     {
@@ -262,6 +286,8 @@
       ],
       "filename": "The Russ Martin Show 11-05-2002 [ZPk2cSL2eS8].mp3",
       "size_mb": 146.8,
+      "duration_sec": 9614,
+      "duration_str": "2:40:14",
       "has_vtt": true
     },
     {
@@ -282,6 +308,8 @@
       ],
       "filename": "The Russ Martin Show 11-06-2002 [juGUKcJvJ5Y].mp3",
       "size_mb": 146.1,
+      "duration_sec": 9555,
+      "duration_str": "2:39:15",
       "has_vtt": true
     },
     {
@@ -302,6 +330,8 @@
       ],
       "filename": "The Russ Martin Show 11-07-2002 [weRnde6hZGc].mp3",
       "size_mb": 144.8,
+      "duration_sec": 9473,
+      "duration_str": "2:37:53",
       "has_vtt": true
     },
     {
@@ -322,6 +352,8 @@
       ],
       "filename": "The Russ Martin Show 11-08-2002 [gx9WyfWSkgI].mp3",
       "size_mb": 152.0,
+      "duration_sec": 9944,
+      "duration_str": "2:45:44",
       "has_vtt": true
     },
     {
@@ -342,6 +374,8 @@
       ],
       "filename": "The Russ Martin Show 11-11-2002 [vw3CEdbhPcM].mp3",
       "size_mb": 150.1,
+      "duration_sec": 9817,
+      "duration_str": "2:43:37",
       "has_vtt": true
     },
     {
@@ -362,6 +396,8 @@
       ],
       "filename": "The Russ Martin Show 11-12-2002 [totoZWoa0ZQ].mp3",
       "size_mb": 148.8,
+      "duration_sec": 9735,
+      "duration_str": "2:42:15",
       "has_vtt": true
     },
     {
@@ -382,6 +418,8 @@
       ],
       "filename": "The Russ Martin Show 11-13-2002 [LzSU_NzrddA].mp3",
       "size_mb": 155.9,
+      "duration_sec": 10197,
+      "duration_str": "2:49:57",
       "has_vtt": true
     },
     {
@@ -403,6 +441,8 @@
       ],
       "filename": "The Russ Martin Show 11-14-2002 [t7YEp4eXO78].mp3",
       "size_mb": 146.9,
+      "duration_sec": 9611,
+      "duration_str": "2:40:11",
       "has_vtt": false
     },
     {
@@ -423,6 +463,8 @@
       ],
       "filename": "The Russ Martin Show 11-15-2002 [91NAN7lk1IM].mp3",
       "size_mb": 150.4,
+      "duration_sec": 9841,
+      "duration_str": "2:44:01",
       "has_vtt": true
     },
     {
@@ -443,6 +485,8 @@
       ],
       "filename": "The Russ Martin Show 11-18-2002 [k6WBulhWAmw].mp3",
       "size_mb": 158.4,
+      "duration_sec": 10363,
+      "duration_str": "2:52:43",
       "has_vtt": true
     },
     {
@@ -463,6 +507,8 @@
       ],
       "filename": "The Russ Martin Show 11-19-2002 [1TgQtWGUfVY].mp3",
       "size_mb": 152.0,
+      "duration_sec": 9945,
+      "duration_str": "2:45:45",
       "has_vtt": true
     },
     {
@@ -484,6 +530,8 @@
       ],
       "filename": "The Russ Martin Show 11-20-2002 [N6y1ew--Xeo].mp3",
       "size_mb": 143.9,
+      "duration_sec": 9415,
+      "duration_str": "2:36:55",
       "has_vtt": false
     },
     {
@@ -505,6 +553,8 @@
       ],
       "filename": "The Russ Martin Show 11-21-2002 [nkuCc1N9OdQ].mp3",
       "size_mb": 147.6,
+      "duration_sec": 9658,
+      "duration_str": "2:40:58",
       "has_vtt": true
     },
     {
@@ -525,6 +575,8 @@
       ],
       "filename": "The Russ Martin Show 11-23-2002 [D4XTAPXq07g].mp3",
       "size_mb": 150.7,
+      "duration_sec": 9858,
+      "duration_str": "2:44:18",
       "has_vtt": true
     },
     {
@@ -546,6 +598,8 @@
       ],
       "filename": "The Russ Martin Show 11-26-2002 [R1rlyXnWU1M].mp3",
       "size_mb": 151.4,
+      "duration_sec": 9903,
+      "duration_str": "2:45:03",
       "has_vtt": true
     },
     {
@@ -566,6 +620,8 @@
       ],
       "filename": "The Russ Martin Show 11-27-2002 [_yLr-92Q1B0].mp3",
       "size_mb": 153.9,
+      "duration_sec": 10071,
+      "duration_str": "2:47:51",
       "has_vtt": true
     },
     {
@@ -587,27 +643,8 @@
       ],
       "filename": "The Russ Martin Show 01-03-2003 [8oGvrh-H2zE].mp3",
       "size_mb": 172.9,
-      "has_vtt": false
-    },
-    {
-      "id": "WHEhw1RlTR0",
-      "air_date": "2003-01-03",
-      "original_title": "The Russ Martin Show 2003-01-03",
-      "title": "2003-01-03 — Printer Rage, Valerie Teasing & Trash Is Right",
-      "subtitle": "Printer Rage, Valerie Teasing & Trash Is Right",
-      "has_ai_notes": true,
-      "summary": "Russ opens the show fuming over a home printer loop that hijacked his show notes before the crew mercilessly roasts Trey Trenholm over a mysterious skin blemish and a rumored New Year's Eve date with Valerie. Later, Russ recounts handing out vehicle spec cards to ward off annoying gas-station questions and compares backing up his massive ride to maneuvering an aircraft carrier while planning a Watauga exhaust upgrade. The gang also hosts a round of \"The Trash Is Right,\" featuring callers bidding on DIY dental needle-nose pliers and a Sonicare toothbrush while Russ and JD share ear-hair pulling stories.",
-      "topics": [
-        "Printer Rant",
-        "Trey Trenholm",
-        "Valerie",
-        "Batmobile & Exhaust",
-        "The Trash Is Right",
-        "Mel Gibson",
-        "Gas Station Stories"
-      ],
-      "filename": "The Russ Martin Show 01-03-2003 [WHEhw1RlTR0].mp3",
-      "size_mb": 172.9,
+      "duration_sec": 11312,
+      "duration_str": "3:08:32",
       "has_vtt": false
     },
     {
@@ -628,6 +665,8 @@
       ],
       "filename": "The Russ Martin Show 01-08-2003 [dvfIpoO2Aqk].mp3",
       "size_mb": 173.7,
+      "duration_sec": 11361,
+      "duration_str": "3:09:21",
       "has_vtt": true
     },
     {
@@ -648,6 +687,8 @@
       ],
       "filename": "The Russ Martin Show 01-09-2003 [gU54g9rW6-U].mp3",
       "size_mb": 169.3,
+      "duration_sec": 11079,
+      "duration_str": "3:04:39",
       "has_vtt": true
     },
     {
@@ -669,6 +710,8 @@
       ],
       "filename": "The Russ Martin Show 01-10-2003 [XtAUQbzJRzI].mp3",
       "size_mb": 169.3,
+      "duration_sec": 11075,
+      "duration_str": "3:04:35",
       "has_vtt": true
     },
     {
@@ -689,6 +732,8 @@
       ],
       "filename": "The Russ Martin Show 01-13-2003 [HIoR7Wjbs1o].mp3",
       "size_mb": 173.0,
+      "duration_sec": 11319,
+      "duration_str": "3:08:39",
       "has_vtt": true
     },
     {
@@ -709,6 +754,8 @@
       ],
       "filename": "The Russ Martin Show 01-14-2003 [eu_ZjzXg9-s].mp3",
       "size_mb": 159.0,
+      "duration_sec": 10405,
+      "duration_str": "2:53:25",
       "has_vtt": true
     },
     {
@@ -730,6 +777,8 @@
       ],
       "filename": "The Russ Martin Show 01-15-2003 [WavykuyMixk].mp3",
       "size_mb": 171.2,
+      "duration_sec": 11203,
+      "duration_str": "3:06:43",
       "has_vtt": true
     },
     {
@@ -750,6 +799,8 @@
       ],
       "filename": "The Russ Martin Show 01-16-2003 [asivBpTSBs4].mp3",
       "size_mb": 171.8,
+      "duration_sec": 11240,
+      "duration_str": "3:07:20",
       "has_vtt": true
     },
     {
@@ -771,6 +822,8 @@
       ],
       "filename": "The Russ Martin Show 01-17-2003 [TalIo5s61hc].mp3",
       "size_mb": 165.8,
+      "duration_sec": 10844,
+      "duration_str": "3:00:44",
       "has_vtt": true
     },
     {
@@ -791,6 +844,8 @@
       ],
       "filename": "The Russ Martin Show 01-20-2003 [24D41eISxcM].mp3",
       "size_mb": 181.3,
+      "duration_sec": 11861,
+      "duration_str": "3:17:41",
       "has_vtt": true
     },
     {
@@ -811,6 +866,8 @@
       ],
       "filename": "The Russ Martin Show 01-21-2003 [860OI_49VUw].mp3",
       "size_mb": 163.8,
+      "duration_sec": 10718,
+      "duration_str": "2:58:38",
       "has_vtt": true
     },
     {
@@ -832,6 +889,8 @@
       ],
       "filename": "The Russ Martin Show 01-22-2003 [NplQ2QisMV8].mp3",
       "size_mb": 155.1,
+      "duration_sec": 10144,
+      "duration_str": "2:49:04",
       "has_vtt": false
     },
     {
@@ -853,6 +912,8 @@
       ],
       "filename": "The Russ Martin Show 01-23-2003 [sl7PwapB7ZQ].mp3",
       "size_mb": 172.0,
+      "duration_sec": 11253,
+      "duration_str": "3:07:33",
       "has_vtt": false
     },
     {
@@ -873,6 +934,8 @@
       ],
       "filename": "The Russ Martin Show 01-24-2003 [_osV7QInexI].mp3",
       "size_mb": 171.5,
+      "duration_sec": 11220,
+      "duration_str": "3:07:00",
       "has_vtt": true
     },
     {
@@ -893,6 +956,8 @@
       ],
       "filename": "The Russ Martin Show 01-27-2003 [ltqGRAHyZD8].mp3",
       "size_mb": 164.6,
+      "duration_sec": 10768,
+      "duration_str": "2:59:28",
       "has_vtt": true
     },
     {
@@ -913,6 +978,8 @@
       ],
       "filename": "The Russ Martin Show 01-28-2003 [D5z-j5EZmpA].mp3",
       "size_mb": 163.5,
+      "duration_sec": 10698,
+      "duration_str": "2:58:18",
       "has_vtt": true
     },
     {
@@ -934,6 +1001,8 @@
       ],
       "filename": "The Russ Martin Show 01-29-2003 [U1iDFA6MrBo].mp3",
       "size_mb": 163.8,
+      "duration_sec": 10719,
+      "duration_str": "2:58:39",
       "has_vtt": true
     },
     {
@@ -955,6 +1024,8 @@
       ],
       "filename": "The Russ Martin Show 01-30-2003 [PIf8anDDQqw].mp3",
       "size_mb": 154.5,
+      "duration_sec": 10105,
+      "duration_str": "2:48:25",
       "has_vtt": true
     },
     {
@@ -975,6 +1046,8 @@
       ],
       "filename": "The Russ Martin Show 01-31-2003 [2dgrCSSClwM].mp3",
       "size_mb": 161.9,
+      "duration_sec": 10591,
+      "duration_str": "2:56:31",
       "has_vtt": true
     },
     {
@@ -995,6 +1068,8 @@
       ],
       "filename": "The Russ Martin Show 10-01-2003 [mUFEV62yUio].mp3",
       "size_mb": 150.2,
+      "duration_sec": 9825,
+      "duration_str": "2:43:45",
       "has_vtt": true
     },
     {
@@ -1015,6 +1090,8 @@
       ],
       "filename": "The Russ Martin Show 10-02-2003 [4vOYFaZ3eA4].mp3",
       "size_mb": 160.2,
+      "duration_sec": 10481,
+      "duration_str": "2:54:41",
       "has_vtt": true
     },
     {
@@ -1035,6 +1112,8 @@
       ],
       "filename": "The Russ Martin Show 10-03-2003 [h89rIpTt_Jc].mp3",
       "size_mb": 161.0,
+      "duration_sec": 10535,
+      "duration_str": "2:55:35",
       "has_vtt": true
     },
     {
@@ -1055,6 +1134,8 @@
       ],
       "filename": "The Russ Martin Show 10-06-2003 [Nkqy5woT2Z8].mp3",
       "size_mb": 166.3,
+      "duration_sec": 10879,
+      "duration_str": "3:01:19",
       "has_vtt": true
     },
     {
@@ -1075,6 +1156,8 @@
       ],
       "filename": "The Russ Martin Show 10-07-2003 [jHf1PntSWCo].mp3",
       "size_mb": 151.4,
+      "duration_sec": 9907,
+      "duration_str": "2:45:07",
       "has_vtt": true
     },
     {
@@ -1095,6 +1178,8 @@
       ],
       "filename": "The Russ Martin Show 10-08-2003 [7emkJ2yoRLk].mp3",
       "size_mb": 150.2,
+      "duration_sec": 9825,
+      "duration_str": "2:43:45",
       "has_vtt": true
     },
     {
@@ -1116,6 +1201,8 @@
       ],
       "filename": "The Russ Martin Show 10-09-2003 [x2T4sf2yLVE].mp3",
       "size_mb": 151.3,
+      "duration_sec": 9903,
+      "duration_str": "2:45:03",
       "has_vtt": true
     },
     {
@@ -1137,6 +1224,8 @@
       ],
       "filename": "The Russ Martin Show 10-10-2003 [y_vDdCIl6CA].mp3",
       "size_mb": 148.9,
+      "duration_sec": 9742,
+      "duration_str": "2:42:22",
       "has_vtt": true
     },
     {
@@ -1157,6 +1246,8 @@
       ],
       "filename": "The Russ Martin Show 10-13-2003 [GbzcS_ZSFog].mp3",
       "size_mb": 157.2,
+      "duration_sec": 10283,
+      "duration_str": "2:51:23",
       "has_vtt": true
     },
     {
@@ -1177,6 +1268,8 @@
       ],
       "filename": "The Russ Martin Show 10-14-2003 [cIsjaZsGeic].mp3",
       "size_mb": 152.9,
+      "duration_sec": 10007,
+      "duration_str": "2:46:47",
       "has_vtt": true
     },
     {
@@ -1197,6 +1290,8 @@
       ],
       "filename": "The Russ Martin Show 10-15-2003 [WTW6RO-rE5k].mp3",
       "size_mb": 150.2,
+      "duration_sec": 9825,
+      "duration_str": "2:43:45",
       "has_vtt": true
     },
     {
@@ -1217,6 +1312,8 @@
       ],
       "filename": "The Russ Martin Show 10-16-2003 [3oKO5WnZ8Cc].mp3",
       "size_mb": 146.3,
+      "duration_sec": 9569,
+      "duration_str": "2:39:29",
       "has_vtt": true
     },
     {
@@ -1237,6 +1334,8 @@
       ],
       "filename": "The Russ Martin Show 10-17-2003 [C9US6AFjd9Y].mp3",
       "size_mb": 159.2,
+      "duration_sec": 10414,
+      "duration_str": "2:53:34",
       "has_vtt": true
     },
     {
@@ -1258,6 +1357,8 @@
       ],
       "filename": "The Russ Martin Show 10-21-2003 [oOJvJFZJnWI].mp3",
       "size_mb": 163.5,
+      "duration_sec": 10696,
+      "duration_str": "2:58:16",
       "has_vtt": true
     },
     {
@@ -1278,6 +1379,8 @@
       ],
       "filename": "The Russ Martin Show 10-22-2003 [drrOSvw0oUA].mp3",
       "size_mb": 160.4,
+      "duration_sec": 10495,
+      "duration_str": "2:54:55",
       "has_vtt": true
     },
     {
@@ -1299,6 +1402,8 @@
       ],
       "filename": "The Russ Martin Show 10-23-2003 [wIo4WCNjVeY].mp3",
       "size_mb": 159.2,
+      "duration_sec": 10416,
+      "duration_str": "2:53:36",
       "has_vtt": true
     },
     {
@@ -1320,6 +1425,8 @@
       ],
       "filename": "The Russ Martin Show 10-24-2003 [ALTY6boCPMA].mp3",
       "size_mb": 159.4,
+      "duration_sec": 10427,
+      "duration_str": "2:53:47",
       "has_vtt": true
     },
     {
@@ -1341,6 +1448,8 @@
       ],
       "filename": "The Russ Martin Show 10-27-2003 [dIxtCjo3Jf0].mp3",
       "size_mb": 171.2,
+      "duration_sec": 11199,
+      "duration_str": "3:06:39",
       "has_vtt": true
     },
     {
@@ -1362,6 +1471,8 @@
       ],
       "filename": "The Russ Martin Show 10-28-2003 [T1uTzYVO_kQ].mp3",
       "size_mb": 164.9,
+      "duration_sec": 10787,
+      "duration_str": "2:59:47",
       "has_vtt": true
     },
     {
@@ -1383,6 +1494,8 @@
       ],
       "filename": "The Russ Martin Show 10-29-2003 [cfh0vA2gdhk].mp3",
       "size_mb": 158.8,
+      "duration_sec": 10397,
+      "duration_str": "2:53:17",
       "has_vtt": true
     },
     {
@@ -1404,6 +1517,8 @@
       ],
       "filename": "The Russ Martin Show 10-30-2003 [ii-_V6IRNn4].mp3",
       "size_mb": 155.3,
+      "duration_sec": 10159,
+      "duration_str": "2:49:19",
       "has_vtt": true
     },
     {
@@ -1425,27 +1540,8 @@
       ],
       "filename": "The Russ Martin Show 10-31-2003 [144W6oD7Y4w].mp3",
       "size_mb": 131.7,
-      "has_vtt": true
-    },
-    {
-      "id": "SH2NWrWgdj4",
-      "air_date": "2003-12-15",
-      "original_title": "The Russ Martin Show 2003-12-15",
-      "title": "2003-12-15 — Champagne Shoe Story, Saddam Capture & Skin-Tag Dare",
-      "subtitle": "Champagne Shoe Story, Saddam Capture & Skin-Tag Dare",
-      "has_ai_notes": true,
-      "summary": "Fighting a hangover after a wild weekend party, Russ defends drinking Dom Perignon from a woman's shoe before berating JD Ryan for overlooking Saddam Hussein's capture in the morning news. The crew also dares someone $500 to swallow a skin tag, slams suggestive Heart Breaker kids' underwear, promotes the Lingerie Bowl halftime show, and shares a low-carb turnip soup recipe.",
-      "topics": [
-        "Saddam Hussein",
-        "JD Ryan",
-        "Skin Tag Dare",
-        "Lingerie Bowl",
-        "Double Agent",
-        "Low Carb Cooking",
-        "Dom Perignon"
-      ],
-      "filename": "The Russ Martin Show 12-15-2003 [SH2NWrWgdj4].mp3",
-      "size_mb": 152.3,
+      "duration_sec": 8617,
+      "duration_str": "2:23:37",
       "has_vtt": true
     },
     {
@@ -1467,27 +1563,8 @@
       ],
       "filename": "The Russ Martin Show 12-15-2003 [d_oqYqfaO-A].mp3",
       "size_mb": 152.3,
-      "has_vtt": true
-    },
-    {
-      "id": "MZNc9ME95FI",
-      "air_date": "2003-12-16",
-      "original_title": "The Russ Martin Show 2003-12-16",
-      "title": "2003-12-16 — Staffer Quits, Calling New Zealand & Star Registry",
-      "subtitle": "Staffer Quits, Calling New Zealand & Star Registry",
-      "has_ai_notes": true,
-      "summary": "Russ reads an email from a staffer quitting over the stress of jokes about his mother, then tasks Dan with cracking New Zealand's phone codes to track down internet singing oddity Wing. The show also tackles FDA debate over non-prescription morning-after pills, a woman showing up with $50 hoping to see Russ naked, and a call to an international star registry.",
-      "topics": [
-        "Wing",
-        "New Zealand",
-        "Morning-After Pill",
-        "Star Registry",
-        "Dr Fettner",
-        "Staff Drama",
-        "Listener Visit"
-      ],
-      "filename": "The Russ Martin Show 12-16-2003 [MZNc9ME95FI].mp3",
-      "size_mb": 147.1,
+      "duration_sec": 9966,
+      "duration_str": "2:46:06",
       "has_vtt": true
     },
     {
@@ -1509,27 +1586,8 @@
       ],
       "filename": "The Russ Martin Show 12-16-2003 [af7kC6QoMcg].mp3",
       "size_mb": 147.0,
-      "has_vtt": true
-    },
-    {
-      "id": "MLdngF0alMk",
-      "air_date": "2003-12-17",
-      "original_title": "The Russ Martin Show 2003-12-17",
-      "title": "2003-12-17 — Russ's Rear-End Wreck, P.O.D. & Wing's Mariah Cover",
-      "subtitle": "Russ's Rear-End Wreck, P.O.D. & Wing's Mariah Cover",
-      "has_ai_notes": true,
-      "summary": "A rattled Russ comes on the air with an ice pack after rear-ending a van in his truck, crediting Dallas firefighters with crowbarring his fender free while accusing the other driver of milking the crash. Later, the crew decodes Wing's bizarre cover of Mariah Carey's Vision of Love, reviews P.O.D., confronts Gavin for breaking studio-entry rules, and fields a bizarre call from Ronnie about an anal elasticity test.",
-      "topics": [
-        "Car Wreck",
-        "Dallas Fire Department",
-        "Wing",
-        "P.O.D.",
-        "Gavin",
-        "Ronnie",
-        "Relationship Drama"
-      ],
-      "filename": "The Russ Martin Show 12-17-2003 [MLdngF0alMk].mp3",
-      "size_mb": 147.7,
+      "duration_sec": 9625,
+      "duration_str": "2:40:25",
       "has_vtt": true
     },
     {
@@ -1551,27 +1609,8 @@
       ],
       "filename": "The Russ Martin Show 12-17-2003 [viJh7VRkero].mp3",
       "size_mb": 147.7,
-      "has_vtt": true
-    },
-    {
-      "id": "3p7a_esLdHo",
-      "air_date": "2003-12-18",
-      "original_title": "The Russ Martin Show 2003-12-18",
-      "title": "2003-12-18 — Three Forks Fight, A-Rod Trade & Wing",
-      "subtitle": "Three Forks Fight, A-Rod Trade & Wing",
-      "has_ai_notes": true,
-      "summary": "Russ dishes on a confrontation at Three Forks involving a local TV personality's relative while waiting for an on-air apology and ribbing JD Ryan for missing the massive A-Rod and Manny Ramirez Texas Rangers trade talks. The crew also mocks New Zealand singer Wing—floating the idea of flying her in for the White Trash Party—and covers the new Dallas High Five ramp opening and the annual Toy Run.",
-      "topics": [
-        "Three Forks",
-        "Alex Rodriguez",
-        "Texas Rangers",
-        "Wing",
-        "High Five Interchange",
-        "Toy Run",
-        "White Trash Party"
-      ],
-      "filename": "The Russ Martin Show 12-18-2003 [3p7a_esLdHo].mp3",
-      "size_mb": 147.2,
+      "duration_sec": 9665,
+      "duration_str": "2:41:05",
       "has_vtt": true
     },
     {
@@ -1593,27 +1632,8 @@
       ],
       "filename": "The Russ Martin Show 12-18-2003 [VGvrn2R7_VE].mp3",
       "size_mb": 147.2,
-      "has_vtt": true
-    },
-    {
-      "id": "GCyOfiim_vM",
-      "air_date": "2003-12-19",
-      "original_title": "The Russ Martin Show 2003-12-19",
-      "title": "2003-12-19 — Wing Karaoke, 2004 Psychic & Three Forks Trio",
-      "subtitle": "Wing Karaoke, 2004 Psychic & Three Forks Trio",
-      "has_ai_notes": true,
-      "summary": "Russ riffs on New Zealand karaoke sensation Wing and local band Mother Load before recalling Dan Lewis's sloppy appearance at the Infinity Christmas party. The show also includes a bizarre Christmas song parody, a live acoustic set from sign-maker Henry Munoz, and psychic DeWana Byrd sharing ominous 2004 predictions about power plants and chemical attacks.",
-      "topics": [
-        "Wing",
-        "Infinity Christmas Party",
-        "Dan Lewis",
-        "Henry Munoz",
-        "DeWana Byrd",
-        "2004 Predictions",
-        "Michael Jackson"
-      ],
-      "filename": "The Russ Martin Show 12-19-2003 [GCyOfiim_vM].mp3",
-      "size_mb": 156.3,
+      "duration_sec": 9629,
+      "duration_str": "2:40:29",
       "has_vtt": true
     },
     {
@@ -1635,6 +1655,8 @@
       ],
       "filename": "The Russ Martin Show 12-19-2003 [PW8z32PgisA].mp3",
       "size_mb": 156.3,
+      "duration_sec": 10224,
+      "duration_str": "2:50:24",
       "has_vtt": true
     },
     {
@@ -1655,6 +1677,8 @@
       ],
       "filename": "The Russ Martin Show 05-24-2004 [JBrtrIuZ6Qk].mp3",
       "size_mb": 233.9,
+      "duration_sec": 15330,
+      "duration_str": "4:15:30",
       "has_vtt": true
     },
     {
@@ -1676,6 +1700,8 @@
       ],
       "filename": "The Russ Martin Show 05-25-2004 [9DVmcZseC2s].mp3",
       "size_mb": 233.8,
+      "duration_sec": 15317,
+      "duration_str": "4:15:17",
       "has_vtt": true
     },
     {
@@ -1697,6 +1723,8 @@
       ],
       "filename": "The Russ Martin Show 05-26-2004 [pN7K3KHMHfo].mp3",
       "size_mb": 229.3,
+      "duration_sec": 15004,
+      "duration_str": "4:10:04",
       "has_vtt": true
     },
     {
@@ -1717,6 +1745,8 @@
       ],
       "filename": "The Russ Martin Show 05-27-2004 [hKLdeqwWROI].mp3",
       "size_mb": 231.9,
+      "duration_sec": 15178,
+      "duration_str": "4:12:58",
       "has_vtt": false
     },
     {
@@ -1738,6 +1768,8 @@
       ],
       "filename": "The Russ Martin Show 05-28-2004 [IizgdB10hpk].mp3",
       "size_mb": 172.1,
+      "duration_sec": 11272,
+      "duration_str": "3:07:52",
       "has_vtt": true
     },
     {
@@ -1758,6 +1790,8 @@
       ],
       "filename": "The Russ Martin Show 12-01-2004 [1JJB1Wp1SyI].mp3",
       "size_mb": 234.2,
+      "duration_sec": 15322,
+      "duration_str": "4:15:22",
       "has_vtt": false
     },
     {
@@ -1779,6 +1813,8 @@
       ],
       "filename": "The Russ Martin Show 12-02-2004 [BpLMctqN1AA].mp3",
       "size_mb": 233.6,
+      "duration_sec": 15283,
+      "duration_str": "4:14:43",
       "has_vtt": true
     },
     {
@@ -1800,6 +1836,8 @@
       ],
       "filename": "The Russ Martin Show 12-03-2004 [yyjIPw_eyBE].mp3",
       "size_mb": 234.6,
+      "duration_sec": 15350,
+      "duration_str": "4:15:50",
       "has_vtt": true
     },
     {
@@ -1821,6 +1859,8 @@
       ],
       "filename": "The Russ Martin Show 12-06-2004 [QDubOL7sIbM].mp3",
       "size_mb": 233.7,
+      "duration_sec": 15295,
+      "duration_str": "4:14:55",
       "has_vtt": false
     },
     {
@@ -1842,6 +1882,8 @@
       ],
       "filename": "The Russ Martin Show 12-07-2004 [4T0frKwUfhM].mp3",
       "size_mb": 235.0,
+      "duration_sec": 15375,
+      "duration_str": "4:16:15",
       "has_vtt": false
     },
     {
@@ -1863,6 +1905,8 @@
       ],
       "filename": "The Russ Martin Show 12-08-2004 [7CKMxsgclWY].mp3",
       "size_mb": 235.0,
+      "duration_sec": 15375,
+      "duration_str": "4:16:15",
       "has_vtt": true
     },
     {
@@ -1883,6 +1927,8 @@
       ],
       "filename": "The Russ Martin Show 12-09-2004 [mv0TjgLPqO8].mp3",
       "size_mb": 232.1,
+      "duration_sec": 15186,
+      "duration_str": "4:13:06",
       "has_vtt": true
     },
     {
@@ -1903,6 +1949,8 @@
       ],
       "filename": "The Russ Martin Show 12-10-2004 [EpdacKgmbPI].mp3",
       "size_mb": 234.7,
+      "duration_sec": 15360,
+      "duration_str": "4:16:00",
       "has_vtt": false
     },
     {
@@ -1924,6 +1972,8 @@
       ],
       "filename": "The Russ Martin Show 12-13-2004 [oBRvUiaif8I].mp3",
       "size_mb": 228.5,
+      "duration_sec": 14951,
+      "duration_str": "4:09:11",
       "has_vtt": true
     },
     {
@@ -1945,6 +1995,8 @@
       ],
       "filename": "The Russ Martin Show 12-14-2004 [pusvDMoXLyM].mp3",
       "size_mb": 235.0,
+      "duration_sec": 15375,
+      "duration_str": "4:16:15",
       "has_vtt": true
     },
     {
@@ -1966,6 +2018,8 @@
       ],
       "filename": "The Russ Martin Show 12-15-2004 [CexTly0vbPI].mp3",
       "size_mb": 235.0,
+      "duration_sec": 15376,
+      "duration_str": "4:16:16",
       "has_vtt": true
     },
     {
@@ -1986,6 +2040,8 @@
       ],
       "filename": "The Russ Martin Show 12-16-2004 [6yCMExug_T8].mp3",
       "size_mb": 229.3,
+      "duration_sec": 15004,
+      "duration_str": "4:10:04",
       "has_vtt": false
     },
     {
@@ -2007,6 +2063,8 @@
       ],
       "filename": "The Russ Martin Show 12-17-2004 [fosvgTIczow].mp3",
       "size_mb": 235.0,
+      "duration_sec": 15375,
+      "duration_str": "4:16:15",
       "has_vtt": false
     },
     {
@@ -2028,6 +2086,8 @@
       ],
       "filename": "The Russ Martin Show 12-20-2004 [7x-q4spLQI0].mp3",
       "size_mb": 227.4,
+      "duration_sec": 14880,
+      "duration_str": "4:08:00",
       "has_vtt": true
     },
     {
@@ -2049,6 +2109,8 @@
       ],
       "filename": "The Russ Martin Show 12-22-2004 [D04jGJeLgFM].mp3",
       "size_mb": 229.5,
+      "duration_sec": 15016,
+      "duration_str": "4:10:16",
       "has_vtt": true
     },
     {
@@ -2070,6 +2132,8 @@
       ],
       "filename": "The Russ Martin Show 01-04-2005 [X78YNPqFNqo].mp3",
       "size_mb": 227.8,
+      "duration_sec": 14906,
+      "duration_str": "4:08:26",
       "has_vtt": true
     },
     {
@@ -2091,6 +2155,8 @@
       ],
       "filename": "The Russ Martin Show 01-07-2005 [IF2dFDiEGPk].mp3",
       "size_mb": 234.2,
+      "duration_sec": 15325,
+      "duration_str": "4:15:25",
       "has_vtt": true
     },
     {
@@ -2111,6 +2177,8 @@
       ],
       "filename": "The Russ Martin Show 01-10-2005 [BKRjm0URvyw].mp3",
       "size_mb": 232.7,
+      "duration_sec": 15228,
+      "duration_str": "4:13:48",
       "has_vtt": false
     },
     {
@@ -2132,6 +2200,8 @@
       ],
       "filename": "The Russ Martin Show 01-11-2005 [yry-nPtWOto].mp3",
       "size_mb": 233.5,
+      "duration_sec": 15281,
+      "duration_str": "4:14:41",
       "has_vtt": true
     },
     {
@@ -2152,6 +2222,8 @@
       ],
       "filename": "The Russ Martin Show 01-12-2005 [jwuRhmPmnXE].mp3",
       "size_mb": 230.7,
+      "duration_sec": 15098,
+      "duration_str": "4:11:38",
       "has_vtt": false
     },
     {
@@ -2173,6 +2245,8 @@
       ],
       "filename": "The Russ Martin Show 01-13-2005 [Ql67oxfbosk].mp3",
       "size_mb": 229.4,
+      "duration_sec": 15009,
+      "duration_str": "4:10:09",
       "has_vtt": true
     },
     {
@@ -2194,6 +2268,8 @@
       ],
       "filename": "The Russ Martin Show 01-14-2005 [A8KgctMkzCk].mp3",
       "size_mb": 234.5,
+      "duration_sec": 15347,
+      "duration_str": "4:15:47",
       "has_vtt": true
     },
     {
@@ -2215,6 +2291,8 @@
       ],
       "filename": "The Russ Martin Show 01-17-2005 [FD5cuPuuH08].mp3",
       "size_mb": 233.8,
+      "duration_sec": 15300,
+      "duration_str": "4:15:00",
       "has_vtt": false
     },
     {
@@ -2235,6 +2313,8 @@
       ],
       "filename": "The Russ Martin Show 01-18-2005 [VGorOwgBVR8].mp3",
       "size_mb": 234.5,
+      "duration_sec": 15348,
+      "duration_str": "4:15:48",
       "has_vtt": true
     },
     {
@@ -2256,6 +2336,8 @@
       ],
       "filename": "The Russ Martin Show 01-19-2005 [ljCdiq03Rhk].mp3",
       "size_mb": 233.0,
+      "duration_sec": 15248,
+      "duration_str": "4:14:08",
       "has_vtt": false
     },
     {
@@ -2277,6 +2359,8 @@
       ],
       "filename": "The Russ Martin Show 01-20-2005 [3PJvDHU5Hl4].mp3",
       "size_mb": 234.7,
+      "duration_sec": 15355,
+      "duration_str": "4:15:55",
       "has_vtt": true
     },
     {
@@ -2298,6 +2382,8 @@
       ],
       "filename": "The Russ Martin Show 01-21-2005 [82LcnzzhCQE].mp3",
       "size_mb": 233.8,
+      "duration_sec": 15301,
+      "duration_str": "4:15:01",
       "has_vtt": false
     },
     {
@@ -2319,6 +2405,8 @@
       ],
       "filename": "The Russ Martin Show 01-24-2005 [uEtDIkTQCvo].mp3",
       "size_mb": 234.0,
+      "duration_sec": 15313,
+      "duration_str": "4:15:13",
       "has_vtt": false
     },
     {
@@ -2340,6 +2428,8 @@
       ],
       "filename": "The Russ Martin Show 01-31-2005 [yvmUKh3S3tU].mp3",
       "size_mb": 237.1,
+      "duration_sec": 15513,
+      "duration_str": "4:18:33",
       "has_vtt": true
     },
     {
@@ -2361,6 +2451,8 @@
       ],
       "filename": "The Russ Martin Show 02-01-2006 [XsivqSbKu5c].mp3",
       "size_mb": 248.7,
+      "duration_sec": 16277,
+      "duration_str": "4:31:17",
       "has_vtt": false
     },
     {
@@ -2382,6 +2474,8 @@
       ],
       "filename": "The Russ Martin Show 02-02-2006 [rVYfU99N5WM].mp3",
       "size_mb": 248.7,
+      "duration_sec": 16277,
+      "duration_str": "4:31:17",
       "has_vtt": true
     },
     {
@@ -2403,6 +2497,8 @@
       ],
       "filename": "The Russ Martin Show 02-03-2006 [blCgCaCqZic].mp3",
       "size_mb": 234.3,
+      "duration_sec": 15334,
+      "duration_str": "4:15:34",
       "has_vtt": true
     },
     {
@@ -2424,6 +2520,8 @@
       ],
       "filename": "The Russ Martin Show 02-06-2006 [7YxIK4M7wls].mp3",
       "size_mb": 248.4,
+      "duration_sec": 16257,
+      "duration_str": "4:30:57",
       "has_vtt": true
     },
     {
@@ -2445,6 +2543,8 @@
       ],
       "filename": "The Russ Martin Show 02-07-2006 [jRPfKGREhNQ].mp3",
       "size_mb": 247.5,
+      "duration_sec": 16213,
+      "duration_str": "4:30:13",
       "has_vtt": true
     },
     {
@@ -2465,6 +2565,8 @@
       ],
       "filename": "The Russ Martin Show 02-08-2006 [Vv_RdIykX6o].mp3",
       "size_mb": 229.1,
+      "duration_sec": 14992,
+      "duration_str": "4:09:52",
       "has_vtt": false
     },
     {
@@ -2485,6 +2587,8 @@
       ],
       "filename": "The Russ Martin Show 02-09-2006 [lY3_KQJ5_VY].mp3",
       "size_mb": 233.8,
+      "duration_sec": 15302,
+      "duration_str": "4:15:02",
       "has_vtt": true
     },
     {
@@ -2505,6 +2609,8 @@
       ],
       "filename": "The Russ Martin Show 02-10-2006 [aa5rPZz0i-M].mp3",
       "size_mb": 247.4,
+      "duration_sec": 16191,
+      "duration_str": "4:29:51",
       "has_vtt": false
     },
     {
@@ -2526,6 +2632,8 @@
       ],
       "filename": "The Russ Martin Show 02-13-2006 [1fk3RW7Lulo].mp3",
       "size_mb": 225.6,
+      "duration_sec": 14762,
+      "duration_str": "4:06:02",
       "has_vtt": true
     },
     {
@@ -2547,6 +2655,8 @@
       ],
       "filename": "The Russ Martin Show 02-14-2006 [qzj0B7X0gqg].mp3",
       "size_mb": 252.5,
+      "duration_sec": 16531,
+      "duration_str": "4:35:31",
       "has_vtt": true
     },
     {
@@ -2568,6 +2678,8 @@
       ],
       "filename": "The Russ Martin Show 02-15-2006 [RI-NkVl5tB0].mp3",
       "size_mb": 236.4,
+      "duration_sec": 15468,
+      "duration_str": "4:17:48",
       "has_vtt": true
     },
     {
@@ -2588,6 +2700,8 @@
       ],
       "filename": "The Russ Martin Show 02-16-2006 [HNWTpPZXxV0].mp3",
       "size_mb": 244.0,
+      "duration_sec": 15969,
+      "duration_str": "4:26:09",
       "has_vtt": true
     },
     {
@@ -2608,6 +2722,8 @@
       ],
       "filename": "The Russ Martin Show 02-17-2006 [syD5Awxzkvc].mp3",
       "size_mb": 236.0,
+      "duration_sec": 15443,
+      "duration_str": "4:17:23",
       "has_vtt": true
     },
     {
@@ -2628,6 +2744,8 @@
       ],
       "filename": "The Russ Martin Show 02-21-2006 [A0LVMhFb81w].mp3",
       "size_mb": 242.2,
+      "duration_sec": 15853,
+      "duration_str": "4:24:13",
       "has_vtt": false
     },
     {
@@ -2648,6 +2766,8 @@
       ],
       "filename": "The Russ Martin Show 02-22-2006 [sRAHMLv08eM].mp3",
       "size_mb": 233.1,
+      "duration_sec": 15258,
+      "duration_str": "4:14:18",
       "has_vtt": false
     },
     {
@@ -2668,6 +2788,8 @@
       ],
       "filename": "The Russ Martin Show 02-23-2006 [N1sH439fi7E].mp3",
       "size_mb": 227.0,
+      "duration_sec": 14856,
+      "duration_str": "4:07:36",
       "has_vtt": false
     },
     {
@@ -2688,6 +2810,8 @@
       ],
       "filename": "The Russ Martin Show 02-24-2006 [zTCtcWC4U2k].mp3",
       "size_mb": 236.1,
+      "duration_sec": 15453,
+      "duration_str": "4:17:33",
       "has_vtt": true
     },
     {
@@ -2709,6 +2833,8 @@
       ],
       "filename": "The Russ Martin Show 02-27-2006 [04hePCqaqRc].mp3",
       "size_mb": 248.6,
+      "duration_sec": 16268,
+      "duration_str": "4:31:08",
       "has_vtt": false
     },
     {
@@ -2729,6 +2855,8 @@
       ],
       "filename": "The Russ Martin Show 02-28-2006 [AX9AO42WrTc].mp3",
       "size_mb": 248.7,
+      "duration_sec": 16277,
+      "duration_str": "4:31:17",
       "has_vtt": true
     },
     {
@@ -2749,6 +2877,8 @@
       ],
       "filename": "The Russ Martin Show 6-01-2006 [a9zDWOiCGns].mp3",
       "size_mb": 243.1,
+      "duration_sec": 15915,
+      "duration_str": "4:25:15",
       "has_vtt": true
     },
     {
@@ -2769,6 +2899,8 @@
       ],
       "filename": "The Russ Martin Show 6-02-2006 [Y6lNaFLAzQ8].mp3",
       "size_mb": 241.7,
+      "duration_sec": 15818,
+      "duration_str": "4:23:38",
       "has_vtt": true
     },
     {
@@ -2789,6 +2921,8 @@
       ],
       "filename": "The Russ Martin Show 6-05-2006 [sMtNp8lqP4Y].mp3",
       "size_mb": 227.9,
+      "duration_sec": 14912,
+      "duration_str": "4:08:32",
       "has_vtt": true
     },
     {
@@ -2809,6 +2943,8 @@
       ],
       "filename": "The Russ Martin Show 6-08-2006 [yMvlwHzRmCg].mp3",
       "size_mb": 231.9,
+      "duration_sec": 15180,
+      "duration_str": "4:13:00",
       "has_vtt": true
     },
     {
@@ -2829,6 +2965,8 @@
       ],
       "filename": "The Russ Martin Show 10-02-2006 [Rvaks2P9FdA].mp3",
       "size_mb": 240.1,
+      "duration_sec": 15729,
+      "duration_str": "4:22:09",
       "has_vtt": true
     },
     {
@@ -2849,6 +2987,8 @@
       ],
       "filename": "The Russ Martin Show 10-03-2006 [qvoW8hMlhHA].mp3",
       "size_mb": 236.7,
+      "duration_sec": 15486,
+      "duration_str": "4:18:06",
       "has_vtt": false
     },
     {
@@ -2869,6 +3009,8 @@
       ],
       "filename": "The Russ Martin Show 10-04-2006 [QgHKbqeq00k].mp3",
       "size_mb": 241.7,
+      "duration_sec": 15818,
+      "duration_str": "4:23:38",
       "has_vtt": false
     },
     {
@@ -2889,6 +3031,8 @@
       ],
       "filename": "The Russ Martin Show 10-05-2006 [4xk0HDfpZkE].mp3",
       "size_mb": 233.0,
+      "duration_sec": 15259,
+      "duration_str": "4:14:19",
       "has_vtt": true
     },
     {
@@ -2909,6 +3053,8 @@
       ],
       "filename": "The Russ Martin Show 10-06-2006 [Sp8o2_ZU9Fk].mp3",
       "size_mb": 238.3,
+      "duration_sec": 15592,
+      "duration_str": "4:19:52",
       "has_vtt": false
     },
     {
@@ -2929,6 +3075,8 @@
       ],
       "filename": "The Russ Martin Show 02-01-2007 [YsrVJ8W4GD4].mp3",
       "size_mb": 232.8,
+      "duration_sec": 15231,
+      "duration_str": "4:13:51",
       "has_vtt": true
     },
     {
@@ -2949,6 +3097,8 @@
       ],
       "filename": "The Russ Martin Show 2-2-2007 [8gN-3oVMnls].mp3",
       "size_mb": 248.0,
+      "duration_sec": 16229,
+      "duration_str": "4:30:29",
       "has_vtt": true
     },
     {
@@ -2970,6 +3120,8 @@
       ],
       "filename": "The Russ Martin Show 2-5-2007 [fPF7vYPFP_U].mp3",
       "size_mb": 248.1,
+      "duration_sec": 16233,
+      "duration_str": "4:30:33",
       "has_vtt": true
     },
     {
@@ -2990,6 +3142,8 @@
       ],
       "filename": "The Russ Martin Show 2-6-2007 [BH6mr5iViLk].mp3",
       "size_mb": 228.0,
+      "duration_sec": 14921,
+      "duration_str": "4:08:41",
       "has_vtt": true
     },
     {
@@ -3011,6 +3165,8 @@
       ],
       "filename": "The Russ Martin Show 2-07-2007 [1QMRHAAtaMA].mp3",
       "size_mb": 237.7,
+      "duration_sec": 15552,
+      "duration_str": "4:19:12",
       "has_vtt": true
     },
     {
@@ -3031,6 +3187,8 @@
       ],
       "filename": "The Russ Martin Show 2-8-2007 [1ddMSicSE0c].mp3",
       "size_mb": 237.4,
+      "duration_sec": 15532,
+      "duration_str": "4:18:52",
       "has_vtt": true
     },
     {
@@ -3052,6 +3210,8 @@
       ],
       "filename": "The Russ Martin Show 2-09-2007 [1UWSzwqGC-I].mp3",
       "size_mb": 248.7,
+      "duration_sec": 16277,
+      "duration_str": "4:31:17",
       "has_vtt": true
     },
     {
@@ -3073,6 +3233,8 @@
       ],
       "filename": "The Russ Martin Show 2-12-2007 [NwpPbCw4-os].mp3",
       "size_mb": 232.7,
+      "duration_sec": 15224,
+      "duration_str": "4:13:44",
       "has_vtt": true
     },
     {
@@ -3094,6 +3256,8 @@
       ],
       "filename": "The Russ Martin Show 2-13-2007 [T6-IkDiGgHQ].mp3",
       "size_mb": 231.9,
+      "duration_sec": 15173,
+      "duration_str": "4:12:53",
       "has_vtt": true
     },
     {
@@ -3114,6 +3278,8 @@
       ],
       "filename": "The Russ Martin Show 2-14-2007 [UurlPNn-Pmw].mp3",
       "size_mb": 251.0,
+      "duration_sec": 16426,
+      "duration_str": "4:33:46",
       "has_vtt": true
     },
     {
@@ -3134,6 +3300,8 @@
       ],
       "filename": "The Russ Martin Show 2-15-2007 [Mo-XFsZrtes].mp3",
       "size_mb": 239.0,
+      "duration_sec": 15638,
+      "duration_str": "4:20:38",
       "has_vtt": true
     },
     {
@@ -3155,6 +3323,8 @@
       ],
       "filename": "The Russ Martin Show 2-16-2007 [xEp51-lj4NE].mp3",
       "size_mb": 232.4,
+      "duration_sec": 15210,
+      "duration_str": "4:13:30",
       "has_vtt": true
     },
     {
@@ -3176,6 +3346,8 @@
       ],
       "filename": "The Russ Martin Show 2-19-2007 [01DNUrPv4YE].mp3",
       "size_mb": 229.6,
+      "duration_sec": 15026,
+      "duration_str": "4:10:26",
       "has_vtt": true
     },
     {
@@ -3197,6 +3369,8 @@
       ],
       "filename": "The Russ Martin Show 2-20-2007 [oWfAUu8riYs].mp3",
       "size_mb": 257.2,
+      "duration_sec": 16829,
+      "duration_str": "4:40:29",
       "has_vtt": true
     },
     {
@@ -3218,6 +3392,8 @@
       ],
       "filename": "The Russ Martin Show 2-21-2007 [x6P0G_qharY].mp3",
       "size_mb": 248.7,
+      "duration_sec": 16277,
+      "duration_str": "4:31:17",
       "has_vtt": true
     },
     {
@@ -3238,6 +3414,8 @@
       ],
       "filename": "The Russ Martin Show 2-22-2007 [ClIdTyFFslA].mp3",
       "size_mb": 238.6,
+      "duration_sec": 15611,
+      "duration_str": "4:20:11",
       "has_vtt": true
     },
     {
@@ -3259,6 +3437,8 @@
       ],
       "filename": "The Russ Martin Show 2-23-2007 [jTgqnky9vT8].mp3",
       "size_mb": 247.6,
+      "duration_sec": 16205,
+      "duration_str": "4:30:05",
       "has_vtt": true
     },
     {
@@ -3280,6 +3460,8 @@
       ],
       "filename": "The Russ Martin Show 2-26-2007 [-S5yguZCgHE].mp3",
       "size_mb": 238.5,
+      "duration_sec": 15612,
+      "duration_str": "4:20:12",
       "has_vtt": true
     },
     {
@@ -3301,6 +3483,8 @@
       ],
       "filename": "The Russ Martin Show 2-27-2007 [Kqkf2LHQrjQ].mp3",
       "size_mb": 234.3,
+      "duration_sec": 15333,
+      "duration_str": "4:15:33",
       "has_vtt": true
     },
     {
@@ -3322,6 +3506,8 @@
       ],
       "filename": "The Russ Martin Show 2-28-2007 [T7WjOFTFQfw].mp3",
       "size_mb": 239.6,
+      "duration_sec": 15677,
+      "duration_str": "4:21:17",
       "has_vtt": true
     },
     {
@@ -3343,6 +3529,8 @@
       ],
       "filename": "The Russ Martin Show 1-07-2008 [HUmIX7Lhz3g].mp3",
       "size_mb": 157.8,
+      "duration_sec": 10322,
+      "duration_str": "2:52:02",
       "has_vtt": true
     },
     {
@@ -3363,6 +3551,8 @@
       ],
       "filename": "The Russ Martin Show 1-08-2008 [aAvAjz7Uhlc].mp3",
       "size_mb": 153.5,
+      "duration_sec": 10043,
+      "duration_str": "2:47:23",
       "has_vtt": true
     },
     {
@@ -3384,6 +3574,8 @@
       ],
       "filename": "The Russ Martin Show 1-09-2008 [vJvnKU3lZao].mp3",
       "size_mb": 153.5,
+      "duration_sec": 10049,
+      "duration_str": "2:47:29",
       "has_vtt": true
     },
     {
@@ -3405,6 +3597,8 @@
       ],
       "filename": "The Russ Martin Show 1-10-2008 [oVS435eWGWk].mp3",
       "size_mb": 161.7,
+      "duration_sec": 10578,
+      "duration_str": "2:56:18",
       "has_vtt": true
     },
     {
@@ -3426,6 +3620,8 @@
       ],
       "filename": "The Russ Martin Show 1-11-2008 [C8kdoPFFGFE].mp3",
       "size_mb": 153.6,
+      "duration_sec": 10047,
+      "duration_str": "2:47:27",
       "has_vtt": true
     },
     {
@@ -3447,6 +3643,8 @@
       ],
       "filename": "The Russ Martin Show 1-14-2008 [O0BvKaWubwA].mp3",
       "size_mb": 159.2,
+      "duration_sec": 10414,
+      "duration_str": "2:53:34",
       "has_vtt": true
     },
     {
@@ -3468,6 +3666,8 @@
       ],
       "filename": "The Russ Martin Show 1-15-2008 [PCdX0Fr7-Qo].mp3",
       "size_mb": 148.3,
+      "duration_sec": 9702,
+      "duration_str": "2:41:42",
       "has_vtt": true
     },
     {
@@ -3488,6 +3688,8 @@
       ],
       "filename": "The Russ Martin Show 1-16-2008 [c1OZicOTKRE].mp3",
       "size_mb": 154.7,
+      "duration_sec": 10120,
+      "duration_str": "2:48:40",
       "has_vtt": true
     },
     {
@@ -3508,6 +3710,8 @@
       ],
       "filename": "The Russ Martin Show 1-17-2008 [tjTO0SvfBSo].mp3",
       "size_mb": 158.9,
+      "duration_sec": 10397,
+      "duration_str": "2:53:17",
       "has_vtt": true
     },
     {
@@ -3529,6 +3733,8 @@
       ],
       "filename": "The Russ Martin Show 1-18-2008 [roswvzSdQ_o].mp3",
       "size_mb": 158.7,
+      "duration_sec": 10379,
+      "duration_str": "2:52:59",
       "has_vtt": true
     },
     {
@@ -3549,6 +3755,8 @@
       ],
       "filename": "The Russ Martin Show 1-21-2008 [1RsVrW5-mHg].mp3",
       "size_mb": 154.7,
+      "duration_sec": 10123,
+      "duration_str": "2:48:43",
       "has_vtt": true
     },
     {
@@ -3570,6 +3778,8 @@
       ],
       "filename": "The Russ Martin Show 1-22-2008 [6lwyby6LTU4].mp3",
       "size_mb": 148.7,
+      "duration_sec": 9727,
+      "duration_str": "2:42:07",
       "has_vtt": true
     },
     {
@@ -3590,6 +3800,8 @@
       ],
       "filename": "The Russ Martin Show 1-23-2008 [UxeyPE2FWU0].mp3",
       "size_mb": 158.4,
+      "duration_sec": 10362,
+      "duration_str": "2:52:42",
       "has_vtt": true
     },
     {
@@ -3611,6 +3823,8 @@
       ],
       "filename": "The Russ Martin Show 1-24-2008 [NLMXWmAMgeU].mp3",
       "size_mb": 152.4,
+      "duration_sec": 9967,
+      "duration_str": "2:46:07",
       "has_vtt": true
     },
     {
@@ -3632,6 +3846,8 @@
       ],
       "filename": "The Russ Martin Show 1-25-2008 [oU8Nk3ffKGo].mp3",
       "size_mb": 160.0,
+      "duration_sec": 10469,
+      "duration_str": "2:54:29",
       "has_vtt": true
     },
     {
@@ -3652,6 +3868,8 @@
       ],
       "filename": "The Russ Martin Show 1-28-2008 [xrG2YIM5DpA].mp3",
       "size_mb": 155.2,
+      "duration_sec": 10155,
+      "duration_str": "2:49:15",
       "has_vtt": true
     },
     {
@@ -3672,6 +3890,8 @@
       ],
       "filename": "The Russ Martin Show 1-29-2008 [akDL80lEZsE].mp3",
       "size_mb": 161.8,
+      "duration_sec": 10583,
+      "duration_str": "2:56:23",
       "has_vtt": true
     },
     {
@@ -3692,6 +3912,8 @@
       ],
       "filename": "The Russ Martin Show 1-30-2008 [VtBAGdZrmvQ].mp3",
       "size_mb": 157.4,
+      "duration_sec": 10295,
+      "duration_str": "2:51:35",
       "has_vtt": true
     },
     {
@@ -3712,6 +3934,8 @@
       ],
       "filename": "The Russ Martin Show 1-31-2008 [1PdhBsguofo].mp3",
       "size_mb": 154.4,
+      "duration_sec": 10104,
+      "duration_str": "2:48:24",
       "has_vtt": true
     },
     {
@@ -3732,6 +3956,8 @@
       ],
       "filename": "The Russ Martin Show - 2004 Christmas Clip Song [2WVX5tShY64].mp3",
       "size_mb": 2.4,
+      "duration_sec": 149,
+      "duration_str": "2:29",
       "has_vtt": true
     },
     {
@@ -3752,6 +3978,8 @@
       ],
       "filename": "The Russ Martin Show - 2005 Christmas Clip Song [fD6stL2HgC0].mp3",
       "size_mb": 2.8,
+      "duration_sec": 173,
+      "duration_str": "2:53",
       "has_vtt": true
     }
   ]
