@@ -12,25 +12,31 @@
   <link rel="apple-touch-icon" href="/icon.svg" />
   <style>
     :root {
-      --bg: #2f343a;
-      --bg-grad-1: #3b4148;
-      --bg-grad-2: #22262b;
-      --bezel-top: #636f7c;
-      --bezel-mid: #3c454f;
-      --bezel-bot: #262c33;
-      --lcd-top: #1f272f;
-      --lcd-bot: #13181d;
-      --wing-top: #9aa4ae;
-      --wing-bot: #7d8791;
-      --wing-light-top: #d6dde3;
-      --wing-light-bot: #b7c0c8;
-      --cyan: #18e4f5;
-      --cyan-glow: rgba(24, 228, 245, 0.45);
+      --bg: #181b20;
+      --bg-grad-1: #282d36;
+      --bg-grad-2: #111318;
+      --silver-hi: #e8ecf0;
+      --silver-mid: #c5ccd4;
+      --silver-lo: #98a1ac;
+      --chrome-edge: #606973;
+      --bezel-top: #dce2e8;
+      --bezel-mid: #bcc4cd;
+      --bezel-bot: #949da8;
+      --lcd-top: #14181e;
+      --lcd-bot: #0a0c10;
+      --wing-top: #d6dce2;
+      --wing-bot: #adb6c0;
+      --wing-light-top: #dfe4e9;
+      --wing-light-bot: #bcc4cd;
+      --cyan: #ff9f1c;
+      --cyan-glow: rgba(255, 159, 28, 0.45);
+      --led-red: #ef4444;
+      --led-green: #22c55e;
       --text: #eef3f8;
       --muted: #9aa7b4;
-      --dark-text: #1c2228;
-      --card: #222830;
-      --border: #3d4752;
+      --dark-text: #181d23;
+      --card: #1d2229;
+      --border: #48525e;
     }
 
     * { box-sizing: border-box; }
@@ -110,13 +116,13 @@
     .view-panel { display: none; }
     .view-panel.active { display: block; }
 
-    /* ========= GUNMETAL HEAD-UNIT + LEFT WING + CENTERED BOTTOM TRACKLIST ========= */
+    /* ========= 1990s SILVER JAM BOX + LEFT WING + CHROME J-CARD TRACKLIST ========= */
     .player-column {
-      max-width: 860px;
-      margin: 10px auto 0;
+      max-width: 960px;
+      margin: 6px auto 0;
       display: flex;
       flex-direction: column;
-      gap: 14px;
+      gap: 16px;
       align-items: center;
     }
     .deck-stage {
@@ -138,31 +144,31 @@
       font-size: 0.65rem;
       font-weight: 800;
       padding: 1px 5px;
-      border-radius: 4px;
-      background: #15222c;
+      border-radius: 3px;
+      background: #181d23;
       color: var(--cyan);
-      border: 1px solid rgba(24, 228, 245, 0.4);
+      border: 1px solid rgba(255, 159, 28, 0.55);
     }
     .pl-row.active .pl-cc-pill {
       background: var(--cyan);
-      color: #05161a;
+      color: #14120c;
     }
 
-    /* Slide-Out Left Wing — exact same height as center head unit */
+    /* Slide-Out Left Wing — brushed silver chrome matching Jam Box */
     .wing {
-      width: 280px;
-      min-width: 260px;
-      max-width: 300px;
-      background: linear-gradient(180deg, var(--wing-top), var(--wing-bot));
-      border: 1px solid #59636d;
-      box-shadow: inset 0 1px 0 rgba(255,255,255,0.45), 0 12px 26px rgba(0,0,0,0.45);
+      width: 245px;
+      min-width: 230px;
+      max-width: 260px;
+      background: linear-gradient(180deg, var(--silver-hi), var(--silver-mid) 40%, var(--silver-lo));
+      border: 2px solid var(--chrome-edge);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.75), 0 14px 28px rgba(0,0,0,0.55);
       display: flex;
       flex-direction: column;
       overflow: hidden;
       transition: width 0.25s ease, opacity 0.2s ease, min-width 0.25s ease;
-      margin: 0;
+      margin-top: 28px;
       align-self: stretch;
-      max-height: 318px;
+      max-height: 368px;
     }
     .wing-left {
       border-radius: 10px 0 0 10px;
@@ -177,26 +183,57 @@
       pointer-events: none;
     }
 
-    /* Wide Bottom Brushed-Silver Tracklist (centered under head unit) */
+    /* Chrome & Cassette J-Card Styled Bottom Tracklist */
     .bottom-tracklist {
       width: 100%;
-      max-width: 838px;
-      background: linear-gradient(180deg, var(--wing-light-top), var(--wing-light-bot));
-      border: 1px solid #59636d;
+      max-width: 900px;
+      background: linear-gradient(180deg, var(--silver-hi) 0%, var(--silver-mid) 12%, var(--silver-lo) 100%);
+      border: 3px solid #59626c;
       border-radius: 12px;
       color: var(--dark-text);
-      box-shadow: inset 0 1px 0 rgba(255,255,255,0.55), 0 14px 30px rgba(0,0,0,0.48);
+      box-shadow:
+        inset 0 2px 1px rgba(255,255,255,0.8),
+        inset 0 -2px 4px rgba(0,0,0,0.35),
+        0 18px 36px rgba(0,0,0,0.58);
       display: flex;
       flex-direction: column;
       overflow: hidden;
+      padding: 8px;
+      gap: 7px;
+    }
+    .bottom-tracklist .wing-header {
+      background: linear-gradient(180deg, #252b33, #14181e);
+      color: #f3f6f9;
+      border: 1px solid #4c5662;
+      border-radius: 6px;
+      padding: 7px 12px;
+      letter-spacing: 0.1em;
     }
     .bottom-tracklist .pl-scroll {
-      max-height: 430px;
-      font-size: 0.85rem;
+      max-height: 410px;
+      font-size: 0.84rem;
+      background: #12161c;
+      border: 2px inset #4a535e;
+      border-radius: 6px;
+      padding: 4px 0;
     }
     .bottom-tracklist .pl-row {
       padding: 7px 14px;
       gap: 12px;
+      color: #dce3ec;
+      border-bottom: 1px solid rgba(255,255,255,0.05);
+    }
+    .bottom-tracklist .pl-row:hover { background: rgba(255, 159, 28, 0.12); }
+    .bottom-tracklist .pl-row.active {
+      background: linear-gradient(90deg, rgba(255, 159, 28, 0.28), rgba(239, 68, 68, 0.18));
+      color: #ffd166;
+      font-weight: 700;
+    }
+    .bottom-tracklist .pl-bottom {
+      background: linear-gradient(180deg, #aeb6c0, #919aa5);
+      border: 1px solid #6b747f;
+      border-radius: 6px;
+      padding: 6px 8px;
     }
 
     .wing-header {
@@ -330,7 +367,7 @@
     }
     .pl-bottom input:focus { outline: none; border-color: #0e7490; background: #fff; }
 
-    /* Center Gunmetal Head Unit */
+    /* ========= 1990s BOOMBOX / JAM BOX CHASSIS ========= */
     .head-unit-wrap {
       display: flex;
       align-items: stretch;
@@ -339,10 +376,11 @@
     }
     .pull-tab {
       width: 18px;
+      margin-top: 28px;
       align-self: stretch;
-      background: linear-gradient(180deg, #8b96a1, #5a646f);
-      border: 1px solid #3c444d;
-      color: #1b2128;
+      background: linear-gradient(180deg, #dde2e8, #9aa3ae);
+      border: 2px solid var(--chrome-edge);
+      color: #181d23;
       display: grid;
       place-items: center;
       cursor: pointer;
@@ -350,175 +388,129 @@
       font-weight: 900;
       padding: 0;
       user-select: none;
-      box-shadow: inset 0 1px 0 rgba(255,255,255,0.45);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.75);
     }
-    .pull-tab:hover { filter: brightness(1.1); }
+    .pull-tab:hover { filter: brightness(1.06); }
     .pull-tab-left { border-radius: 6px 0 0 6px; border-right: none; }
-    .pull-tab-right { border-radius: 0 6px 6px 0; border-left: none; }
+
+    .boombox-outer {
+      width: 660px;
+      max-width: calc(100vw - 44px);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    /* Chrome Carry Handle */
+    .bb-handle {
+      width: 84%;
+      height: 28px;
+      border: 6px solid #7d8690;
+      border-bottom: none;
+      border-radius: 10px 10px 0 0;
+      background: linear-gradient(180deg, rgba(255,255,255,0.22), transparent 45%);
+      box-shadow:
+        inset 0 2px 0 rgba(255,255,255,0.7),
+        0 -2px 8px rgba(0,0,0,0.4);
+      position: relative;
+    }
+    .bb-handle::before {
+      content: "";
+      position: absolute;
+      left: 0; right: 0; top: -6px;
+      height: 10px;
+      background: linear-gradient(180deg, #525961, #262b31 60%, #444b54);
+      border-radius: 6px 6px 2px 2px;
+    }
 
     .head-unit {
-      width: 540px;
-      max-width: calc(100vw - 54px);
-      background: linear-gradient(180deg, var(--bezel-top) 0%, var(--bezel-mid) 14%, var(--bezel-bot) 100%);
-      border: 2px solid #20252b;
-      border-radius: 16px;
-      padding: 14px;
-      box-shadow:
-        0 18px 44px rgba(0, 0, 0, 0.65),
-        inset 0 2px 1px rgba(255, 255, 255, 0.28),
-        inset 0 -2px 4px rgba(0, 0, 0, 0.55);
-    }
-    .lcd-screen {
-      background: linear-gradient(180deg, var(--lcd-top), var(--lcd-bot));
-      border: 2px solid #101419;
+      width: 100%;
+      background: linear-gradient(180deg, var(--silver-hi) 0%, var(--silver-mid) 26%, var(--silver-lo) 100%);
+      border: 3px solid #59626c;
       border-radius: 10px;
-      padding: 14px;
-      box-shadow: inset 0 3px 12px rgba(0,0,0,0.75), 0 1px 0 rgba(255,255,255,0.12);
-      display: grid;
-      grid-template-columns: 112px 1fr;
-      gap: 14px;
-      min-height: 215px;
-    }
-    .lcd-art-col {
+      padding: 10px;
+      color: var(--dark-text);
+      box-shadow:
+        0 20px 46px rgba(0, 0, 0, 0.68),
+        inset 0 2px 1px rgba(255, 255, 255, 0.85),
+        inset 0 -3px 6px rgba(0, 0, 0, 0.35);
       display: flex;
       flex-direction: column;
-      gap: 8px;
-    }
-    .album-art {
-      width: 110px;
-      height: 110px;
-      border-radius: 7px;
-      background: linear-gradient(135deg, #253447, #0e1721);
-      border: 1px solid #3c4e61;
-      overflow: hidden;
-      display: grid;
-      place-items: center;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.45);
-    }
-    .album-art img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      transition: opacity 0.45s ease;
-      cursor: pointer;
-    }
-    .art-meta {
-      font-size: 0.72rem;
-      line-height: 1.38;
-      color: #b4c2cf;
-    }
-    .art-meta strong { color: #ffffff; display: block; font-size: 0.76rem; }
-
-    .lcd-main-col {
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      min-width: 0;
-    }
-    .lcd-top-row {
-      display: flex;
-      align-items: flex-start;
-      justify-content: space-between;
-      gap: 10px;
-      flex-wrap: wrap;
-    }
-    .lcd-clock {
-      font-family: "Cascadia Mono", Consolas, ui-monospace, monospace;
-      font-size: 2.35rem;
-      font-weight: 500;
-      letter-spacing: 0.03em;
-      color: #eaf4fb;
-      line-height: 1;
-      text-shadow: 0 0 12px rgba(24, 228, 245, 0.22);
-    }
-    .lcd-specs {
-      display: flex;
-      gap: 14px;
-      font-family: ui-monospace, Consolas, monospace;
-      font-size: 0.7rem;
-      line-height: 1.35;
-      color: #8899a8;
-      text-transform: uppercase;
-    }
-    .lcd-specs .lit { color: #e2eff8; font-weight: 700; }
-
-    .lcd-track-title {
-      font-family: "Cascadia Mono", Consolas, ui-monospace, monospace;
-      font-size: 0.92rem;
-      color: #cfe0ec;
-      text-align: center;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-      padding: 6px 4px;
-      border-top: 1px solid rgba(255,255,255,0.06);
-      border-bottom: 1px solid rgba(255,255,255,0.06);
-      margin: 6px 0;
-    }
-    #spectrumCanvas {
-      width: 100%;
-      height: 44px;
-      display: block;
+      gap: 9px;
     }
 
-    /* Bottom Transport + Cyan Progress Bar */
-    .hu-controls-row {
-      margin-top: 12px;
+    /* Upper FM/AM Radio Tuner Strip */
+    .bb-tuner-strip {
+      background: linear-gradient(180deg, #cfd6de, #aeb7c2);
+      border: 1px solid #6b747e;
+      border-radius: 6px;
+      padding: 7px 10px;
       display: flex;
       align-items: center;
       gap: 10px;
-      flex-wrap: wrap;
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.75);
     }
-    .hu-btns {
+    .bb-led-col {
       display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 3px;
+      font-size: 0.56rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      color: #2b323b;
+      min-width: 38px;
+    }
+    .bb-led {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #4b1d1d;
+      border: 1px solid #222;
+      transition: background 0.2s, box-shadow 0.2s;
+    }
+    .bb-led.on {
+      background: #ef4444;
+      box-shadow: 0 0 8px #ef4444;
+    }
+    .bb-dial-wrap {
+      flex: 1;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
       gap: 4px;
     }
-    .hu-btn {
-      width: 34px;
+    .bb-dial-glass {
+      position: relative;
       height: 30px;
-      border-radius: 5px;
-      border: 1px solid #1b2026;
-      background: linear-gradient(180deg, #98a3ae, #5d6772);
-      color: #101418;
-      font-size: 0.82rem;
-      font-weight: 900;
-      cursor: pointer;
-      display: grid;
-      place-items: center;
-      padding: 0;
-      box-shadow: inset 0 1px 0 rgba(255,255,255,0.55), 0 2px 3px rgba(0,0,0,0.45);
-    }
-    .hu-btn:hover { filter: brightness(1.1); }
-    .hu-btn:active { transform: translateY(1px); }
-    .hu-btn.wide { width: auto; padding: 0 8px; font-size: 0.72rem; }
-    .hu-btn.active {
-      background: linear-gradient(180deg, #43f0ff, #0cb8cc);
-      color: #05161a;
-      box-shadow: 0 0 10px var(--cyan-glow);
-    }
-
-    .cyan-scrub-wrap {
-      flex: 1;
-      min-width: 140px;
+      background: linear-gradient(180deg, #1b222c, #0f1318);
+      border: 2px inset #5e6772;
+      border-radius: 4px;
+      overflow: hidden;
       display: flex;
       align-items: center;
-      gap: 8px;
+      justify-content: space-between;
+      padding: 0 10px;
+      font-family: ui-monospace, Consolas, monospace;
+      font-size: 0.64rem;
+      color: #9fb0c2;
     }
-    .cyan-track {
+    .bb-dial-marks {
       position: relative;
-      flex: 1;
-      height: 12px;
-      background: #12171c;
-      border-radius: 999px;
-      border: 1px solid #485461;
-      box-shadow: inset 0 2px 4px rgba(0,0,0,0.8);
-      overflow: hidden;
+      z-index: 1;
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      pointer-events: none;
     }
+    .bb-dial-marks .dfw { color: var(--cyan); font-weight: 800; text-shadow: 0 0 6px var(--cyan-glow); }
     .cyan-fill {
-      height: 100%;
+      position: absolute;
+      left: 0; top: 0; bottom: 0;
       width: 0%;
-      background: linear-gradient(90deg, #06b6d4, var(--cyan));
-      box-shadow: 0 0 10px var(--cyan-glow);
+      background: linear-gradient(90deg, rgba(255, 159, 28, 0.14), rgba(239, 68, 68, 0.35));
+      border-right: 3px solid #ef4444;
+      box-shadow: 0 0 10px rgba(239, 68, 68, 0.75);
       pointer-events: none;
     }
     .cyan-range {
@@ -529,13 +521,256 @@
       opacity: 0;
       cursor: pointer;
       margin: 0;
+      z-index: 3;
+    }
+    .bb-knob {
+      width: 40px;
+      height: 40px;
+      min-width: 40px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 35% 30%, #eef2f6, #8f98a3 65%, #555e68 100%);
+      border: 2px solid #485059;
+      box-shadow: 0 3px 6px rgba(0,0,0,0.45), inset 0 1px 1px rgba(255,255,255,0.9);
+      position: relative;
+    }
+    .bb-knob::after {
+      content: "";
+      position: absolute;
+      top: 6px; left: 50%;
+      width: 3px; height: 10px;
+      background: #232830;
+      transform: translateX(-50%);
+      border-radius: 2px;
+    }
+
+    /* Lower 3-Column Boombox Body: Speaker | Cassette Deck | Speaker */
+    .bb-body {
+      display: grid;
+      grid-template-columns: 168px 1fr 168px;
+      gap: 9px;
+      align-items: stretch;
+    }
+    .bb-speaker-box {
+      background: linear-gradient(180deg, #d7dde4, #aeb6c0);
+      border: 1px solid #6b747e;
+      border-radius: 6px;
+      padding: 8px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.75);
+    }
+    .bb-tweeter {
+      width: 100%;
+      height: 24px;
+      border-radius: 4px;
+      background: repeating-linear-gradient(180deg, #252b33 0px, #252b33 3px, #8f99a3 3px, #8f99a3 6px);
+      border: 1px solid #59626c;
+    }
+    .bb-woofer {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      border: 5px solid #e2e7ec;
+      box-shadow:
+        0 0 0 2px #525b65,
+        inset 0 6px 14px rgba(0,0,0,0.85),
+        0 6px 12px rgba(0,0,0,0.35);
+      background:
+        radial-gradient(circle, rgba(255,255,255,0.08) 1px, transparent 1.5px),
+        radial-gradient(circle at 50% 50%, #3a414a 0%, #1d2127 32%, #0e1014 68%, #252a31 100%);
+      background-size: 6px 6px, 100% 100%;
+      display: grid;
+      place-items: center;
+      transition: transform 0.12s ease;
+    }
+    .bb-woofer-cap {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 35% 30%, #7d8792, #2b3138 65%, #111418 100%);
+      border: 2px solid #49525c;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.7);
+    }
+    .bb-woofer.thump {
+      animation: wooferPulse 0.42s ease-in-out infinite alternate;
+    }
+    @keyframes wooferPulse {
+      from { transform: scale(1); }
+      to { transform: scale(1.022); }
+    }
+    .bb-spk-label {
+      font-size: 0.58rem;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      color: #363e47;
+      text-transform: uppercase;
+    }
+
+    /* Center Cassette + VU Meter Deck */
+    .bb-center-deck {
+      background: linear-gradient(180deg, #cfd6de, #aeb6c0);
+      border: 1px solid #6b747e;
+      border-radius: 6px;
+      padding: 8px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 7px;
+      min-width: 0;
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.75);
+    }
+    .bb-vu-window {
+      background: #0d1015;
+      border: 2px inset #5e6772;
+      border-radius: 4px;
+      padding: 5px 8px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .bb-vu-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: "Cascadia Mono", Consolas, ui-monospace, monospace;
+      font-size: 0.78rem;
+      color: #ffd166;
+      font-weight: 700;
+    }
+    #spectrumCanvas {
+      width: 100%;
+      height: 26px;
+      display: block;
+    }
+
+    /* Cassette Door Window with Russ Portrait + Spinning Reels */
+    .bb-cassette-door {
+      background: linear-gradient(180deg, #1b2028, #101318);
+      border: 2px solid #4d5661;
+      border-radius: 6px;
+      padding: 7px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: inset 0 3px 10px rgba(0,0,0,0.8);
+    }
+    .album-art {
+      width: 78px;
+      height: 78px;
+      min-width: 78px;
+      border-radius: 5px;
+      background: #0b0e12;
+      border: 2px solid #59636e;
+      overflow: hidden;
+      display: grid;
+      place-items: center;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.6);
+    }
+    .album-art img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: opacity 0.45s ease;
+      cursor: pointer;
+    }
+    .bb-tape-right {
+      flex: 1;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .bb-reels-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-around;
+      background: #090b0f;
+      border: 1px solid #353e49;
+      border-radius: 4px;
+      padding: 5px 8px;
+    }
+    .bb-reel {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      border: 3px dashed #cfd6de;
+      background: radial-gradient(circle, #181c22 35%, #6a737d 36%, #6a737d 55%, transparent 56%);
+    }
+    .bb-reel.spinning {
+      animation: reelSpin 1.9s linear infinite;
+    }
+    @keyframes reelSpin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    .bb-tape-window-label {
+      font-family: ui-monospace, Consolas, monospace;
+      font-size: 0.62rem;
+      color: #a9b6c4;
+      text-align: center;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .lcd-track-title {
+      font-family: "Cascadia Mono", Consolas, ui-monospace, monospace;
+      font-size: 0.74rem;
+      color: #ffd166;
+      background: #0d1015;
+      border: 1px solid #3c4550;
+      border-radius: 4px;
+      padding: 4px 7px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      text-align: center;
+    }
+
+    /* Mechanical Chrome Piano-Key Cassette Buttons */
+    .hu-controls-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      flex-wrap: wrap;
+    }
+    .hu-btns {
+      display: flex;
+      gap: 3px;
+      width: 100%;
+      justify-content: space-between;
+    }
+    .hu-btn {
+      flex: 1;
+      height: 32px;
+      border-radius: 4px;
+      border: 1px solid #48505a;
+      background: linear-gradient(180deg, #f3f6f9 0%, #c4ccd4 55%, #8f98a3 100%);
+      color: #14181e;
+      font-size: 0.78rem;
+      font-weight: 900;
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+      padding: 0 3px;
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.9), 0 2px 3px rgba(0,0,0,0.4);
+    }
+    .hu-btn:hover { filter: brightness(1.06); }
+    .hu-btn:active { transform: translateY(1px); }
+    .hu-btn.wide { font-size: 0.68rem; }
+    .hu-btn.active {
+      background: linear-gradient(180deg, #ffd166, #f59e0b);
+      color: #14120c;
+      border-color: #b45309;
+      box-shadow: 0 0 8px var(--cyan-glow);
     }
     .hu-dur {
       font-family: ui-monospace, Consolas, monospace;
-      font-size: 0.72rem;
+      font-size: 0.7rem;
       color: #b4c2cf;
-      min-width: 44px;
-      text-align: right;
     }
 
     /* ========= DEEP DIVE INTERFACE TAB ========= */
@@ -764,40 +999,34 @@
     @media (max-width: 980px) {
       .deck-stage { flex-direction: column; align-items: center; gap: 10px; }
       .pull-tab { display: none; }
-      .head-unit-wrap { width: 100%; max-width: 600px; order: 1; }
-      .head-unit { width: 100%; max-width: 600px; }
+      .head-unit-wrap { width: 100%; max-width: 660px; order: 1; justify-content: center; }
+      .boombox-outer { width: 100%; max-width: 660px; }
       .mobile-seg-toggle { display: block; order: 2; }
       .wing {
         order: 3;
         width: 100%;
-        max-width: 600px;
+        max-width: 660px;
         min-width: 0;
         margin: 0;
         border-radius: 12px !important;
-        border: 1px solid #59636d !important;
+        border: 2px solid #59636d !important;
         height: 290px;
         max-height: none;
       }
       .wing.mobile-hidden { display: none; }
-      .bottom-tracklist { max-width: 600px; }
+      .bottom-tracklist { max-width: 660px; }
       .bottom-tracklist .pl-scroll { max-height: 60vh; font-size: 0.94rem; }
       .bottom-tracklist .pl-row { padding: 11px 14px; gap: 10px; }
       .bottom-tracklist .pl-row-title { white-space: normal; line-height: 1.32; }
       .bottom-tracklist .pl-bottom input { padding: 9px 11px; font-size: 0.92rem; }
     }
-    @media (max-width: 560px) {
+    @media (max-width: 640px) {
+      .bb-body { grid-template-columns: 1fr; }
+      .bb-speaker-box { display: none; }
+      .bb-handle { width: 70%; height: 22px; }
       .shell { padding: 12px 10px 44px; }
       .util-btn { padding: 9px 12px; font-size: 0.85rem; }
-      .lcd-screen { grid-template-columns: 1fr; padding: 12px; min-height: 0; }
-      .lcd-art-col { flex-direction: row; align-items: center; }
-      .album-art { width: 72px; height: 72px; min-width: 72px; }
-      .lcd-clock { font-size: 1.95rem; }
-      .hu-controls-row { gap: 10px; }
-      .hu-btns { width: 100%; justify-content: space-between; gap: 6px; }
-      .hu-btn { flex: 1; min-width: 38px; height: 38px; font-size: 0.92rem; }
-      .hu-btn.wide { flex: 1; font-size: 0.8rem; }
-      .cyan-scrub-wrap { width: 100%; }
-      .cyan-track { height: 16px; }
+      .hu-btn { height: 38px; font-size: 0.88rem; }
     }
   </style>
 </head>
@@ -864,57 +1093,93 @@
             </div>
           </aside>
 
-          <!-- CENTER GUNMETAL HEAD UNIT -->
+          <!-- CENTER 1990s SILVER JAM BOX -->
           <div class="head-unit-wrap">
             <button id="pullLeft" class="pull-tab pull-tab-left" onclick="toggleWing('left')" title="Toggle Segment Tracker">◀</button>
 
-            <div class="head-unit">
-              <div class="lcd-screen">
-                <div class="lcd-art-col">
-                  <div class="album-art" onclick="rotateFaceArt(true)" title="Click to cycle Russ portrait">
-                    <img id="russArtImg" src="/russ-art.jpg" alt="Russ Martin" />
+            <div class="boombox-outer">
+              <div class="bb-handle"></div>
+              <div class="head-unit">
+                <!-- Upper FM/AM Glass Radio Tuner + Scrubbing Needle -->
+                <div class="bb-tuner-strip">
+                  <div class="bb-led-col">
+                    <div id="bbOnAirLed" class="bb-led"></div>
+                    <span>STEREO</span>
                   </div>
-                  <div class="art-meta">
-                    <strong>Russ Martin Show</strong>
-                    <div id="lcdDate">Archive Ready</div>
-                    <div id="lcdSize" style="opacity:0.75;">120+ Shows</div>
+                  <div class="bb-dial-wrap">
+                    <div class="bb-dial-glass" title="Drag along the FM dial to scrub">
+                      <div id="cyanFill" class="cyan-fill"></div>
+                      <div class="bb-dial-marks">
+                        <span>FM 88</span>
+                        <span>92</span>
+                        <span class="dfw">97.1</span>
+                        <span>101</span>
+                        <span class="dfw">105.3</span>
+                        <span>108 MHz</span>
+                      </div>
+                      <input id="scrubBar" class="cyan-range" type="range" min="0" max="100" value="0" step="1" oninput="seekTo(this.value)" />
+                    </div>
                   </div>
+                  <div class="bb-knob" title="FM Tuning Dial"></div>
                 </div>
 
-                <div class="lcd-main-col">
-                  <div class="lcd-top-row">
-                    <div id="lcdClock" class="lcd-clock">00:00</div>
-                    <div class="lcd-specs">
-                      <div>44 KHZ<br>128 KBPS<br>MP3</div>
-                      <div>MONO<br><span class="lit">STEREO</span></div>
+                <!-- Lower Boombox Body: Left Woofer | Center Cassette & VU | Right Woofer -->
+                <div class="bb-body">
+                  <div class="bb-speaker-box">
+                    <div class="bb-tweeter"></div>
+                    <div id="wooferL" class="bb-woofer"><div class="bb-woofer-cap"></div></div>
+                    <div class="bb-spk-label">2-WAY ACOUSTIC</div>
+                  </div>
+
+                  <div class="bb-center-deck">
+                    <!-- Dual LED VU Meter + Tape Counter -->
+                    <div class="bb-vu-window">
+                      <div class="bb-vu-top">
+                        <span id="lcdClock">00:00</span>
+                        <span style="font-size:0.66rem; color:#8fa0b2;">VU • <span id="lcdDate">ARCHIVE</span></span>
+                        <span id="durTime" class="hu-dur">0:00</span>
+                      </div>
+                      <canvas id="spectrumCanvas" width="260" height="26"></canvas>
+                    </div>
+
+                    <!-- Cassette Window: Russ Rotating Portrait + Spinning Reels -->
+                    <div class="bb-cassette-door">
+                      <div class="album-art" onclick="rotateFaceArt(true)" title="Click to cycle Russ portrait">
+                        <img id="russArtImg" src="/russ-art.jpg" alt="Russ Martin" />
+                      </div>
+                      <div class="bb-tape-right">
+                        <div class="bb-reels-row">
+                          <div id="reelL" class="bb-reel"></div>
+                          <span style="font-size:0.62rem; font-family:ui-monospace,Consolas,monospace; color:#9aa7b4;">CHROME 90</span>
+                          <div id="reelR" class="bb-reel"></div>
+                        </div>
+                        <div id="lcdSize" class="bb-tape-window-label">Russ Martin Show • Tape Archive</div>
+                      </div>
+                    </div>
+
+                    <!-- Track Title Strip -->
+                    <div id="lcdTitle" class="lcd-track-title">Select a tape from the tracklist &darr;</div>
+
+                    <!-- Mechanical Chrome Piano-Key Buttons -->
+                    <div class="hu-controls-row">
+                      <div class="hu-btns">
+                        <button class="hu-btn" onclick="playAdjacent(-1)" title="Previous">⏮</button>
+                        <button id="huPlayBtn" class="hu-btn" onclick="togglePlay()" title="Play / Pause">▶</button>
+                        <button class="hu-btn" onclick="stopPlayback()" title="Stop">⏹</button>
+                        <button class="hu-btn" onclick="playAdjacent(1)" title="Next">⏭</button>
+                        <button class="hu-btn wide" onclick="skip(-15)" title="Back 15s">-15</button>
+                        <button class="hu-btn wide" onclick="skip(30)" title="Forward 30s">+30</button>
+                        <button id="ccBtn" class="hu-btn wide" onclick="openCaptions()" title="Live Captions" disabled>CC</button>
+                        <button id="shareBtn" class="hu-btn wide" onclick="shareTimestamp()" title="Copy shareable timestamp link">🔗</button>
+                      </div>
                     </div>
                   </div>
 
-                  <div id="lcdTitle" class="lcd-track-title">Select a track from the playlist &darr;</div>
-
-                  <canvas id="spectrumCanvas" width="360" height="44"></canvas>
-                </div>
-              </div>
-
-              <!-- Transport + Cyan Progress Bar -->
-              <div class="hu-controls-row">
-                <div class="hu-btns">
-                  <button class="hu-btn" onclick="playAdjacent(-1)" title="Previous">⏮</button>
-                  <button id="huPlayBtn" class="hu-btn" onclick="togglePlay()" title="Play / Pause">▶</button>
-                  <button class="hu-btn" onclick="stopPlayback()" title="Stop">⏹</button>
-                  <button class="hu-btn" onclick="playAdjacent(1)" title="Next">⏭</button>
-                  <button class="hu-btn wide" onclick="skip(-15)" title="Back 15s">-15</button>
-                  <button class="hu-btn wide" onclick="skip(30)" title="Forward 30s">+30</button>
-                  <button id="ccBtn" class="hu-btn wide" onclick="openCaptions()" title="Live Captions" disabled>CC</button>
-                  <button id="shareBtn" class="hu-btn wide" onclick="shareTimestamp()" title="Copy shareable timestamp link">🔗</button>
-                </div>
-
-                <div class="cyan-scrub-wrap">
-                  <div class="cyan-track">
-                    <div id="cyanFill" class="cyan-fill"></div>
-                    <input id="scrubBar" class="cyan-range" type="range" min="0" max="100" value="0" step="1" oninput="seekTo(this.value)" />
+                  <div class="bb-speaker-box">
+                    <div class="bb-tweeter"></div>
+                    <div id="wooferR" class="bb-woofer"><div class="bb-woofer-cap"></div></div>
+                    <div class="bb-spk-label">STEREO WIDE</div>
                   </div>
-                  <span id="durTime" class="hu-dur">0:00</span>
                 </div>
               </div>
             </div>
@@ -924,7 +1189,7 @@
         <!-- CENTERED WIDE TRACKLIST (HOVER POPOUT ON SIDE) -->
         <section id="tracklistPanel" class="bottom-tracklist">
           <div class="wing-header">
-            <span>Tracklist</span>
+            <span>📼 SIDE A &middot; RUSS MARTIN SHOW TAPE ARCHIVE</span>
             <span id="plCount">0 tracks</span>
           </div>
           <div id="plScroll" class="pl-scroll">
@@ -1400,8 +1665,8 @@
         for (let b = 0; b < blocks; b++) {
           const y = h - (b + 1) * (segH + gap);
           specCtx.fillStyle = playing
-            ? (b > 5 ? 'rgba(24, 228, 245, 0.72)' : 'rgba(130, 165, 190, 0.45)')
-            : 'rgba(120, 140, 160, 0.22)';
+            ? (b >= 4 ? '#ef4444' : (b >= 2 ? '#ff9f1c' : '#22c55e'))
+            : 'rgba(130, 145, 160, 0.22)';
           specCtx.fillRect(x, y, barW, segH);
         }
       }
@@ -1892,13 +2157,23 @@
       if (document.visibilityState === 'hidden') persistCurrentPosition(true);
     });
 
+    function setBoomboxPlayingFX(isPlaying) {
+      document.getElementById('bbOnAirLed')?.classList.toggle('on', isPlaying);
+      document.getElementById('reelL')?.classList.toggle('spinning', isPlaying);
+      document.getElementById('reelR')?.classList.toggle('spinning', isPlaying);
+      document.getElementById('wooferL')?.classList.toggle('thump', isPlaying);
+      document.getElementById('wooferR')?.classList.toggle('thump', isPlaying);
+    }
+
     audio.addEventListener('play', () => {
       document.getElementById('huPlayBtn').textContent = '❚❚';
+      setBoomboxPlayingFX(true);
       if (currentEp) renderDetailDock(currentEp, false);
       updateCarUI(); renderPlaylist(); renderDeepList();
     });
     audio.addEventListener('pause', () => {
       document.getElementById('huPlayBtn').textContent = '▶';
+      setBoomboxPlayingFX(false);
       updateCarUI();
       if (currentEp) {
         progressMap[currentEp.id] = { time: audio.currentTime || 0, duration: audio.duration || 0, completed: audio.duration > 0 && audio.currentTime >= audio.duration - 30, updated: Date.now() };

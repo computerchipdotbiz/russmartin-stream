@@ -1,4 +1,4 @@
-const CACHE_NAME = 'rms-stream-v17';
+const CACHE_NAME = 'rms-stream-v18';
 const ASSETS = ['/', '/index.html', '/manifest.json', '/icon.svg', '/logo.png', '/russ-art.jpg'];
 
 self.addEventListener('install', (e) => {
