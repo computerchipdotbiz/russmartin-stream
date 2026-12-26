@@ -44,9 +44,9 @@
       -webkit-font-smoothing: antialiased;
     }
     .shell {
-      max-width: 1340px;
+      max-width: 1220px;
       margin: 0 auto;
-      padding: 16px 18px 54px;
+      padding: 16px 14px 54px;
     }
 
     /* Fancy Logo Header */
@@ -110,13 +110,13 @@
     .view-panel { display: none; }
     .view-panel.active { display: block; }
 
-    /* ========= GUNMETAL HEAD-UNIT + LEFT WING + WIDE BOTTOM WORKSPACE ========= */
+    /* ========= GUNMETAL HEAD-UNIT + LEFT WING + CENTERED BOTTOM TRACKLIST ========= */
     .player-column {
-      max-width: 1260px;
+      max-width: 860px;
       margin: 10px auto 0;
       display: flex;
       flex-direction: column;
-      gap: 16px;
+      gap: 14px;
       align-items: center;
     }
     .deck-stage {
@@ -126,80 +126,6 @@
       gap: 0;
       width: 100%;
     }
-
-    /* 2-Column Bottom Workspace: Wide Tracklist + Docked Show Details Panel */
-    .bottom-workspace {
-      width: 100%;
-      display: grid;
-      grid-template-columns: minmax(0, 1fr) 370px;
-      gap: 16px;
-      align-items: start;
-    }
-
-    /* Docked Right-Side Show Details Panel */
-    .detail-dock {
-      background: linear-gradient(180deg, #1d242c, #14191f);
-      border: 1px solid #44505e;
-      border-radius: 12px;
-      padding: 16px 18px;
-      box-shadow: 0 14px 30px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255,255,255,0.08);
-      position: sticky;
-      top: 16px;
-    }
-    .dd-mode {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 8px;
-      font-family: ui-monospace, Consolas, monospace;
-      font-size: 0.72rem;
-      font-weight: 800;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      color: var(--cyan);
-      padding-bottom: 8px;
-      margin-bottom: 10px;
-      border-bottom: 1px solid rgba(255,255,255,0.08);
-    }
-    .dd-mode.preview { color: #fbbf24; }
-    .dd-title {
-      font-size: 1.04rem;
-      font-weight: 750;
-      color: #ffffff;
-      line-height: 1.35;
-      margin: 0 0 8px;
-    }
-    .dd-meta {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      align-items: center;
-      font-size: 0.76rem;
-      color: var(--muted);
-      font-family: ui-monospace, Consolas, monospace;
-      margin-bottom: 12px;
-    }
-    .dd-summary {
-      font-size: 0.87rem;
-      color: #d6e1eb;
-      line-height: 1.55;
-      margin: 0 0 12px;
-    }
-    .dd-topics {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-    }
-    .dd-tag {
-      font-size: 0.73rem;
-      padding: 3px 9px;
-      border-radius: 999px;
-      background: #10151b;
-      border: 1px solid #35414d;
-      color: #b4c3d1;
-      cursor: pointer;
-    }
-    .dd-tag:hover { border-color: var(--cyan); color: var(--cyan); }
     .pl-row-right {
       display: flex;
       align-items: center;
@@ -251,9 +177,10 @@
       pointer-events: none;
     }
 
-    /* Wide Bottom Brushed-Silver Tracklist */
+    /* Wide Bottom Brushed-Silver Tracklist (centered under head unit) */
     .bottom-tracklist {
       width: 100%;
+      max-width: 838px;
       background: linear-gradient(180deg, var(--wing-light-top), var(--wing-light-bot));
       border: 1px solid #59636d;
       border-radius: 12px;
@@ -264,7 +191,7 @@
       overflow: hidden;
     }
     .bottom-tracklist .pl-scroll {
-      max-height: 460px;
+      max-height: 430px;
       font-size: 0.85rem;
     }
     .bottom-tracklist .pl-row {
@@ -994,34 +921,21 @@
           </div>
         </div>
 
-        <!-- 2-COLUMN WORKSPACE: WIDE TRACKLIST + DOCKED SHOW DETAILS PANEL -->
-        <div class="bottom-workspace">
-          <section id="tracklistPanel" class="bottom-tracklist" onmouseleave="clearDetailPreview()">
-            <div class="wing-header">
-              <span>Tracklist</span>
-              <span id="plCount">0 tracks</span>
-            </div>
-            <div id="plScroll" class="pl-scroll">
-              <div class="empty" style="color:#374151;">Loading tracks...</div>
-            </div>
-            <div class="pl-bottom">
-              <input id="plFilter" type="search" placeholder="Filter by year, date, topic, or show notes..." oninput="renderPlaylist()" />
-              <button class="hu-btn wide" onclick="openTranscriptSearch()" title="Search inside full show transcripts">🔎</button>
-              <button class="hu-btn wide" id="shuffleBtn" onclick="toggleShuffle()" title="Shuffle">🔀</button>
-            </div>
-          </section>
-
-          <aside id="detailDock" class="detail-dock">
-            <div id="ddMode" class="dd-mode">
-              <span>🎙️ Show Details</span>
-              <span id="ddDate"></span>
-            </div>
-            <h3 id="ddTitle" class="dd-title">Select or hover any episode</h3>
-            <div id="ddMeta" class="dd-meta"></div>
-            <p id="ddSummary" class="dd-summary" style="color:var(--muted);">Click any show to play it, or hover a track in the list to read its full untruncated title, show summary, and topics here.</p>
-            <div id="ddTopics" class="dd-topics"></div>
-          </aside>
-        </div>
+        <!-- CENTERED WIDE TRACKLIST (HOVER POPOUT ON SIDE) -->
+        <section id="tracklistPanel" class="bottom-tracklist">
+          <div class="wing-header">
+            <span>Tracklist</span>
+            <span id="plCount">0 tracks</span>
+          </div>
+          <div id="plScroll" class="pl-scroll">
+            <div class="empty" style="color:#374151;">Loading tracks...</div>
+          </div>
+          <div class="pl-bottom">
+            <input id="plFilter" type="search" placeholder="Filter by year, date, topic, or show notes..." oninput="renderPlaylist()" />
+            <button class="hu-btn wide" onclick="openTranscriptSearch()" title="Search inside full show transcripts">🔎</button>
+            <button class="hu-btn wide" id="shuffleBtn" onclick="toggleShuffle()" title="Shuffle">🔀</button>
+          </div>
+        </section>
 
         <!-- Small About Footer -->
         <footer class="site-footer">
@@ -1577,52 +1491,41 @@
       updateCarUI();
     }
 
-    // ========= DOCKED SHOW DETAILS PANEL (TRACKS PLAYING SHOW + HOVER PREVIEW) =========
-    function renderDetailDock(ep, isPreview = false) {
-      if (!ep) return;
-      const modeEl = document.getElementById('ddMode');
-      if (!modeEl) return;
-      modeEl.classList.toggle('preview', isPreview);
-      const isPlayingThis = currentEp && currentEp.id === ep.id;
-      modeEl.innerHTML = `
-        <span>${isPreview ? '👁️ Previewing Track' : (isPlayingThis ? '▶ Now Playing' : '🎙️ Show Details')}</span>
-        <span>${esc(ep.air_date || 'Archive')}</span>
-      `;
-      document.getElementById('ddTitle').textContent = ep.subtitle || ep.original_title || ep.title;
-      const metaParts = [];
-      if (ep.duration_str) metaParts.push(`<span>⏱ ${esc(ep.duration_str)}</span>`);
-      if (ep.size_mb) metaParts.push(`<span>💾 ${ep.size_mb} MB</span>`);
-      if (ep.has_vtt) metaParts.push(`<span class="pl-cc-pill">CC</span>`);
-      document.getElementById('ddMeta').innerHTML = metaParts.join('');
-      const sumEl = document.getElementById('ddSummary');
-      if (ep.summary) {
-        sumEl.style.color = '#d6e1eb';
-        sumEl.textContent = ep.summary;
-      } else {
-        sumEl.style.color = 'var(--muted)';
-        sumEl.textContent = `Off-air broadcast recording (${ep.size_mb || '?'} MB).`;
-      }
-      const topics = ep.topics || [];
-      document.getElementById('ddTopics').innerHTML = topics.map(t =>
-        `<span class="dd-tag" onclick="filterPlaylistByTopic('${esc(t).replace(/'/g, "\\'")}')">#${esc(t)}</span>`
-      ).join('');
-    }
-
-    function filterPlaylistByTopic(topic) {
-      const inp = document.getElementById('plFilter');
-      if (inp) { inp.value = topic; renderPlaylist(); }
-    }
-
-    function previewTrackInDock(id) {
+    // ========= HOVER SIDE POPOUT SUMMARY CARD =========
+    function renderDetailDock() {}
+    function showTrackPopout(id, rowEl) {
+      if (window.matchMedia('(hover: none)').matches) return;
       const ep = episodes.find(e => e.id === id);
       if (!ep) return;
-      const isSameAsPlaying = currentEp && currentEp.id === ep.id;
-      renderDetailDock(ep, !isSameAsPlaying);
+      const pop = document.getElementById('hoverPopout');
+      const topicsHtml = (ep.topics && ep.topics.length)
+        ? `<div class="hp-topics">${ep.topics.map(t => `<span class="hp-tag">#${esc(t)}</span>`).join('')}</div>`
+        : '';
+      const summaryHtml = ep.summary
+        ? `<div class="hp-summary">${esc(ep.summary)}</div>`
+        : `<div class="hp-summary" style="color:#9eb0c0; font-style:italic;">Off-air broadcast (${ep.size_mb || '?'} MB).</div>`;
+      const metaRight = [ep.duration_str, ep.size_mb ? ep.size_mb + ' MB' : '', ep.has_vtt ? 'CC' : ''].filter(Boolean).join(' • ');
+      pop.innerHTML = `
+        <div class="hp-date"><span>${esc(ep.air_date || 'Archive')}</span><span>${esc(metaRight)}</span></div>
+        <div class="hp-title">${esc(ep.subtitle || ep.original_title || ep.title)}</div>
+        ${summaryHtml}${topicsHtml}
+      `;
+      const rowRect = rowEl.getBoundingClientRect();
+      const panelRect = document.getElementById('tracklistPanel').getBoundingClientRect();
+      const popW = 340;
+      let left = panelRect.right + 14;
+      if (left + popW > window.innerWidth - 10) left = panelRect.left - popW - 14;
+      if (left < 10) left = Math.max(10, Math.min(window.innerWidth - popW - 10, rowRect.left + 24));
+      pop.style.width = `${popW}px`;
+      pop.style.left = `${left}px`;
+      pop.style.top = '0px';
+      pop.classList.add('show');
+      const popH = pop.offsetHeight || 160;
+      let top = rowRect.top - 10;
+      if (top + popH > window.innerHeight - 12) top = Math.max(12, window.innerHeight - popH - 12);
+      pop.style.top = `${Math.max(12, top)}px`;
     }
-
-    function clearDetailPreview() {
-      if (currentEp) renderDetailDock(currentEp, false);
-    }
+    function hideTrackPopout() { document.getElementById('hoverPopout').classList.remove('show'); }
 
     // ========= TRACKLIST RENDER (DEDICATED CC BADGE + DURATION + REAL SIZE) =========
     function getPlaylistTracks() {
@@ -1649,7 +1552,8 @@
         return `
           <div class="pl-row ${isCur ? 'active' : ''}"
                onclick="playEpisode('${ep.id}')"
-               onmouseenter="previewTrackInDock('${ep.id}')">
+               onmouseenter="showTrackPopout('${ep.id}', this)"
+               onmouseleave="hideTrackPopout()">
             <span class="pl-row-title">${idx + 1}. ${mark}${esc(displayTrackLabel(ep))}</span>
             <span class="pl-row-right">${ccBadge}${durBadge}${sizeBadge}</span>
           </div>
