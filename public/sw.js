@@ -1,4 +1,4 @@
-const CACHE_NAME = 'rms-stream-v12';
+const CACHE_NAME = 'rms-stream-v13';
 const ASSETS = ['/', '/index.html', '/manifest.json', '/icon.svg', '/logo.png', '/russ-art.jpg'];
 
 self.addEventListener('install', (e) => {
@@ -17,11 +17,13 @@ self.addEventListener('activate', (e) => {
 
 self.addEventListener('fetch', (e) => {
   const url = new URL(e.request.url);
-  // Never intercept audio streams, API sync calls, or catalog.json
+  // Never intercept audio streams, API calls, RSS feed, or catalog.json
   if (
     url.origin !== self.location.origin ||
     url.pathname.startsWith('/api/') ||
     url.pathname.startsWith('/media/') ||
+    url.pathname.endsWith('/rss.xml') ||
+    url.pathname.endsWith('/feed.xml') ||
     url.pathname.endsWith('/catalog.json')
   ) {
     return;

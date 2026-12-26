@@ -1,8 +1,140 @@
+let cachedSearchIndex = null;
+let cachedSearchTs = 0;
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
 
-    // Direct R2 streaming route with full HTTP Range support for scrubbing 3-hour MP3s
+    // 1. Podcast RSS 2.0 Feed (/rss.xml or /feed.xml)
+    if (url.pathname === "/rss.xml" || url.pathname === "/feed.xml") {
+      try {
+        const catRes = await env.ASSETS.fetch(new Request(new URL("/catalog.json", url.origin)));
+        if (!catRes.ok) return new Response("Catalog unavailable", { status: 503 });
+        const cat = await catRes.json();
+        const eps = (cat.episodes || []).slice().sort((a, b) => (b.air_date || "").localeCompare(a.air_date || ""));
+        const base = url.origin;
+        const audioBase = (cat.audio_base_url || `${base}/media`).replace(/\/+$/, "");
+
+        const itemsXml = eps.map((ep) => {
+          const audioUrl = `${audioBase}/audio/${encodeURIComponent(ep.filename)}`;
+          const byteLen = Math.max(1000000, Math.round((ep.size_mb || 150) * 1024 * 1024));
+          const pubDate = toRfc2822(ep.air_date);
+          const desc = ep.summary
+            ? `${ep.summary}${ep.topics && ep.topics.length ? "\n\nTopics: " + ep.topics.join(", ") : ""}`
+            : `Off-air broadcast of The Russ Martin Show (${ep.air_date || "Archive"}).`;
+          const epLink = `${base}/?ep=${encodeURIComponent(ep.id)}`;
+          return [
+            "    <item>",
+            `      <title>${xmlEsc(ep.title || ep.original_title || ep.id)}</title>`,
+            `      <link>${xmlEsc(epLink)}</link>`,
+            `      <guid isPermaLink="false">rms-${xmlEsc(ep.id)}</guid>`,
+            `      <pubDate>${pubDate}</pubDate>`,
+            `      <description>${xmlEsc(desc)}</description>`,
+            `      <itunes:summary>${xmlEsc(desc)}</itunes:summary>`,
+            `      <enclosure url="${xmlEsc(audioUrl)}" length="${byteLen}" type="audio/mpeg" />`,
+            "    </item>",
+          ].join("\n");
+        }).join("\n");
+
+        const rss = [
+          '<?xml version="1.0" encoding="UTF-8"?>',
+          '<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">',
+          "  <channel>",
+          "    <title>The Russ Martin Show Archive</title>",
+          `    <link>${base}</link>`,
+          `    <atom:link href="${base}/rss.xml" rel="self" type="application/rss+xml" />`,
+          "    <language>en-us</language>",
+          "    <description>Fan-preserved off-air audio archive of The Russ Martin Show (DFW 105.3 &amp; 97.1 The Eagle), complete with AI show notes and searchable transcripts.</description>",
+          "    <itunes:author>The Russ Martin Show</itunes:author>",
+          "    <itunes:explicit>true</itunes:explicit>",
+          `    <itunes:image href="${base}/russ-art.jpg" />`,
+          `    <image><url>${base}/russ-art.jpg</url><title>The Russ Martin Show Archive</title><link>${base}</link></image>`,
+          itemsXml,
+          "  </channel>",
+          "</rss>",
+        ].join("\n");
+
+        return new Response(rss, {
+          status: 200,
+          headers: {
+            "Content-Type": "application/rss+xml; charset=utf-8",
+            "Cache-Control": "public, max-age=1800",
+          },
+        });
+      } catch (err) {
+        return new Response("Failed to build RSS feed", { status: 500 });
+      }
+    }
+
+    // 2. Streaming Full-Text Transcript Search API (/api/search?q=...) — constant low RAM!
+    if (url.pathname === "/api/search") {
+      const qRaw = (url.searchParams.get("q") || "").trim();
+      if (qRaw.length < 2) {
+        return jsonResp({ query: qRaw, results: [], indexed_episodes: 0 });
+      }
+
+      const obj = await env.RMS_BUCKET.get("index/search_chunks.ndjson");
+      if (!obj || !obj.body) {
+        return jsonResp({ query: qRaw, results: [], error: "Search index not uploaded yet" }, 503);
+      }
+
+      const qLower = qRaw.toLowerCase();
+      const terms = qLower.split(/\s+/).filter((w) => w.length >= 2);
+      const hits = [];
+      let indexedCount = 0;
+
+      const reader = obj.body.getReader();
+      const decoder = new TextDecoder();
+      let buf = "";
+
+      while (true) {
+        const { value, done } = await reader.read();
+        if (value) buf += decoder.decode(value, { stream: true });
+        let nlIdx;
+        while ((nlIdx = buf.indexOf("\n")) >= 0) {
+          const line = buf.slice(0, nlIdx);
+          buf = buf.slice(nlIdx + 1);
+          if (!line) continue;
+          indexedCount++;
+          // Fast pre-check before JSON.parse so non-matching episodes cost ~0ms
+          const lineLow = line.toLowerCase();
+          if (!terms.every((w) => lineLow.includes(w))) continue;
+          try {
+            const ep = JSON.parse(line);
+            let epHits = 0;
+            for (const [ts, text] of ep.c) {
+              const low = text.toLowerCase();
+              const exactIdx = low.indexOf(qLower);
+              let matchIdx = exactIdx;
+              let score = 0;
+              if (exactIdx >= 0) score = 10;
+              else if (terms.length > 1 && terms.every((w) => low.includes(w))) {
+                matchIdx = low.indexOf(terms[0]);
+                score = 5;
+              } else continue;
+
+              const start = Math.max(0, matchIdx - 70);
+              const end = Math.min(text.length, matchIdx + qRaw.length + 110);
+              const snippet = (start > 0 ? "…" : "") + text.slice(start, end).trim() + (end < text.length ? "…" : "");
+              hits.push({ id: ep.id, air_date: ep.d, title: ep.t, t: ts, snippet, score });
+              epHits++;
+              if (epHits >= 3) break;
+            }
+          } catch {}
+        }
+        if (done) break;
+      }
+
+      hits.sort((a, b) => b.score - a.score || (a.air_date || "").localeCompare(b.air_date || ""));
+      return jsonResp({
+        query: qRaw,
+        indexed_episodes: indexedCount,
+        total_matches: hits.length,
+        results: hits.slice(0, 40),
+      });
+    }
+
+    // 3. Direct R2 streaming route with full HTTP Range support for scrubbing 3-hour MP3s
     if (url.pathname.startsWith("/media/")) {
       const key = decodeURIComponent(url.pathname.slice("/media/".length));
       if (!key) return new Response("Not found", { status: 404 });
@@ -59,7 +191,7 @@ export default {
       return new Response(request.method === "HEAD" ? null : obj.body, { status: 200, headers });
     }
 
-    // Cross-device playback sync API backed by Cloudflare KV
+    // 4. Cross-device playback sync API backed by Cloudflare KV
     if (url.pathname.startsWith("/api/sync/")) {
       const rawCode = decodeURIComponent(url.pathname.slice("/api/sync/".length)).trim().toUpperCase();
       const code = rawCode.replace(/[^A-Z0-9_-]/g, "").slice(0, 32);
@@ -113,7 +245,7 @@ export default {
       return jsonResp({ error: "Method not allowed" }, 405);
     }
 
-    // Serve static PWA assets for everything else
+    // 5. Serve static PWA assets for everything else
     return env.ASSETS.fetch(request);
   },
 };
@@ -126,4 +258,21 @@ function jsonResp(data, status = 200) {
       "Cache-Control": "no-store",
     },
   });
+}
+
+function xmlEsc(s) {
+  return String(s || "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&apos;");
+}
+
+function toRfc2822(dateStr) {
+  if (dateStr && /^\d{4}-\d{2}-\d{2}$/.test(dateStr)) {
+    const d = new Date(`${dateStr}T21:00:00Z`);
+    if (!isNaN(d.getTime())) return d.toUTCString();
+  }
+  return new Date("2004-01-01T21:00:00Z").toUTCString();
 }

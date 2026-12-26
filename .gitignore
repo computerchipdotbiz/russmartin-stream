@@ -1,5 +1,7 @@
 .r2_uploaded.json
 .yunet_face.onnx
+.search_chunks.json
+.search_chunks.ndjson
 .wrangler/
 node_modules/
 __pycache__/

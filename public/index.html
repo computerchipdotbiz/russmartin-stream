@@ -7,6 +7,7 @@
   <meta name="description" content="Stream classic Russ Martin Show audio episodes with 30-minute segment tracking, AI show notes, Car Mode, cross-device sync, and live synced captions." />
   <meta name="theme-color" content="#1e2329" />
   <link rel="manifest" href="/manifest.json" />
+  <link rel="alternate" type="application/rss+xml" title="The Russ Martin Show Archive" href="/rss.xml" />
   <link rel="icon" href="/icon.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="/icon.svg" />
   <style>
@@ -622,19 +623,156 @@
     .empty { text-align: center; padding: 28px 14px; color: var(--muted); font-size: 0.82rem; }
     .load-more-wrap { text-align: center; margin-top: 16px; }
 
-    /* Mobile & Tablet Responsive Stacking */
-    @media (max-width: 980px) {
-      .deck-stage { flex-direction: column; align-items: center; gap: 12px; }
-      .pull-tab { display: none; }
-      .head-unit { width: 100%; max-width: 600px; }
-      .wing { width: 100%; max-width: 600px; min-width: 0; margin: 0; border-radius: 12px !important; border: 1px solid #59636d !important; height: 290px; }
-      .wing.collapsed { display: none; }
+    /* Shared Clip & On This Day Banners */
+    .otd-banner, .shared-banner {
+      width: 100%;
+      max-width: 838px;
+      margin: 0 auto 10px;
+      padding: 9px 14px;
+      border-radius: 10px;
+      background: linear-gradient(90deg, rgba(24, 228, 245, 0.12), rgba(34, 40, 48, 0.9));
+      border: 1px solid rgba(24, 228, 245, 0.42);
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      font-size: 0.84rem;
     }
-    @media (max-width: 520px) {
-      .lcd-screen { grid-template-columns: 1fr; }
+    .otd-banner.show, .shared-banner.show { display: flex; }
+    .otd-label { color: var(--cyan); font-weight: 750; margin-right: 6px; }
+
+    /* Full-Text Transcript Search Modal */
+    .search-modal-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+      max-width: 680px;
+      width: 100%;
+      max-height: 84vh;
+      display: flex;
+      flex-direction: column;
+      color: var(--text);
+    }
+    .search-results-box {
+      flex: 1;
+      overflow-y: auto;
+      margin-top: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      min-height: 120px;
+    }
+    .sr-item {
+      background: #171c22;
+      border: 1px solid #323c47;
+      border-radius: 9px;
+      padding: 10px 12px;
+      cursor: pointer;
+      transition: border-color 0.15s;
+    }
+    .sr-item:hover { border-color: var(--cyan); }
+    .sr-head {
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--cyan);
+      margin-bottom: 4px;
+    }
+    .sr-snip { font-size: 0.84rem; color: #dbe5ef; line-height: 1.42; }
+    .sr-snip mark { background: rgba(24, 228, 245, 0.28); color: #fff; border-radius: 3px; padding: 0 2px; }
+
+    /* About Footer */
+    .site-footer {
+      max-width: 838px;
+      margin: 26px auto 0;
+      padding: 16px 14px 8px;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      text-align: center;
+      font-size: 0.8rem;
+      color: var(--muted);
+      line-height: 1.55;
+    }
+    .site-footer a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+    .site-footer a:hover { text-decoration: underline; }
+
+    /* Toast Notification */
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%) translateY(10px);
+      background: #141a21;
+      border: 1px solid var(--cyan);
+      color: #fff;
+      padding: 9px 16px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.6);
+      z-index: 150;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.18s ease, transform 0.18s ease;
+    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    .mobile-seg-toggle {
+      display: none;
+      width: 100%;
+      max-width: 600px;
+      padding: 10px 14px;
+      border-radius: 10px;
+      border: 1px solid #4d5866;
+      background: linear-gradient(180deg, #3c4550, #2a313a);
+      color: var(--text);
+      font: inherit;
+      font-size: 0.88rem;
+      font-weight: 650;
+      cursor: pointer;
+    }
+
+    /* Mobile & Tablet Responsive Pass */
+    @media (max-width: 980px) {
+      .deck-stage { flex-direction: column; align-items: center; gap: 10px; }
+      .pull-tab { display: none; }
+      .head-unit-wrap { width: 100%; max-width: 600px; order: 1; }
+      .head-unit { width: 100%; max-width: 600px; }
+      .mobile-seg-toggle { display: block; order: 2; }
+      .wing {
+        order: 3;
+        width: 100%;
+        max-width: 600px;
+        min-width: 0;
+        margin: 0;
+        border-radius: 12px !important;
+        border: 1px solid #59636d !important;
+        height: 290px;
+        max-height: none;
+      }
+      .wing.mobile-hidden { display: none; }
+      .bottom-tracklist { max-width: 600px; }
+      .bottom-tracklist .pl-scroll { max-height: 60vh; font-size: 0.94rem; }
+      .bottom-tracklist .pl-row { padding: 11px 14px; gap: 10px; }
+      .bottom-tracklist .pl-row-title { white-space: normal; line-height: 1.32; }
+      .bottom-tracklist .pl-bottom input { padding: 9px 11px; font-size: 0.92rem; }
+    }
+    @media (max-width: 560px) {
+      .shell { padding: 12px 10px 44px; }
+      .util-btn { padding: 9px 12px; font-size: 0.85rem; }
+      .lcd-screen { grid-template-columns: 1fr; padding: 12px; min-height: 0; }
       .lcd-art-col { flex-direction: row; align-items: center; }
-      .album-art { width: 68px; height: 68px; }
-      .lcd-clock { font-size: 1.85rem; }
+      .album-art { width: 72px; height: 72px; min-width: 72px; }
+      .lcd-clock { font-size: 1.95rem; }
+      .hu-controls-row { gap: 10px; }
+      .hu-btns { width: 100%; justify-content: space-between; gap: 6px; }
+      .hu-btn { flex: 1; min-width: 38px; height: 38px; font-size: 0.92rem; }
+      .hu-btn.wide { flex: 1; font-size: 0.8rem; }
+      .cyan-scrub-wrap { width: 100%; }
+      .cyan-track { height: 16px; }
     }
   </style>
 </head>
@@ -647,20 +785,40 @@
 
     <!-- Top Utility Bar (Deep Dive hidden behind #deep / ?deep=1 backdoor) -->
     <nav class="nav-bar" style="justify-content:center; border-bottom:none; padding-bottom:0; margin-bottom:10px;">
-      <div class="util-btns">
+      <div class="util-btns" style="justify-content:center;">
         <button id="backdoorBackBtn" class="util-btn" style="display:none;" onclick="exitBackdoor()">&larr; Back to Player</button>
+        <button class="util-btn" onclick="openTranscriptSearch()">🔎 Search Quotes</button>
+        <button class="util-btn" onclick="playRandom()">🎲 Random</button>
         <button id="syncBtn" class="util-btn" onclick="openSyncModal()">☁️ Sync</button>
         <button class="util-btn" onclick="openCarMode()">🚗 Car Mode</button>
         <button id="installBtn" class="util-btn" style="display:none; background:var(--cyan); color:#05161a; border-color:var(--cyan);" onclick="installPWA()">📲 Install</button>
       </div>
     </nav>
 
+    <!-- Shared Timestamp Banner (when opened via ?ep=...&t=...) -->
+    <div id="sharedBanner" class="shared-banner">
+      <div id="sharedBannerText"></div>
+      <button class="util-btn" style="background:var(--cyan); color:#05161a; border-color:var(--cyan);" onclick="playSharedClip()">▶ Play Clip</button>
+    </div>
+
+    <!-- On This Day Banner -->
+    <div id="otdBanner" class="otd-banner">
+      <div style="min-width:0; flex:1;">
+        <span id="otdLabel" class="otd-label">📅 On This Day</span>
+        <span id="otdTitle"></span>
+      </div>
+      <button class="util-btn" onclick="playOnThisDay()">▶ Listen</button>
+    </div>
+
     <!-- ========= TAB 1: SLEEK GUNMETAL HEAD-UNIT + LEFT WING + WIDE BOTTOM TRACKLIST ========= -->
     <section id="viewPlayer" class="view-panel active">
       <div class="player-column">
         <div class="deck-stage">
+          <!-- Mobile-only collapsible toggle for 30-Min Segment Tracker -->
+          <button id="mobileSegToggle" class="mobile-seg-toggle" onclick="toggleMobileSegments()">⏱ Show 30-Min Segment Tracker ▾</button>
+
           <!-- LEFT WING: Live 30-Minute Segment Tracker + Controls -->
-          <aside id="wingLeft" class="wing wing-left">
+          <aside id="wingLeft" class="wing wing-left mobile-hidden">
             <div class="wing-header">
               <span>⏱ 30-Min Segment Tracker</span>
               <span id="segBadge" style="opacity:0.75;">LIVE</span>
@@ -723,6 +881,7 @@
                   <button class="hu-btn wide" onclick="skip(-15)" title="Back 15s">-15</button>
                   <button class="hu-btn wide" onclick="skip(30)" title="Forward 30s">+30</button>
                   <button id="ccBtn" class="hu-btn wide" onclick="openCaptions()" title="Live Captions" disabled>CC</button>
+                  <button id="shareBtn" class="hu-btn wide" onclick="shareTimestamp()" title="Copy shareable timestamp link">🔗</button>
                 </div>
 
                 <div class="cyan-scrub-wrap">
@@ -748,9 +907,24 @@
           </div>
           <div class="pl-bottom">
             <input id="plFilter" type="search" placeholder="Filter by year, date, topic, or show notes..." oninput="renderPlaylist()" />
+            <button class="hu-btn wide" onclick="openTranscriptSearch()" title="Search inside full show transcripts">🔎</button>
             <button class="hu-btn wide" id="shuffleBtn" onclick="toggleShuffle()" title="Shuffle">🔀</button>
           </div>
         </section>
+
+        <!-- Small About Footer -->
+        <footer class="site-footer">
+          <div>
+            <strong>RussMartin.Stream</strong> is a fan-built audio archive preserving classic off-air broadcasts of <em>The Russ Martin Show</em> (DFW 105.3 &amp; 97.1 The Eagle), honoring Russ's legacy and the <a href="https://www.russmartin.fm/donate/" target="_blank" rel="noopener">Russ Martin Show Listeners Foundation</a> supporting fallen DFW first responders.
+          </div>
+          <div style="margin-top:6px;">
+            <a href="/rss.xml" target="_blank" rel="noopener">🎙️ Podcast RSS Feed</a>
+            &nbsp;&middot;&nbsp;
+            <a href="javascript:void(0)" onclick="openTranscriptSearch()">🔎 Search Full Transcripts</a>
+            &nbsp;&middot;&nbsp;
+            <span>New shows &amp; transcripts added regularly</span>
+          </div>
+        </footer>
       </div>
     </section>
 
@@ -849,6 +1023,24 @@
     </div>
   </div>
 
+  <!-- Full-Text Transcript Search Modal -->
+  <div id="searchModal" class="modal-backdrop" onclick="if(event.target===this) closeTranscriptSearch()">
+    <div class="search-modal-card">
+      <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:10px;">
+        <h3 style="margin:0; font-size:1.05rem;">🔎 Search Full Show Transcripts</h3>
+        <button class="util-btn" onclick="closeTranscriptSearch()">✕ Close</button>
+      </div>
+      <div style="display:flex; gap:8px;">
+        <input id="txSearchInput" class="search-input" type="search" placeholder="Search any bit, quote, guest, or topic (e.g. Enron, Batmobile, Gavin)..." onkeydown="if(event.key==='Enter') runTranscriptSearch()" />
+        <button class="util-btn" style="background:var(--cyan); color:#05161a; border-color:var(--cyan);" onclick="runTranscriptSearch()">Search</button>
+      </div>
+      <div id="txSearchMeta" style="font-size:0.78rem; color:var(--muted); margin-top:8px;">Search across every word spoken in the archive—click any hit to jump straight to that moment.</div>
+      <div id="txSearchResults" class="search-results-box"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast"></div>
+
   <script>
     const STORAGE_KEY = 'rms_player_progress_v1';
     const SYNC_CODE_KEY = 'rms_sync_code_v1';
@@ -873,6 +1065,199 @@
     let wakeLock = null;
     let facePortraits = ['/russ-art.jpg'];
     let lastFaceIdx = 0;
+    let onThisDayEp = null;
+    let pendingSharedClip = null;
+
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      if (!t) return;
+      t.textContent = msg;
+      t.classList.add('show');
+      clearTimeout(t._timer);
+      t._timer = setTimeout(() => t.classList.remove('show'), 2800);
+    }
+
+    function toggleMobileSegments() {
+      const wing = document.getElementById('wingLeft');
+      const btn = document.getElementById('mobileSegToggle');
+      const hidden = wing.classList.toggle('mobile-hidden');
+      btn.textContent = hidden ? '⏱ Show 30-Min Segment Tracker ▾' : '⏱ Hide 30-Min Segment Tracker ▴';
+    }
+
+    function parseTimeParam(raw) {
+      if (!raw) return 0;
+      if (/^\d+$/.test(raw)) return parseInt(raw, 10);
+      let total = 0;
+      const h = /(\d+)h/i.exec(raw); if (h) total += parseInt(h[1], 10) * 3600;
+      const m = /(\d+)m/i.exec(raw); if (m) total += parseInt(m[1], 10) * 60;
+      const s = /(\d+)s/i.exec(raw); if (s) total += parseInt(s[1], 10);
+      return total;
+    }
+
+    function formatShortTimeParam(sec) {
+      const s = Math.max(0, Math.floor(sec));
+      const h = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60), r = s % 60;
+      return h > 0 ? `${h}h${m}m${r}s` : (m > 0 ? `${m}m${r}s` : `${r}s`);
+    }
+
+    function shareTimestamp() {
+      if (!currentEp) { showToast('Play a show first to share a timestamp!'); return; }
+      const cur = Math.floor(audio.currentTime || 0);
+      const u = new URL(window.location.origin + '/');
+      u.searchParams.set('ep', currentEp.id);
+      if (cur > 0) u.searchParams.set('t', formatShortTimeParam(cur));
+      const shareUrl = u.toString();
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(shareUrl).then(() => {
+          showToast(`🔗 Copied link at ${fmtTime(cur)}!`);
+        }).catch(() => {
+          prompt('Copy this timestamp link:', shareUrl);
+        });
+      } else {
+        prompt('Copy this timestamp link:', shareUrl);
+      }
+    }
+
+    function checkSharedUrlParams() {
+      const params = new URLSearchParams(window.location.search);
+      const epId = params.get('ep');
+      if (!epId) return;
+      const ep = episodes.find(e => e.id === epId);
+      if (!ep) return;
+      const tSec = parseTimeParam(params.get('t') || '');
+      pendingSharedClip = { ep, tSec };
+      const banner = document.getElementById('sharedBanner');
+      document.getElementById('sharedBannerText').innerHTML =
+        `<span class="otd-label">🔗 Shared Moment</span> <strong>${esc(displayTrackLabel(ep))}</strong>${tSec > 0 ? ` at <strong>${fmtTime(tSec)}</strong>` : ''}`;
+      banner.classList.add('show');
+    }
+
+    function playSharedClip() {
+      if (!pendingSharedClip) return;
+      const { ep, tSec } = pendingSharedClip;
+      document.getElementById('sharedBanner').classList.remove('show');
+      playEpisodeAt(ep.id, tSec);
+    }
+
+    function playEpisodeAt(id, startSec) {
+      const ep = episodes.find(e => e.id === id);
+      if (!ep) return;
+      if (currentEp && currentEp.id === ep.id) {
+        if (isFinite(startSec)) audio.currentTime = Math.max(0, startSec);
+        audio.play().catch(() => {});
+        return;
+      }
+      currentEp = ep;
+      ccCues = [];
+      audio.src = getAudioUrl(ep);
+      audio.playbackRate = SPEEDS[speedIdx];
+      audio.addEventListener('loadedmetadata', function onMeta() {
+        audio.removeEventListener('loadedmetadata', onMeta);
+        if (startSec > 0 && startSec < audio.duration - 5) audio.currentTime = startSec;
+        buildSegments30(ep, ccCues, audio.duration);
+      });
+      audio.play().catch(() => {});
+      document.getElementById('lcdTitle').textContent = displayTrackLabel(ep);
+      document.getElementById('lcdDate').textContent = ep.air_date || 'Archive';
+      document.getElementById('lcdSize').textContent = ep.size_mb ? `${ep.size_mb} MB` : 'MP3';
+      document.getElementById('ccBtn').disabled = !ep.has_vtt;
+      document.getElementById('ccBtn').classList.toggle('active', !!ep.has_vtt);
+      buildSegments30(ep, [], 9000);
+      loadEpisodeCues(ep);
+      rotateFaceArt(false);
+      updateMediaSession(ep);
+      updateCarUI();
+      renderPlaylist();
+      renderDeepList();
+    }
+
+    function setupOnThisDay() {
+      if (!episodes.length) return;
+      // Use Dallas / Central Time month & day
+      const parts = new Intl.DateTimeFormat('en-US', { timeZone: 'America/Chicago', month: '2-digit', day: '2-digit' }).formatToParts(new Date());
+      const mm = parts.find(p => p.type === 'month')?.value || '01';
+      const dd = parts.find(p => p.type === 'day')?.value || '01';
+      const todayKey = `${mm}-${dd}`;
+      const todayDoy = parseInt(mm, 10) * 31 + parseInt(dd, 10);
+
+      let exact = episodes.filter(e => (e.air_date || '').endsWith('-' + todayKey));
+      let pick = null;
+      let isExact = false;
+      if (exact.length) {
+        pick = exact[Math.floor(Math.random() * exact.length)];
+        isExact = true;
+      } else {
+        // Pick closest calendar month/day in the archive
+        let bestDist = 9999;
+        for (const ep of episodes) {
+          if (!ep.air_date || ep.air_date.length < 10) continue;
+          const m = parseInt(ep.air_date.slice(5, 7), 10);
+          const d = parseInt(ep.air_date.slice(8, 10), 10);
+          const diff = Math.abs((m * 31 + d) - todayDoy);
+          const wrapDist = Math.min(diff, 372 - diff);
+          if (wrapDist < bestDist) { bestDist = wrapDist; pick = ep; }
+        }
+      }
+      if (!pick) return;
+      onThisDayEp = pick;
+      const monthName = new Intl.DateTimeFormat('en-US', { timeZone: 'America/Chicago', month: 'short', day: 'numeric' }).format(new Date());
+      document.getElementById('otdLabel').textContent = isExact ? `📅 On This Day (${monthName})` : `📅 Closest to Today (${monthName})`;
+      document.getElementById('otdTitle').textContent = displayTrackLabel(pick);
+      document.getElementById('otdBanner').classList.add('show');
+    }
+
+    function playOnThisDay() {
+      if (onThisDayEp) playEpisode(onThisDayEp.id);
+    }
+
+    // Full-Text Transcript Search UI
+    function openTranscriptSearch() {
+      document.getElementById('searchModal').classList.add('open');
+      setTimeout(() => document.getElementById('txSearchInput').focus(), 60);
+    }
+    function closeTranscriptSearch() {
+      document.getElementById('searchModal').classList.remove('open');
+    }
+    function highlightQuery(text, q) {
+      const safe = esc(text);
+      const qEsc = q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      return safe.replace(new RegExp(`(${qEsc})`, 'gi'), '<mark>$1</mark>');
+    }
+    async function runTranscriptSearch() {
+      const q = (document.getElementById('txSearchInput').value || '').trim();
+      const meta = document.getElementById('txSearchMeta');
+      const box = document.getElementById('txSearchResults');
+      if (q.length < 2) { meta.textContent = 'Enter at least 2 characters to search.'; return; }
+      meta.textContent = `Searching full transcripts for "${q}"...`;
+      box.innerHTML = `<div class="empty">Scanning show transcripts...</div>`;
+      try {
+        const res = await fetch(`/api/search?q=${encodeURIComponent(q)}`);
+        const data = await res.json();
+        const hits = data.results || [];
+        meta.textContent = hits.length
+          ? `Found ${data.total_matches} match(es) across ${data.indexed_episodes} indexed shows (showing top ${hits.length}). Click any hit to jump there!`
+          : `No transcript matches found for "${q}" across ${data.indexed_episodes || 0} indexed shows.`;
+        if (!hits.length) { box.innerHTML = `<div class="empty">Try a different keyword, guest name, or topic.</div>`; return; }
+        box.innerHTML = hits.map(h => `
+          <div class="sr-item" onclick="jumpFromSearch('${h.id}', ${Math.max(0, (h.t || 0) - 2)})">
+            <div class="sr-head">
+              <span>${esc(h.title)}</span>
+              <span>${h.t > 0 ? '▶ ' + fmtTime(h.t) : '▶ Play Show'}</span>
+            </div>
+            <div class="sr-snip">${highlightQuery(h.snippet, q)}</div>
+          </div>
+        `).join('');
+      } catch {
+        meta.textContent = 'Search failed—please try again.';
+        box.innerHTML = '';
+      }
+    }
+    function jumpFromSearch(epId, sec) {
+      closeTranscriptSearch();
+      switchTab('player');
+      playEpisodeAt(epId, sec);
+      showToast(sec > 0 ? `Jumped to ${fmtTime(sec)}!` : 'Playing show!');
+    }
 
     async function loadFacePortraits() {
       try {
@@ -1030,6 +1415,8 @@
         resetAndRenderDeep();
         checkBackdoorRoute();
         loadFacePortraits();
+        setupOnThisDay();
+        checkSharedUrlParams();
       } catch {
         document.getElementById('plScroll').innerHTML = `<div class="empty">Could not load catalog.json.</div>`;
       }
