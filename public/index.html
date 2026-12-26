@@ -1512,16 +1512,36 @@
       `;
       const rowRect = rowEl.getBoundingClientRect();
       const panelRect = document.getElementById('tracklistPanel').getBoundingClientRect();
-      const popW = 340;
-      let left = panelRect.right + 14;
-      if (left + popW > window.innerWidth - 10) left = panelRect.left - popW - 14;
-      if (left < 10) left = Math.max(10, Math.min(window.innerWidth - popW - 10, rowRect.left + 24));
+      const gap = 12;
+      const availRight = window.innerWidth - panelRect.right - gap - 10;
+      const availLeft = panelRect.left - gap - 10;
+      let popW = 330;
+      let left;
+
+      if (availRight >= 210) {
+        // Strictly to the right of the tracklist, never overlapping it
+        popW = Math.min(340, availRight);
+        left = panelRect.right + gap;
+      } else if (availLeft >= 210) {
+        // Strictly to the left if right margin is too tight
+        popW = Math.min(340, availLeft);
+        left = panelRect.left - popW - gap;
+      } else {
+        // Very narrow screen: dock cleanly near the top-right without blocking the hovered row
+        popW = Math.min(320, window.innerWidth - 24);
+        left = Math.max(12, window.innerWidth - popW - 12);
+      }
+
       pop.style.width = `${popW}px`;
       pop.style.left = `${left}px`;
       pop.style.top = '0px';
       pop.classList.add('show');
       const popH = pop.offsetHeight || 160;
       let top = rowRect.top - 10;
+      if (availRight < 210 && availLeft < 210) {
+        // On very narrow viewports, place above or below the hovered row so it never covers the row
+        top = (rowRect.top > popH + 20) ? (rowRect.top - popH - 10) : (rowRect.bottom + 10);
+      }
       if (top + popH > window.innerHeight - 12) top = Math.max(12, window.innerHeight - popH - 12);
       pop.style.top = `${Math.max(12, top)}px`;
     }
