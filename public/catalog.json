@@ -1,7 +1,7 @@
 {
   "audio_base_url": "https://russmartin.stream/media",
-  "updated_at": "2026-12-26 20:30:23",
-  "count": 213,
+  "updated_at": "2026-12-27 15:32:00",
+  "count": 229,
   "episodes": [
     {
       "id": "owKudwX6x9A",
@@ -331,6 +331,28 @@
       "size_mb": 154.4,
       "duration_sec": 10099,
       "duration_str": "2:48:19",
+      "has_vtt": true
+    },
+    {
+      "id": "Z_zoItntgmY",
+      "air_date": "2002-03-08",
+      "original_title": "The Russ Martin Show 2002-03-08",
+      "title": "2002-03-08 — Rejected Bobbleheads, Larry North, and Adult Stars",
+      "subtitle": "Rejected Bobbleheads, Larry North, and Adult Stars",
+      "has_ai_notes": true,
+      "summary": "Russ shuts down JD's pitch for a series of Russ Martin bobblehead dolls, fields chaotic driving directions near Reunion Arena, and reacts to JD's news about a 9/11 firefighters documentary. The crew busts Russ for eating fries while training with Larry North, jokes about abstaining causing zits, and interviews a French-accented adult film veteran from Gangbangers 14. Later, JD reports on lycopene in tomato sauce, a \"My Party\" email virus, and a survey finding women in their late thirties prefer alone time over sex.",
+      "topics": [
+        "Bobblehead Dolls",
+        "Larry North",
+        "JD Ryan",
+        "9/11 Documentary",
+        "Adult Film Guest",
+        "Email Virus"
+      ],
+      "filename": "2002-03-08 - The Russ Martin Show [Z_zoItntgmY].mp3",
+      "size_mb": 158.8,
+      "duration_sec": 10392,
+      "duration_str": "2:53:12",
       "has_vtt": true
     },
     {
@@ -2166,6 +2188,248 @@
       "has_vtt": true
     },
     {
+      "id": "QF_b_zIuLIA",
+      "air_date": "2004-04-14",
+      "original_title": "The Russ Martin Show 2004-04-14",
+      "title": "2004-04-14 — Turkey Chili Farts and Short-Fuse Melon Bombs",
+      "subtitle": "Turkey Chili Farts and Short-Fuse Melon Bombs",
+      "has_ai_notes": true,
+      "summary": "Russ sets up \"skank\" as a blind-date escape code and suffers through foul \"turkey chili farts\" before caller Cody shares a Yahoo chat-room claim about a woman sleeping with Russ. The crew also mocks a bizarrely popular American Idol singer charting in the top 30, shares a George Jones quote from JD Ryan, and dissects suspicious audio clips while monitoring Gavin's office. Later, they recall nearly getting caught in the blast of short-fuse homemade explosives inside a melon and a monitor before cutting to Tom Leykis.",
+      "topics": [
+        "Turkey Chili",
+        "Yahoo Chat Rooms",
+        "American Idol",
+        "JD Ryan",
+        "Melon Explosives",
+        "Tom Leykis"
+      ],
+      "filename": "2004-04-14 - The Russ Martin Show [QF_b_zIuLIA].mp3",
+      "size_mb": 234.9,
+      "duration_sec": 15369,
+      "duration_str": "4:16:09",
+      "has_vtt": true
+    },
+    {
+      "id": "IpP-Ao4xCU8",
+      "air_date": "2004-04-15",
+      "original_title": "The Russ Martin Show 2004-04-15",
+      "title": "2004-04-15 — Rock-Throwing Gorilla Studies and Gavin's Paycheck",
+      "subtitle": "Rock-Throwing Gorilla Studies and Gavin's Paycheck",
+      "has_ai_notes": true,
+      "summary": "Russ ridicules a $95,000 study into a zoo gorilla escape—suggesting they just film another gorilla while throwing a $3 bag of rocks at it—before fielding a complaint from a mom driving her eight-year-old. Studio friction flares when Gavin looks at Russ's tax details over a $2,200 TV check and they hash out Gavin blowing up Lee's monitor. Later, an angry argument breaks out over Lee Harris and whether \"Eddie\" will call in before handing off to Tom Leykis.",
+      "topics": [
+        "Gorilla Escape",
+        "Gavin Spittle",
+        "Lee Harris",
+        "Gail Lightfoot",
+        "Detroit Crime",
+        "Tom Leykis"
+      ],
+      "filename": "2004-04-15 - The Russ Martin Show [IpP-Ao4xCU8].mp3",
+      "size_mb": 233.2,
+      "duration_sec": 15263,
+      "duration_str": "4:14:23",
+      "has_vtt": true
+    },
+    {
+      "id": "K7Fxgsu-6kg",
+      "air_date": "2004-04-16",
+      "original_title": "The Russ Martin Show 2004-04-16",
+      "title": "2004-04-16 — Smoking Chimps, Dry Hooters, and Cable Bills",
+      "subtitle": "Smoking Chimps, Dry Hooters, and Cable Bills",
+      "has_ai_notes": true,
+      "summary": "Russ opens with news of Paul McCartney spending $8,000 to send a stolen African chimpanzee home after a Chilean circus forced it to smoke and drink for 23 years. He then interviews a representative from the South Arlington Hooters about fighting to keep their beer license and compares the crackdown to FCC censorship. After traffic from Gail Lightfoot and a TV check settlement, the crew roasts KISS FM DJ Big Al over a delinquent cable bill stuffed with rep notes about his radio gig.",
+      "topics": [
+        "Paul McCartney",
+        "Chimpanzee Rescue",
+        "Arlington Hooters",
+        "FCC",
+        "Gail Lightfoot",
+        "Big Al's Cable Bill"
+      ],
+      "filename": "2004-04-16 - The Russ Martin Show [K7Fxgsu-6kg].mp3",
+      "size_mb": 234.9,
+      "duration_sec": 15376,
+      "duration_str": "4:16:16",
+      "has_vtt": true
+    },
+    {
+      "id": "dPE4wprJmQU",
+      "air_date": "2004-04-19",
+      "original_title": "The Russ Martin Show 2004-04-19",
+      "title": "2004-04-19 — Martial Arts Callers and Krav Maga Plots",
+      "subtitle": "Martial Arts Callers and Krav Maga Plots",
+      "has_ai_notes": true,
+      "summary": "The crew sings a Ross Perot parody song and debates whether Perot is the dancing old man in the Six Flags commercials alongside talk of architectural drawings and a Saturday visit. Later, a martial-arts caller named William tries to give self-defense tips against an aggressive girlfriend, sparking a crack-up when Russ mishears \"martial art\" as \"Marsha\" painting fences. Before wrapping up, the guys scheme to take private Krav Maga classes so all four of them can team up on \"Mona.\"",
+      "topics": [
+        "Ross Perot",
+        "Six Flags",
+        "Martial Arts",
+        "Krav Maga",
+        "Prank Callers",
+        "Mona"
+      ],
+      "filename": "2004-04-19 - The Russ Martin Show [dPE4wprJmQU].mp3",
+      "size_mb": 227.2,
+      "duration_sec": 14875,
+      "duration_str": "4:07:55",
+      "has_vtt": true
+    },
+    {
+      "id": "5njSwQB4Egw",
+      "air_date": "2004-04-20",
+      "original_title": "The Russ Martin Show 2004-04-20",
+      "title": "2004-04-20 — Indecency Wars, Aging Debates, and Mystery Girlfriends",
+      "subtitle": "Indecency Wars, Aging Debates, and Mystery Girlfriends",
+      "has_ai_notes": true,
+      "summary": "JD Ryan delivers news on how \"420\" became pot slang and updates the show on indecency foe attorney John Thompson—who previously swore at Dan on the air—filing FCC complaints after targeting Howard Stern. Russ and the studio crew trade blunt insults over men versus women aging, grooming, and post-baby bodies. Later, they pressure a guy whose secretive girlfriend makes \"giraffe ears\" with her hair, threatening to end the relationship if she refuses to come on the air before seven.",
+      "topics": [
+        "JD Ryan",
+        "FCC Indecency",
+        "Howard Stern",
+        "Pot Slang",
+        "Aging Debate",
+        "Mystery Girlfriend"
+      ],
+      "filename": "2004-04-20 - The Russ Martin Show [5njSwQB4Egw].mp3",
+      "size_mb": 220.4,
+      "duration_sec": 14424,
+      "duration_str": "4:00:24",
+      "has_vtt": true
+    },
+    {
+      "id": "nCPJlAKMDlk",
+      "air_date": "2004-04-22",
+      "original_title": "The Russ Martin Show 2004-04-22",
+      "title": "2004-04-22 — Toilet Cleaner Remedies and Hate-Listening Callers",
+      "subtitle": "Toilet Cleaner Remedies and Hate-Listening Callers",
+      "has_ai_notes": true,
+      "summary": "Following a caller's heated rant referencing Gordon Keith, Russ and Clo get a lesson from caller Brett on why you eat soap rather than induce vomiting after ingesting caustic toilet bowl cleaner. Russ pokes fun at Kirk Cameron's soul-saving website, then laughs with Dan about a furious woman who calls regularly just to tell Russ he sucks—comparing her to someone returning daily to a restaurant that gives her the \"grunts.\" Later, Russ confronts a tardy colleague whose excuse involves an eye exam and an FAA flight physical.",
+      "topics": [
+        "Gordon Keith",
+        "Poison Control",
+        "Kirk Cameron",
+        "Hate Listeners",
+        "Dan O'Malley",
+        "FAA Physical"
+      ],
+      "filename": "2004-04-22 - The Russ Martin Show [nCPJlAKMDlk].mp3",
+      "size_mb": 227.3,
+      "duration_sec": 14873,
+      "duration_str": "4:07:53",
+      "has_vtt": true
+    },
+    {
+      "id": "nz3ioc9CuGg",
+      "air_date": "2004-04-23",
+      "original_title": "The Russ Martin Show 2004-04-23",
+      "title": "2004-04-23 — Paris Hilton's DVD and Controlling Ex-Managers",
+      "subtitle": "Paris Hilton's DVD and Controlling Ex-Managers",
+      "has_ai_notes": true,
+      "summary": "Program director Gavin Spittle drops in to preview a Cowboys draft broadcast featuring Brad Sham and Troy Aikman that will preempt the Everett Newton Show, before the crew discusses Rick Salomon selling the Paris Hilton sex tape for a 45-minute DVD release. Later, a rambling female guest sits in for what gets dubbed the \"worst 45 minutes,\" talking about her controlling ex-fiancé and claiming ADD qualifies her for handicap parking. The show wraps with promos for the Cowboys draft party at Poncho's.",
+      "topics": [
+        "Gavin Spittle",
+        "Dallas Cowboys",
+        "Everett Newton",
+        "Paris Hilton",
+        "Studio Guest",
+        "ADD"
+      ],
+      "filename": "2004-04-23 - The Russ Martin Show [nz3ioc9CuGg].mp3",
+      "size_mb": 234.9,
+      "duration_sec": 15376,
+      "duration_str": "4:16:16",
+      "has_vtt": true
+    },
+    {
+      "id": "Gi60KQedC54",
+      "air_date": "2004-04-27",
+      "original_title": "The Russ Martin Show 2004-04-27",
+      "title": "2004-04-27 — Billy Joel Crashes and South Beach Bribes",
+      "subtitle": "Billy Joel Crashes and South Beach Bribes",
+      "has_ai_notes": true,
+      "summary": "Russ and the crew riff on Billy Joel's string of car crashes and Halle Berry filing for divorce from Eric Benét, launching a crude debate over why guys cheat on attractive wives. Later, Russ tries to bribe a reluctant buddy into a tanned, rollerblading, T-bag-wearing South Beach trip by offering to tear up a $2,100 check for a TV. The broadcast transitions into a Tom Leykis clip laying down rules about girlfriends going on solo vacations.",
+      "topics": [
+        "Billy Joel",
+        "Halle Berry",
+        "Eric Benet",
+        "South Beach",
+        "TV Check Bet",
+        "Tom Leykis"
+      ],
+      "filename": "2004-04-27 - The Russ Martin Show [Gi60KQedC54].mp3",
+      "size_mb": 234.3,
+      "duration_sec": 15329,
+      "duration_str": "4:15:29",
+      "has_vtt": true
+    },
+    {
+      "id": "DitcbhOxftI",
+      "air_date": "2004-04-28",
+      "original_title": "The Russ Martin Show 2004-04-28",
+      "title": "2004-04-28 — JD's Vacation Drama and Shirtless Techno Jabbing",
+      "subtitle": "JD's Vacation Drama and Shirtless Techno Jabbing",
+      "has_ai_notes": true,
+      "summary": "The crew hammers JD Ryan for caving and buying his girlfriend a vacation ticket after claiming he wouldn't let her go, even as Lauren tries to get them to lay off him. In the studio, things get bizarre when someone gets on his hands and knees shirtless over a techno beat to test whether his nipples poke out when jabbed. JD also plugs a Planet X appearance in Garland and reports on Sergeant Pat Tillman's game-worn NFL jersey turning up in an Arlington warehouse.",
+      "topics": [
+        "JD Ryan",
+        "Relationship Drama",
+        "Studio Stunt",
+        "Pat Tillman",
+        "Lauren",
+        "Arlington"
+      ],
+      "filename": "2004-04-28 - The Russ Martin Show [DitcbhOxftI].mp3",
+      "size_mb": 226.5,
+      "duration_sec": 14825,
+      "duration_str": "4:07:05",
+      "has_vtt": true
+    },
+    {
+      "id": "TqgSnAUSWQU",
+      "air_date": "2004-04-29",
+      "original_title": "The Russ Martin Show 2004-04-29",
+      "title": "2004-04-29 — Shotgun Scares, Therapy Calls, and No Karaoke",
+      "subtitle": "Shotgun Scares, Therapy Calls, and No Karaoke",
+      "has_ai_notes": true,
+      "summary": "A Fort Worth psychotherapist named Mark calls in to offer JD free counseling on trusting his girlfriend during her girls' trip to Mexico. Studio tension spikes when a security guard across the street reports a man outside with a shotgun, prompting a building lockdown while Russ assures Officer Mondo it isn't a radio bit and jokes about borrowing a backup gun. Later, Russ plans his upcoming bar without booths for his \"no-ass\" listeners and shoots down a caller's karaoke pitch.",
+      "topics": [
+        "Relationship Counseling",
+        "Shotgun Scare",
+        "Officer Mondo",
+        "Gavin Spittle",
+        "Russ's Bar",
+        "Karaoke"
+      ],
+      "filename": "2004-04-29 - The Russ Martin Show [TqgSnAUSWQU].mp3",
+      "size_mb": 229.2,
+      "duration_sec": 15004,
+      "duration_str": "4:10:04",
+      "has_vtt": true
+    },
+    {
+      "id": "SzacMeMQjaI",
+      "air_date": "2004-04-30",
+      "original_title": "The Russ Martin Show 2004-04-30",
+      "title": "2004-04-30 — Stadium Taxes, Mesereau Audio, and Rave Warnings",
+      "subtitle": "Stadium Taxes, Mesereau Audio, and Rave Warnings",
+      "has_ai_notes": true,
+      "summary": "Dan hands off a voicemail from Russ's disconnected line before Russ interviews a guest—who retired at 42—about a 15-year litigation battle tied to an empty anchor property and casino plans. The crew also criticizes the Cowboys' push to raise $400 million in public funds via hotel and rental-car taxes and plays clips of Michael Jackson with his new lawyer, Thomas Mesereau. JD Ryan closes with Planet X promos, a DPS warning on ecstasy and GHB at raves, and Viagra trends.",
+      "topics": [
+        "Dan O'Malley",
+        "Dallas Cowboys Stadium",
+        "Michael Jackson",
+        "Thomas Mesereau",
+        "JD Ryan",
+        "Rave Drugs"
+      ],
+      "filename": "2004-04-30 - The Russ Martin Show [SzacMeMQjaI].mp3",
+      "size_mb": 233.2,
+      "duration_sec": 15266,
+      "duration_str": "4:14:26",
+      "has_vtt": true
+    },
+    {
       "id": "JBrtrIuZ6Qk",
       "air_date": "2004-05-24",
       "original_title": "The Russ Martin Show 2004-05-24",
@@ -2936,6 +3200,94 @@
       "size_mb": 237.1,
       "duration_sec": 15513,
       "duration_str": "4:18:33",
+      "has_vtt": true
+    },
+    {
+      "id": "lLWML-zfANs",
+      "air_date": "2006-01-05",
+      "original_title": "The Russ Martin Show 2006-01-05",
+      "title": "2006-01-05 — David Lee Roth Debates and Leaf-Burning Fines",
+      "subtitle": "David Lee Roth Debates and Leaf-Burning Fines",
+      "has_ai_notes": true,
+      "summary": "Russ has Rob call CC Carpet to price short shag carpet before arguing with a caller who insists Russ must move to mornings because David Lee Roth doesn't fit the station's format. The guys also talk lap-band surgery and pizza cravings, then bicker loudly over drag-racing camera angles between two of Russ's own cars. Later, Russ shares how Lee Harris got ratted out by a neighbor for burning leaves and failed to talk his way out of a $2,000 ticket by name-dropping the police and fire parade.",
+      "topics": [
+        "David Lee Roth",
+        "Morning Radio",
+        "Lap Band Surgery",
+        "Drag Racing",
+        "Lee Harris",
+        "Fire Code Fine"
+      ],
+      "filename": "2006-01-05 - The Russ Martin Show [lLWML-zfANs].mp3",
+      "size_mb": 246.8,
+      "duration_sec": 16152,
+      "duration_str": "4:29:12",
+      "has_vtt": true
+    },
+    {
+      "id": "43jcFvrlzTo",
+      "air_date": "2006-01-06",
+      "original_title": "The Russ Martin Show 2006-01-06",
+      "title": "2006-01-06 — Broken Traffic Court Spanish and MySpace Antics",
+      "subtitle": "Broken Traffic Court Spanish and MySpace Antics",
+      "has_ai_notes": true,
+      "summary": "Russ and Everett read a listener email about Everett trying to tell a Spanish-speaking client her speeding ticket was dismissed using hilarious broken courtroom Spanish. The crew also grills a guy about his longest stretch of monogamy after he admits to asking 21-year-old MySpace users for boob shots and forwarding them to Clo. Later, Russ argues with Gavin over producer Rob taking extra side work for a 40% pay bump to deal with the IRS and support his family.",
+      "topics": [
+        "Everett Newton",
+        "Traffic Court",
+        "MySpace",
+        "Clo",
+        "Gavin Spittle",
+        "Producer Rob"
+      ],
+      "filename": "2006-01-06 - The Russ Martin Show [43jcFvrlzTo].mp3",
+      "size_mb": 236.2,
+      "duration_sec": 15455,
+      "duration_str": "4:17:35",
+      "has_vtt": true
+    },
+    {
+      "id": "OyMmE5OXwto",
+      "air_date": "2006-01-09",
+      "original_title": "The Russ Martin Show 2006-01-09",
+      "title": "2006-01-09 — Prodigy Millionaires, Bounty Hunters, and Bridge Landings",
+      "subtitle": "Prodigy Millionaires, Bounty Hunters, and Bridge Landings",
+      "has_ai_notes": true,
+      "summary": "Russ grills Rob over vacation plans before the crew debates a 21-year-old college star heading to the NFL as a multi-millionaire, clashing over natural talent versus relentless conditioning. They also discuss border enforcement, Mexico refusing to extradite criminal suspects, and whether 15 Cubans who landed on a Florida Keys Seven Mile Bridge piling legally reached \"dry land.\" The feed ends with a Tom Leykis fitness segment featuring a trainer and an unmotivated listener named Amy.",
+      "topics": [
+        "Producer Rob",
+        "NFL Draftee",
+        "Border Policy",
+        "Extradition",
+        "Florida Keys",
+        "Tom Leykis"
+      ],
+      "filename": "2006-01-09 - The Russ Martin Show [OyMmE5OXwto].mp3",
+      "size_mb": 245.9,
+      "duration_sec": 16093,
+      "duration_str": "4:28:13",
+      "has_vtt": true
+    },
+    {
+      "id": "Cofezsx6PAc",
+      "air_date": "2006-01-11",
+      "original_title": "The Russ Martin Show 2006-01-11",
+      "title": "2006-01-11 — Gavin's Late Passes and Bogus Airport Expose",
+      "subtitle": "Gavin's Late Passes and Bogus Airport Expose",
+      "has_ai_notes": true,
+      "summary": "The show kicks off with Rob tracking down a wrong number, trash-can fire damage to the console, and a 27-year-old North Dallas caller named Sheila flirting with Gavin. Later, the crew mocks a Channel 8 report about an unguarded DFW Airport transmitter, pointing out the ADF equipment has been obsolete for 20 years and questioning why reporters waited weeks to alert anyone. Russ also refuses to be a sponsor sideshow after having drinks with Rodney Anderson, discovers Gavin is cashing in signed \"get out of jail free\" late cards, and debates Middle East land politics.",
+      "topics": [
+        "Gavin Spittle",
+        "DFW Airport",
+        "Channel 8 News",
+        "Rodney Anderson",
+        "Trash Can Fire",
+        "Middle East Politics"
+      ],
+      "filename": "2006-01-11 - The Russ Martin Show [Cofezsx6PAc].mp3",
+      "size_mb": 234.1,
+      "duration_sec": 15325,
+      "duration_str": "4:15:25",
       "has_vtt": true
     },
     {
