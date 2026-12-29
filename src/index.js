@@ -87,11 +87,13 @@ export default {
 
       const qLower = qRaw.toLowerCase();
       const terms = qLower.split(/\s+/).filter((w) => w.length >= 2);
+      const escRe = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+      const termRegexes = terms.map((w) => new RegExp(escRe(w), "i"));
       const hits = [];
       let indexedCount = 0;
       const decoder = new TextDecoder();
 
-      for (const shardKey of shardKeys) {
+      outer: for (const shardKey of shardKeys) {
         const obj = await env.RMS_BUCKET.get(shardKey);
         if (!obj || !obj.body) continue;
         const reader = obj.body.getReader();
@@ -100,15 +102,19 @@ export default {
         while (true) {
           const { value, done } = await reader.read();
           if (value) buf += decoder.decode(value, { stream: true });
+          let startIdx = 0;
           let nlIdx;
-          while ((nlIdx = buf.indexOf("\n")) >= 0) {
-            const line = buf.slice(0, nlIdx);
-            buf = buf.slice(nlIdx + 1);
+          while ((nlIdx = buf.indexOf("\n", startIdx)) >= 0) {
+            const line = buf.slice(startIdx, nlIdx);
+            startIdx = nlIdx + 1;
             if (!line) continue;
             indexedCount++;
-            // Fast pre-check before JSON.parse so non-matching episodes cost ~0ms
-            const lineLow = line.toLowerCase();
-            if (!terms.every((w) => lineLow.includes(w))) continue;
+            // Fast regex pre-check on raw line (no 140MB toLowerCase allocation!)
+            let allMatch = true;
+            for (let i = 0; i < termRegexes.length; i++) {
+              if (!termRegexes[i].test(line)) { allMatch = false; break; }
+            }
+            if (!allMatch) continue;
             try {
               const ep = JSON.parse(line);
               let epHits = 0;
@@ -128,10 +134,15 @@ export default {
                 const snippet = (start > 0 ? "…" : "") + text.slice(start, end).trim() + (end < text.length ? "…" : "");
                 hits.push({ id: ep.id, air_date: ep.d, title: ep.t, t: ts, snippet, score });
                 epHits++;
-                if (epHits >= 3) break;
+                if (epHits >= 3 || hits.length >= 60) break;
               }
             } catch {}
+            if (hits.length >= 60) {
+              try { await reader.cancel(); } catch {}
+              break outer;
+            }
           }
+          buf = startIdx > 0 ? buf.slice(startIdx) : buf;
           if (done) break;
         }
       }
