@@ -1,14 +1,15 @@
-r"""Build a streaming NDJSON transcript search index (1 episode per line) and upload to R2."""
+r"""Build a streaming gzipped NDJSON transcript search index (1 episode per line) and upload to R2."""
+import gzip
 import json
 import re
 import subprocess
 from pathlib import Path
 
-ARCHIVE_DIR = Path(r"G:\My Drive\02_Media\Russ Martin Show")
+ARCHIVE_DIR = Path(r"Z:\My Drive\02_Media\Russ Martin Show")
 CAPTIONS_DIR = ARCHIVE_DIR / "captions"
 TRANSCRIPTS_DIR = ARCHIVE_DIR / "transcripts"
 CATALOG_PATH = Path(__file__).resolve().parent / "public" / "catalog.json"
-OUT_INDEX = Path(__file__).resolve().parent / ".search_chunks.ndjson"
+OUT_INDEX = Path(__file__).resolve().parent / ".search_chunks.ndjson.gz"
 BUCKET = "rms-archive"
 
 
@@ -74,7 +75,7 @@ def main() -> None:
     txt_count = 0
     total_eps = 0
 
-    with OUT_INDEX.open("w", encoding="utf-8") as f:
+    with gzip.open(OUT_INDEX, "wt", encoding="utf-8", compresslevel=6) as f:
         for ep in episodes:
             vid = ep["id"]
             vtt_file = CAPTIONS_DIR / f"{vid}.vtt"
@@ -94,19 +95,19 @@ def main() -> None:
                 total_eps += 1
 
     size_mb = OUT_INDEX.stat().st_size / (1024 * 1024)
-    print(f"Built streaming NDJSON index: {total_eps} episodes ({vtt_count} VTT, {txt_count} TXT) -> {size_mb:.2f} MB")
+    print(f"Built gzipped streaming NDJSON index: {total_eps} episodes ({vtt_count} VTT, {txt_count} TXT) -> {size_mb:.2f} MB")
 
     cmd = [
         "wrangler", "r2", "object", "put",
-        f"{BUCKET}/index/search_chunks.ndjson",
+        f"{BUCKET}/index/search_chunks.ndjson.gz",
         "--file", str(OUT_INDEX),
-        "--content-type", "application/x-ndjson; charset=utf-8",
+        "--content-type", "application/gzip",
         "--remote",
     ]
     res = subprocess.run(cmd, shell=True)
     if res.returncode != 0:
-        raise SystemExit("Failed to upload NDJSON search index to R2")
-    print("Uploaded index/search_chunks.ndjson to R2!")
+        raise SystemExit("Failed to upload gzipped NDJSON search index to R2")
+    print("Uploaded index/search_chunks.ndjson.gz to R2!")
 
 
 if __name__ == "__main__":

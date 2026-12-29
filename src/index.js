@@ -73,8 +73,13 @@ export default {
         return jsonResp({ query: qRaw, results: [], indexed_episodes: 0 });
       }
 
-      const obj = await env.RMS_BUCKET.get("index/search_chunks.ndjson");
-      if (!obj || !obj.body) {
+      let obj = await env.RMS_BUCKET.get("index/search_chunks.ndjson.gz");
+      let stream = obj && obj.body ? obj.body.pipeThrough(new DecompressionStream("gzip")) : null;
+      if (!stream) {
+        obj = await env.RMS_BUCKET.get("index/search_chunks.ndjson");
+        stream = obj && obj.body ? obj.body : null;
+      }
+      if (!stream) {
         return jsonResp({ query: qRaw, results: [], error: "Search index not uploaded yet" }, 503);
       }
 
@@ -83,7 +88,7 @@ export default {
       const hits = [];
       let indexedCount = 0;
 
-      const reader = obj.body.getReader();
+      const reader = stream.getReader();
       const decoder = new TextDecoder();
       let buf = "";
 
