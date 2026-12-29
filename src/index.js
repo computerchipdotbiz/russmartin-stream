@@ -73,61 +73,67 @@ export default {
         return jsonResp({ query: qRaw, results: [], indexed_episodes: 0 });
       }
 
-      let obj = await env.RMS_BUCKET.get("index/search_chunks.ndjson.gz");
-      let stream = obj && obj.body ? obj.body.pipeThrough(new DecompressionStream("gzip")) : null;
-      if (!stream) {
-        obj = await env.RMS_BUCKET.get("index/search_chunks.ndjson");
-        stream = obj && obj.body ? obj.body : null;
+      let shardKeys = [];
+      const manifestObj = await env.RMS_BUCKET.get("index/search_manifest.json");
+      if (manifestObj) {
+        try {
+          const manifest = await manifestObj.json();
+          if (Array.isArray(manifest.shards)) shardKeys = manifest.shards;
+        } catch {}
       }
-      if (!stream) {
-        return jsonResp({ query: qRaw, results: [], error: "Search index not uploaded yet" }, 503);
+      if (!shardKeys.length) {
+        shardKeys = ["index/search_chunks.ndjson"];
       }
 
       const qLower = qRaw.toLowerCase();
       const terms = qLower.split(/\s+/).filter((w) => w.length >= 2);
       const hits = [];
       let indexedCount = 0;
-
-      const reader = stream.getReader();
       const decoder = new TextDecoder();
-      let buf = "";
 
-      while (true) {
-        const { value, done } = await reader.read();
-        if (value) buf += decoder.decode(value, { stream: true });
-        let nlIdx;
-        while ((nlIdx = buf.indexOf("\n")) >= 0) {
-          const line = buf.slice(0, nlIdx);
-          buf = buf.slice(nlIdx + 1);
-          if (!line) continue;
-          indexedCount++;
-          // Fast pre-check before JSON.parse so non-matching episodes cost ~0ms
-          const lineLow = line.toLowerCase();
-          if (!terms.every((w) => lineLow.includes(w))) continue;
-          try {
-            const ep = JSON.parse(line);
-            let epHits = 0;
-            for (const [ts, text] of ep.c) {
-              const low = text.toLowerCase();
-              const exactIdx = low.indexOf(qLower);
-              let matchIdx = exactIdx;
-              let score = 0;
-              if (exactIdx >= 0) score = 10;
-              else if (terms.length > 1 && terms.every((w) => low.includes(w))) {
-                matchIdx = low.indexOf(terms[0]);
-                score = 5;
-              } else continue;
+      for (const shardKey of shardKeys) {
+        const obj = await env.RMS_BUCKET.get(shardKey);
+        if (!obj || !obj.body) continue;
+        const reader = obj.body.getReader();
+        let buf = "";
 
-              const start = Math.max(0, matchIdx - 70);
-              const end = Math.min(text.length, matchIdx + qRaw.length + 110);
-              const snippet = (start > 0 ? "…" : "") + text.slice(start, end).trim() + (end < text.length ? "…" : "");
-              hits.push({ id: ep.id, air_date: ep.d, title: ep.t, t: ts, snippet, score });
-              epHits++;
-              if (epHits >= 3) break;
-            }
-          } catch {}
+        while (true) {
+          const { value, done } = await reader.read();
+          if (value) buf += decoder.decode(value, { stream: true });
+          let nlIdx;
+          while ((nlIdx = buf.indexOf("\n")) >= 0) {
+            const line = buf.slice(0, nlIdx);
+            buf = buf.slice(nlIdx + 1);
+            if (!line) continue;
+            indexedCount++;
+            // Fast pre-check before JSON.parse so non-matching episodes cost ~0ms
+            const lineLow = line.toLowerCase();
+            if (!terms.every((w) => lineLow.includes(w))) continue;
+            try {
+              const ep = JSON.parse(line);
+              let epHits = 0;
+              for (const [ts, text] of ep.c) {
+                const low = text.toLowerCase();
+                const exactIdx = low.indexOf(qLower);
+                let matchIdx = exactIdx;
+                let score = 0;
+                if (exactIdx >= 0) score = 10;
+                else if (terms.length > 1 && terms.every((w) => low.includes(w))) {
+                  matchIdx = low.indexOf(terms[0]);
+                  score = 5;
+                } else continue;
+
+                const start = Math.max(0, matchIdx - 70);
+                const end = Math.min(text.length, matchIdx + qRaw.length + 110);
+                const snippet = (start > 0 ? "…" : "") + text.slice(start, end).trim() + (end < text.length ? "…" : "");
+                hits.push({ id: ep.id, air_date: ep.d, title: ep.t, t: ts, snippet, score });
+                epHits++;
+                if (epHits >= 3) break;
+              }
+            } catch {}
+          }
+          if (done) break;
         }
-        if (done) break;
       }
 
       hits.sort((a, b) => b.score - a.score || (a.air_date || "").localeCompare(b.air_date || ""));
