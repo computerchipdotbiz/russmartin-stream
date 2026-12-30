@@ -5,38 +5,41 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>RussMartin.Stream — Classic Archive Player</title>
   <meta name="description" content="Stream classic Russ Martin Show audio episodes with 30-minute segment tracking, AI show notes, Car Mode, cross-device sync, and live synced captions." />
-  <meta name="theme-color" content="#1e2329" />
+  <meta name="theme-color" content="#071a29" />
   <link rel="manifest" href="/manifest.json" />
   <link rel="alternate" type="application/rss+xml" title="The Russ Martin Show Archive" href="/rss.xml" />
   <link rel="icon" href="/icon.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="/icon.svg" />
   <style>
     :root {
-      --bg: #181b20;
-      --bg-grad-1: #282d36;
-      --bg-grad-2: #111318;
-      --silver-hi: #e8ecf0;
-      --silver-mid: #c5ccd4;
-      --silver-lo: #98a1ac;
-      --chrome-edge: #606973;
-      --bezel-top: #dce2e8;
-      --bezel-mid: #bcc4cd;
-      --bezel-bot: #949da8;
-      --lcd-top: #14181e;
-      --lcd-bot: #0a0c10;
-      --wing-top: #d6dce2;
-      --wing-bot: #adb6c0;
-      --wing-light-top: #dfe4e9;
-      --wing-light-bot: #bcc4cd;
-      --cyan: #ff9f1c;
-      --cyan-glow: rgba(255, 159, 28, 0.45);
-      --led-red: #ef4444;
-      --led-green: #22c55e;
-      --text: #eef3f8;
-      --muted: #9aa7b4;
-      --dark-text: #181d23;
-      --card: #1d2229;
-      --border: #48525e;
+      --bg: #07131e;
+      --bg-grad-1: #0c2b44;
+      --bg-grad-2: #040b12;
+      --silver-hi: #e2eef6;
+      --silver-mid: #b9ccd9;
+      --silver-lo: #89a0b3;
+      --chrome-edge: #3c627d;
+      --bezel-top: #d6e6f2;
+      --bezel-mid: #b1c6d6;
+      --bezel-bot: #859db0;
+      --lcd-top: #071520;
+      --lcd-bot: #030a10;
+      --wing-top: #cfe2ef;
+      --wing-bot: #9cb5c8;
+      --wing-light-top: #dcebf5;
+      --wing-light-bot: #b0c6d6;
+      --cyan: #00a8e8;
+      --cyan-hi: #38bdf8;
+      --cyan-glow: rgba(0, 168, 232, 0.48);
+      --neon: #39ff14;
+      --neon-glow: rgba(57, 255, 20, 0.42);
+      --led-red: #39ff14;
+      --led-green: #39ff14;
+      --text: #eaf6ff;
+      --muted: #8cb4ce;
+      --dark-text: #0c1b27;
+      --card: #0b1c2a;
+      --border: #1e4e6e;
     }
 
     * { box-sizing: border-box; }
@@ -44,9 +47,14 @@
       margin: 0;
       padding: 0;
       min-height: 100%;
-      background: radial-gradient(circle at 50% 0%, var(--bg-grad-1), var(--bg-grad-2) 75%);
+      background:
+        repeating-linear-gradient(0deg, rgba(0, 168, 232, 0.045) 0px, rgba(0, 168, 232, 0.045) 1px, transparent 1px, transparent 4px),
+        linear-gradient(90deg, rgba(0, 168, 232, 0.05) 1px, transparent 1px),
+        linear-gradient(rgba(0, 168, 232, 0.05) 1px, transparent 1px),
+        radial-gradient(circle at 50% 0%, var(--bg-grad-1), var(--bg-grad-2) 78%);
+      background-size: 100% 4px, 32px 32px, 32px 32px, 100% 100%;
       color: var(--text);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      font-family: Tahoma, Verdana, "Trebuchet MS", "Segoe UI", sans-serif;
       -webkit-font-smoothing: antialiased;
     }
     .shell {
@@ -55,19 +63,106 @@
       padding: 16px 14px 54px;
     }
 
-    /* Fancy Logo Header */
+    /* Early-2000s Y2K Logo Header + Neon LCD Marquee Ticker */
     .logo-wrap {
       text-align: center;
-      margin-bottom: 14px;
+      margin-bottom: 10px;
     }
     .logo-banner {
       max-width: 480px;
       width: 100%;
       height: auto;
-      border-radius: 11px;
-      border: 1px solid #485360;
-      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.48);
+      border-radius: 6px;
+      border-top: 2px solid #56d4ff;
+      border-left: 2px solid #38bdf8;
+      border-right: 2px solid #04253d;
+      border-bottom: 2px solid #021626;
+      box-shadow: 0 0 22px rgba(0, 168, 232, 0.35), 0 10px 26px rgba(0, 0, 0, 0.6);
       display: inline-block;
+    }
+    .y2k-ticker {
+      max-width: 860px;
+      margin: 0 auto 12px;
+      background: linear-gradient(180deg, #041524, #020b14);
+      border-top: 2px solid #082f4a;
+      border-left: 2px solid #082f4a;
+      border-right: 2px solid #1e6c99;
+      border-bottom: 2px solid #2885ba;
+      border-radius: 4px;
+      padding: 5px 10px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      overflow: hidden;
+      box-shadow: inset 0 2px 6px rgba(0,0,0,0.85), 0 0 12px rgba(0, 168, 232, 0.22);
+    }
+    .y2k-onair {
+      font-family: "Lucida Console", Consolas, monospace;
+      font-size: 0.68rem;
+      font-weight: 800;
+      color: #031507;
+      background: var(--neon);
+      padding: 2px 7px;
+      border-radius: 3px;
+      letter-spacing: 0.08em;
+      white-space: nowrap;
+      box-shadow: 0 0 10px var(--neon-glow);
+      animation: y2kBlink 1.6s steps(2, start) infinite;
+    }
+    @keyframes y2kBlink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.65; }
+    }
+    .y2k-marquee-wrap {
+      flex: 1;
+      overflow: hidden;
+      white-space: nowrap;
+      mask-image: linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent);
+    }
+    .y2k-marquee-track {
+      display: inline-block;
+      font-family: "Lucida Console", Consolas, monospace;
+      font-size: 0.72rem;
+      color: var(--neon);
+      text-shadow: 0 0 6px var(--neon-glow);
+      letter-spacing: 0.06em;
+      padding-left: 100%;
+      animation: y2kScroll 26s linear infinite;
+    }
+    .y2k-ticker:hover .y2k-marquee-track { animation-play-state: paused; }
+    @keyframes y2kScroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-100%); }
+    }
+    .y2k-badges {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 6px;
+      margin-top: 10px;
+    }
+    .y2k-badge {
+      display: inline-flex;
+      align-items: center;
+      font-family: "Lucida Console", Consolas, monospace;
+      font-size: 0.64rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      padding: 2px 7px;
+      border-radius: 2px;
+      background: linear-gradient(180deg, #0c3d61 0%, #07263d 50%, #051c2e 51%, #08304d 100%);
+      border-top: 1px solid #4cc9f0;
+      border-left: 1px solid #38bdf8;
+      border-right: 1px solid #02111d;
+      border-bottom: 1px solid #02111d;
+      color: #d8f3ff;
+      text-decoration: none;
+    }
+    .y2k-badge.neon {
+      color: var(--neon);
+      border-top-color: #6bff52;
+      border-left-color: #39ff14;
+      text-shadow: 0 0 6px var(--neon-glow);
     }
 
     /* Top Tabs & Utility Bar */
@@ -103,15 +198,33 @@
     .util-btn {
       font: inherit;
       cursor: pointer;
-      padding: 7px 12px;
-      border-radius: 8px;
-      font-size: 0.8rem;
-      font-weight: 600;
-      border: 1px solid #4d5866;
-      background: linear-gradient(180deg, #3c4550, #2a313a);
-      color: var(--text);
+      padding: 6px 12px;
+      border-radius: 4px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      border-top: 2px solid #4cc9f0;
+      border-left: 2px solid #38bdf8;
+      border-right: 2px solid #031c30;
+      border-bottom: 2px solid #021424;
+      background: linear-gradient(180deg, #16608c 0%, #0b4166 50%, #08304d 51%, #0d4a73 100%);
+      color: #eef9ff;
+      text-shadow: 0 1px 2px rgba(0,0,0,0.65);
+      box-shadow: 0 2px 10px rgba(0, 168, 232, 0.22);
     }
-    .util-btn:hover { filter: brightness(1.12); }
+    .util-btn:hover {
+      border-top-color: #7dff66;
+      border-left-color: var(--neon);
+      color: var(--neon);
+      text-shadow: 0 0 8px var(--neon-glow);
+      box-shadow: 0 0 14px var(--neon-glow);
+    }
+    .util-btn:active {
+      border-top: 2px solid #021424;
+      border-left: 2px solid #031c30;
+      border-right: 2px solid #38bdf8;
+      border-bottom: 2px solid #4cc9f0;
+      transform: translateY(1px);
+    }
 
     .view-panel { display: none; }
     .view-panel.active { display: block; }
@@ -145,13 +258,13 @@
       font-weight: 800;
       padding: 1px 5px;
       border-radius: 3px;
-      background: #181d23;
-      color: var(--cyan);
-      border: 1px solid rgba(255, 159, 28, 0.55);
+      background: #061824;
+      color: var(--neon);
+      border: 1px solid rgba(57, 255, 20, 0.55);
     }
     .pl-row.active .pl-cc-pill {
-      background: var(--cyan);
-      color: #14120c;
+      background: var(--neon);
+      color: #04130a;
     }
 
     /* Slide-Out Left Wing — brushed silver chrome matching Jam Box */
@@ -202,32 +315,34 @@
       gap: 7px;
     }
     .bottom-tracklist .wing-header {
-      background: linear-gradient(180deg, #252b33, #14181e);
-      color: #f3f6f9;
-      border: 1px solid #4c5662;
+      background: linear-gradient(180deg, #0b2d45, #061928);
+      color: var(--neon);
+      border: 1px solid #1f6a94;
       border-radius: 6px;
       padding: 7px 12px;
       letter-spacing: 0.1em;
+      text-shadow: 0 0 8px var(--neon-glow);
     }
     .bottom-tracklist .pl-scroll {
       max-height: 410px;
       font-size: 0.84rem;
-      background: #12161c;
-      border: 2px inset #4a535e;
+      background: #06131d;
+      border: 2px inset #1d577a;
       border-radius: 6px;
       padding: 4px 0;
     }
     .bottom-tracklist .pl-row {
       padding: 7px 14px;
       gap: 12px;
-      color: #dce3ec;
-      border-bottom: 1px solid rgba(255,255,255,0.05);
+      color: #cfe9f7;
+      border-bottom: 1px solid rgba(0, 168, 232, 0.1);
     }
-    .bottom-tracklist .pl-row:hover { background: rgba(255, 159, 28, 0.12); }
+    .bottom-tracklist .pl-row:hover { background: rgba(0, 168, 232, 0.18); }
     .bottom-tracklist .pl-row.active {
-      background: linear-gradient(90deg, rgba(255, 159, 28, 0.28), rgba(239, 68, 68, 0.18));
-      color: #ffd166;
+      background: linear-gradient(90deg, rgba(0, 168, 232, 0.34), rgba(57, 255, 20, 0.16));
+      color: var(--neon);
       font-weight: 700;
+      text-shadow: 0 0 8px var(--neon-glow);
     }
     .bottom-tracklist .pl-bottom {
       background: linear-gradient(180deg, #aeb6c0, #919aa5);
@@ -268,20 +383,20 @@
     }
     .seg-item:hover { background: rgba(18, 24, 30, 0.24); }
     .seg-item.active {
-      background: #18212a;
-      border-color: var(--cyan);
-      color: #eef6fb;
-      box-shadow: 0 0 10px rgba(24, 228, 245, 0.25);
+      background: #071e2e;
+      border-color: var(--neon);
+      color: #eef8ff;
+      box-shadow: 0 0 12px var(--neon-glow);
     }
     .seg-time {
       font-family: ui-monospace, Consolas, monospace;
       font-size: 0.68rem;
       font-weight: 800;
-      color: #0e3842;
+      color: #005b82;
       display: flex;
       justify-content: space-between;
     }
-    .seg-item.active .seg-time { color: var(--cyan); }
+    .seg-item.active .seg-time { color: var(--neon); }
     .seg-desc {
       font-size: 0.73rem;
       line-height: 1.32;
@@ -464,13 +579,13 @@
       width: 8px;
       height: 8px;
       border-radius: 50%;
-      background: #4b1d1d;
-      border: 1px solid #222;
+      background: #0d2b18;
+      border: 1px solid #163a24;
       transition: background 0.2s, box-shadow 0.2s;
     }
     .bb-led.on {
-      background: #ef4444;
-      box-shadow: 0 0 8px #ef4444;
+      background: var(--neon);
+      box-shadow: 0 0 10px var(--neon);
     }
     .bb-dial-wrap {
       flex: 1;
@@ -503,14 +618,14 @@
       align-items: center;
       pointer-events: none;
     }
-    .bb-dial-marks .dfw { color: var(--cyan); font-weight: 800; text-shadow: 0 0 6px var(--cyan-glow); }
+    .bb-dial-marks .dfw { color: var(--cyan-hi); font-weight: 800; text-shadow: 0 0 8px var(--cyan-glow); }
     .cyan-fill {
       position: absolute;
       left: 0; top: 0; bottom: 0;
       width: 0%;
-      background: linear-gradient(90deg, rgba(255, 159, 28, 0.14), rgba(239, 68, 68, 0.35));
-      border-right: 3px solid #ef4444;
-      box-shadow: 0 0 10px rgba(239, 68, 68, 0.75);
+      background: linear-gradient(90deg, rgba(0, 168, 232, 0.24), rgba(57, 255, 20, 0.34));
+      border-right: 3px solid var(--neon);
+      box-shadow: 0 0 12px var(--neon-glow);
       pointer-events: none;
     }
     .cyan-range {
@@ -637,7 +752,8 @@
       align-items: center;
       font-family: "Cascadia Mono", Consolas, ui-monospace, monospace;
       font-size: 0.78rem;
-      color: #ffd166;
+      color: var(--neon);
+      text-shadow: 0 0 8px var(--neon-glow);
       font-weight: 700;
     }
     #spectrumCanvas {
@@ -718,9 +834,10 @@
     .lcd-track-title {
       font-family: "Cascadia Mono", Consolas, ui-monospace, monospace;
       font-size: 0.74rem;
-      color: #ffd166;
-      background: #0d1015;
-      border: 1px solid #3c4550;
+      color: var(--neon);
+      text-shadow: 0 0 7px var(--neon-glow);
+      background: #06131d;
+      border: 1px solid #1b5c80;
       border-radius: 4px;
       padding: 4px 7px;
       white-space: nowrap;
@@ -762,10 +879,10 @@
     .hu-btn:active { transform: translateY(1px); }
     .hu-btn.wide { font-size: 0.68rem; }
     .hu-btn.active {
-      background: linear-gradient(180deg, #ffd166, #f59e0b);
-      color: #14120c;
-      border-color: #b45309;
-      box-shadow: 0 0 8px var(--cyan-glow);
+      background: linear-gradient(180deg, #5cff3b, #22c55e);
+      color: #041608;
+      border-color: #15803d;
+      box-shadow: 0 0 10px var(--neon-glow);
     }
     .hu-dur {
       font-family: ui-monospace, Consolas, monospace;
@@ -833,13 +950,16 @@
     /* Hover Popout Card */
     .hover-popout {
       position: fixed; z-index: 90; width: 320px; max-width: calc(100vw - 24px);
-      background: #192027; border: 2px solid var(--cyan); border-radius: 11px;
-      padding: 13px 15px; box-shadow: 0 14px 36px rgba(0, 0, 0, 0.7);
+      background: linear-gradient(180deg, #0c2c45, #061826);
+      border-top: 2px solid #4cc9f0; border-left: 2px solid #38bdf8;
+      border-right: 2px solid #042036; border-bottom: 2px solid #031626;
+      border-radius: 5px;
+      padding: 13px 15px; box-shadow: 0 0 20px rgba(0, 168, 232, 0.3), 0 14px 36px rgba(0, 0, 0, 0.78);
       pointer-events: none; opacity: 0; transform: translateY(4px);
       transition: opacity 0.14s ease, transform 0.14s ease;
     }
     .hover-popout.show { opacity: 1; transform: translateY(0); }
-    .hp-date { font-family: ui-monospace, Consolas, monospace; font-size: 0.74rem; font-weight: 700; color: var(--cyan); margin-bottom: 4px; display: flex; justify-content: space-between; }
+    .hp-date { font-family: "Lucida Console", Consolas, monospace; font-size: 0.74rem; font-weight: 700; color: var(--neon); text-shadow: 0 0 6px var(--neon-glow); margin-bottom: 4px; display: flex; justify-content: space-between; }
     .hp-title { font-size: 0.92rem; font-weight: 700; color: #fff; margin-bottom: 6px; line-height: 1.3; }
     .hp-summary { font-size: 0.8rem; color: #d5e0ea; line-height: 1.48; margin-bottom: 8px; }
     .hp-topics { display: flex; flex-wrap: wrap; gap: 5px; }
@@ -939,7 +1059,7 @@
       margin-bottom: 4px;
     }
     .sr-snip { font-size: 0.84rem; color: #dbe5ef; line-height: 1.42; }
-    .sr-snip mark { background: rgba(24, 228, 245, 0.28); color: #fff; border-radius: 3px; padding: 0 2px; }
+    .sr-snip mark { background: rgba(57, 255, 20, 0.28); color: #39ff14; border-radius: 2px; padding: 0 2px; font-weight: 700; }
 
     /* About Footer */
     .site-footer {
@@ -1035,6 +1155,14 @@
     <!-- Fancy Logo Banner -->
     <div class="logo-wrap">
       <img src="/logo.png" alt="RussMartin.Stream" class="logo-banner" />
+    </div>
+
+    <!-- Early-2000s Neon LCD Ticker Strip -->
+    <div class="y2k-ticker">
+      <span class="y2k-onair">● ON AIR</span>
+      <div class="y2k-marquee-wrap">
+        <span class="y2k-marquee-track">★ WELCOME TO RUSSMARTIN.STREAM — DFW 105.3 LIVE &amp; 97.1 THE EAGLE CLASSIC BROADCAST ARCHIVE ★ FULL-TEXT TRANSCRIPT SEARCH ONLINE ★ 128 KBPS STEREO MP3 STREAMING ★ SYNC ACROSS PHONE &amp; CAR ★</span>
+      </div>
     </div>
 
     <!-- Top Utility Bar (Deep Dive hidden behind #deep / ?deep=1 backdoor) -->
@@ -1213,6 +1341,12 @@
             <a href="javascript:void(0)" onclick="openTranscriptSearch()">🔎 Search Full Transcripts</a>
             &nbsp;&middot;&nbsp;
             <span>New shows &amp; transcripts added regularly</span>
+          </div>
+          <div class="y2k-badges">
+            <span class="y2k-badge neon">★ EST. 2002 ARCHIVE</span>
+            <span class="y2k-badge">128 KBPS STEREO MP3</span>
+            <a class="y2k-badge" href="/rss.xml" target="_blank" rel="noopener">RSS 2.0 XML</a>
+            <span class="y2k-badge">BEST VIEWED IN 1024×768</span>
           </div>
         </footer>
       </div>
@@ -1669,7 +1803,7 @@
         for (let b = 0; b < blocks; b++) {
           const y = h - (b + 1) * (segH + gap);
           specCtx.fillStyle = playing
-            ? (b >= 4 ? '#ef4444' : (b >= 2 ? '#ff9f1c' : '#22c55e'))
+            ? (b >= 4 ? '#39ff14' : (b >= 2 ? '#38bdf8' : '#0088cc'))
             : 'rgba(130, 145, 160, 0.22)';
           specCtx.fillRect(x, y, barW, segH);
         }
