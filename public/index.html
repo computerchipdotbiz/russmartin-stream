@@ -1522,7 +1522,11 @@
       meta.textContent = `Searching full transcripts for "${q}"...`;
       box.innerHTML = `<div class="empty">Scanning show transcripts...</div>`;
       try {
-        const res = await fetch(`/api/search?q=${encodeURIComponent(q)}`);
+        let res = await fetch(`/api/search?q=${encodeURIComponent(q)}`);
+        if (!res.ok) {
+          res = await fetch(`/api/search?q=${encodeURIComponent(q)}`);
+        }
+        if (!res.ok) throw new Error('HTTP ' + res.status);
         const data = await res.json();
         const hits = data.results || [];
         meta.textContent = hits.length

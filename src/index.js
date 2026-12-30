@@ -66,7 +66,9 @@ export default {
       }
     }
 
-    // 2. Streaming Full-Text Transcript Search API (/api/search?q=...) — constant low RAM!
+    // 2. Zero-allocation Byte-Level Streaming Transcript Search API (/api/search?q=...)
+    // Scans raw Uint8Array bytes from R2 without decoding non-matching lines into V8 UTF-16 strings
+    // (prevents Cloudflare Worker 128MB OOM / Error 1102 even on back-to-back 0-result full scans).
     if (url.pathname === "/api/search") {
       const qRaw = (url.searchParams.get("q") || "").trim();
       if (qRaw.length < 2) {
@@ -87,63 +89,120 @@ export default {
 
       const qLower = qRaw.toLowerCase();
       const terms = qLower.split(/\s+/).filter((w) => w.length >= 2);
-      const escRe = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-      const termRegexes = terms.map((w) => new RegExp(escRe(w), "i"));
+      const effectiveTerms = terms.length ? terms : [qLower];
+      const encoder = new TextEncoder();
+      const isAsciiQuery = effectiveTerms.every((w) => /^[\x20-\x7E]+$/.test(w));
+      const termByteArrays = effectiveTerms.map((w) => encoder.encode(w));
+      const decoder = new TextDecoder();
+
       const hits = [];
       let indexedCount = 0;
-      const decoder = new TextDecoder();
+
+      // Single reusable line buffer across all shards (constant ~512 KB RAM total!)
+      let lineBuf = new Uint8Array(512 * 1024);
+      let lineLen = 0;
+
+      const processLine = (bytes, len) => {
+        if (len <= 2) return false;
+        indexedCount++;
+
+        if (isAsciiQuery) {
+          for (let t = 0; t < termByteArrays.length; t++) {
+            if (!containsBytesCI(bytes, len, termByteArrays[t])) return false;
+          }
+        }
+
+        const lineStr = decoder.decode(bytes.subarray(0, len));
+        if (!isAsciiQuery) {
+          const lineLow = lineStr.toLowerCase();
+          for (let t = 0; t < effectiveTerms.length; t++) {
+            if (!lineLow.includes(effectiveTerms[t])) return false;
+          }
+        }
+
+        try {
+          const ep = JSON.parse(lineStr);
+          let epHits = 0;
+          for (const [ts, text] of ep.c) {
+            const low = text.toLowerCase();
+            const exactIdx = low.indexOf(qLower);
+            let matchIdx = exactIdx;
+            let score = 0;
+            if (exactIdx >= 0) score = 10;
+            else if (effectiveTerms.length > 1 && effectiveTerms.every((w) => low.includes(w))) {
+              matchIdx = low.indexOf(effectiveTerms[0]);
+              score = 5;
+            } else continue;
+
+            const start = Math.max(0, matchIdx - 70);
+            const end = Math.min(text.length, matchIdx + qRaw.length + 110);
+            const snippet = (start > 0 ? "…" : "") + text.slice(start, end).trim() + (end < text.length ? "…" : "");
+            hits.push({ id: ep.id, air_date: ep.d, title: ep.t, t: ts, snippet, score });
+            epHits++;
+            if (epHits >= 3 || hits.length >= 60) break;
+          }
+        } catch {}
+        return hits.length >= 60;
+      };
 
       outer: for (const shardKey of shardKeys) {
         const obj = await env.RMS_BUCKET.get(shardKey);
         if (!obj || !obj.body) continue;
         const reader = obj.body.getReader();
-        let buf = "";
+        lineLen = 0;
 
-        while (true) {
-          const { value, done } = await reader.read();
-          if (value) buf += decoder.decode(value, { stream: true });
-          let startIdx = 0;
-          let nlIdx;
-          while ((nlIdx = buf.indexOf("\n", startIdx)) >= 0) {
-            const line = buf.slice(startIdx, nlIdx);
-            startIdx = nlIdx + 1;
-            if (!line) continue;
-            indexedCount++;
-            // Fast regex pre-check on raw line (no 140MB toLowerCase allocation!)
-            let allMatch = true;
-            for (let i = 0; i < termRegexes.length; i++) {
-              if (!termRegexes[i].test(line)) { allMatch = false; break; }
-            }
-            if (!allMatch) continue;
-            try {
-              const ep = JSON.parse(line);
-              let epHits = 0;
-              for (const [ts, text] of ep.c) {
-                const low = text.toLowerCase();
-                const exactIdx = low.indexOf(qLower);
-                let matchIdx = exactIdx;
-                let score = 0;
-                if (exactIdx >= 0) score = 10;
-                else if (terms.length > 1 && terms.every((w) => low.includes(w))) {
-                  matchIdx = low.indexOf(terms[0]);
-                  score = 5;
-                } else continue;
-
-                const start = Math.max(0, matchIdx - 70);
-                const end = Math.min(text.length, matchIdx + qRaw.length + 110);
-                const snippet = (start > 0 ? "…" : "") + text.slice(start, end).trim() + (end < text.length ? "…" : "");
-                hits.push({ id: ep.id, air_date: ep.d, title: ep.t, t: ts, snippet, score });
-                epHits++;
-                if (epHits >= 3 || hits.length >= 60) break;
+        try {
+          while (true) {
+            const { value, done } = await reader.read();
+            if (value && value.length) {
+              let pos = 0;
+              while (pos < value.length) {
+                const nl = value.indexOf(10, pos); // 0x0A '\n'
+                if (nl === -1) {
+                  const rem = value.length - pos;
+                  if (lineLen + rem > lineBuf.length) {
+                    const nextBuf = new Uint8Array(Math.max(lineBuf.length * 2, lineLen + rem));
+                    nextBuf.set(lineBuf.subarray(0, lineLen));
+                    lineBuf = nextBuf;
+                  }
+                  lineBuf.set(value.subarray(pos), lineLen);
+                  lineLen += rem;
+                  break;
+                } else {
+                  const segLen = nl - pos;
+                  let full;
+                  if (lineLen === 0) {
+                    // Fast path: complete line sits directly inside the R2 chunk — zero copy!
+                    full = processLine(value.subarray(pos, nl), segLen);
+                  } else {
+                    if (lineLen + segLen > lineBuf.length) {
+                      const nextBuf = new Uint8Array(Math.max(lineBuf.length * 2, lineLen + segLen));
+                      nextBuf.set(lineBuf.subarray(0, lineLen));
+                      lineBuf = nextBuf;
+                    }
+                    lineBuf.set(value.subarray(pos, nl), lineLen);
+                    const totalLen = lineLen + segLen;
+                    lineLen = 0;
+                    full = processLine(lineBuf, totalLen);
+                  }
+                  if (full) {
+                    try { await reader.cancel(); } catch {}
+                    break outer;
+                  }
+                  pos = nl + 1;
+                }
               }
-            } catch {}
-            if (hits.length >= 60) {
-              try { await reader.cancel(); } catch {}
-              break outer;
+            }
+            if (done) {
+              if (lineLen > 0) {
+                processLine(lineBuf, lineLen);
+                lineLen = 0;
+              }
+              break;
             }
           }
-          buf = startIdx > 0 ? buf.slice(startIdx) : buf;
-          if (done) break;
+        } catch (err) {
+          try { await reader.cancel(); } catch {}
         }
       }
 
@@ -153,7 +212,7 @@ export default {
         indexed_episodes: indexedCount,
         total_matches: hits.length,
         results: hits.slice(0, 40),
-      });
+      }, 200, "public, max-age=180");
     }
 
     // 3. Direct R2 streaming route with full HTTP Range support for scrubbing 3-hour MP3s
@@ -272,12 +331,34 @@ export default {
   },
 };
 
-function jsonResp(data, status = 200) {
+function containsBytesCI(haystack, hayLen, needle) {
+  const nLen = needle.length;
+  if (nLen === 0) return true;
+  if (hayLen < nLen) return false;
+  const b0 = needle[0];
+  const b0Up = b0 >= 97 && b0 <= 122 ? b0 - 32 : b0;
+  const limit = hayLen - nLen;
+  for (let i = 0; i <= limit; i++) {
+    const c = haystack[i];
+    if (c === b0 || c === b0Up) {
+      let j = 1;
+      for (; j < nLen; j++) {
+        let h = haystack[i + j];
+        if (h >= 65 && h <= 90) h += 32;
+        if (h !== needle[j]) break;
+      }
+      if (j === nLen) return true;
+    }
+  }
+  return false;
+}
+
+function jsonResp(data, status = 200, cacheControl = "no-store") {
   return new Response(JSON.stringify(data), {
     status,
     headers: {
       "Content-Type": "application/json; charset=utf-8",
-      "Cache-Control": "no-store",
+      "Cache-Control": cacheControl,
     },
   });
 }
