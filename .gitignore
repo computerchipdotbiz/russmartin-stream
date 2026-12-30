@@ -7,3 +7,8 @@
 node_modules/
 __pycache__/
 *.pyc
+
+.search_chunks*
+.search_manifest.json
+.search_ep_offsets.json
+.search_inv/

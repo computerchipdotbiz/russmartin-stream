@@ -1,16 +1,31 @@
-r"""Build deduplicated uncompressed NDJSON search shards (<=120 MB each) and upload to R2."""
+r"""Build deduplicated NDJSON search shards + prefix-bucket inverted index for instant Workers search."""
 import json
 import re
 import subprocess
+from collections import defaultdict
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
-ARCHIVE_DIR = Path(r"Z:\My Drive\02_Media\Russ Martin Show")
+# Auto-detect Google Drive mount (DigitalArthas = Z:\My Drive, Laptop = G:\My Drive)
+_Z_DIR = Path(r"Z:\My Drive\02_Media\Russ Martin Show")
+_G_DIR = Path(r"G:\My Drive\02_Media\Russ Martin Show")
+ARCHIVE_DIR = _Z_DIR if _Z_DIR.exists() else _G_DIR
 CAPTIONS_DIR = ARCHIVE_DIR / "captions"
 TRANSCRIPTS_DIR = ARCHIVE_DIR / "transcripts"
 CATALOG_PATH = Path(__file__).resolve().parent / "public" / "catalog.json"
 WORK_DIR = Path(__file__).resolve().parent
+INV_DIR = WORK_DIR / ".search_inv"
 BUCKET = "rms-archive"
-MAX_SHARD_BYTES = 120 * 1024 * 1024  # 120 MB uncompressed per shard (well under 300 MiB Wrangler cap)
+MAX_SHARD_BYTES = 120 * 1024 * 1024  # 120 MB uncompressed per shard
+WORD_RE = re.compile(r"[a-z0-9]{2,}")
+
+
+def inv_bucket_key(word: str) -> str:
+    c0 = ord(word[0])
+    if 97 <= c0 <= 122:
+        c1 = ord(word[1]) if len(word) >= 2 else 97
+        return f"{word[0]}{c1 % 4}"
+    return "other"
 
 
 def parse_vtt_ts(ts: str) -> int:
@@ -50,7 +65,6 @@ def chunk_vtt(vtt_text: str, window_sec: int = 60) -> list[list]:
             low = cleaned.lower()
             if low in recent_lines:
                 continue
-            # Also skip if it's a prefix/suffix of the immediately previous line
             if recent_lines and (low in recent_lines[-1] or recent_lines[-1] in low):
                 if len(low) <= len(recent_lines[-1]):
                     continue
@@ -82,7 +96,7 @@ def chunk_plain_txt(txt: str, chunk_chars: int = 600) -> list[list]:
     return [[0, clean[i : i + chunk_chars].strip()] for i in range(0, len(clean), chunk_chars) if clean[i : i + chunk_chars].strip()]
 
 
-def upload_r2(local_path: Path, r2_key: str, content_type: str) -> None:
+def upload_r2(local_path: Path, r2_key: str, content_type: str) -> str:
     cmd = [
         "wrangler", "r2", "object", "put",
         f"{BUCKET}/{r2_key}",
@@ -90,9 +104,10 @@ def upload_r2(local_path: Path, r2_key: str, content_type: str) -> None:
         "--content-type", content_type,
         "--remote",
     ]
-    res = subprocess.run(cmd, shell=True)
+    res = subprocess.run(cmd, shell=True, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
     if res.returncode != 0:
-        raise SystemExit(f"Failed to upload {r2_key} to R2")
+        raise RuntimeError(f"Failed to upload {r2_key}: {res.stderr.strip()}")
+    return r2_key
 
 
 def main() -> None:
@@ -108,8 +123,13 @@ def main() -> None:
     shard_idx = 0
     cur_bytes = 0
     cur_path = WORK_DIR / f".search_chunks_{shard_idx}.ndjson"
-    cur_file = cur_path.open("w", encoding="utf-8")
+    cur_file = cur_path.open("wb")
     shard_paths.append(cur_path)
+
+    # ep_offsets[ep_idx] = [shard_idx, byte_offset, byte_len]
+    ep_offsets: list[list[int]] = []
+    # buckets[bucket_key][word] = [ep_idx, ...]
+    buckets: dict[str, dict[str, list[int]]] = defaultdict(lambda: defaultdict(list))
 
     try:
         for ep in episodes:
@@ -127,24 +147,49 @@ def main() -> None:
                     txt_count += 1
             if chunks:
                 rec = {"id": vid, "d": ep.get("air_date", ""), "t": ep.get("title", ""), "c": chunks}
-                line = json.dumps(rec, separators=(",", ":"), ensure_ascii=False) + "\n"
-                line_bytes = len(line.encode("utf-8"))
-                if cur_bytes > 0 and cur_bytes + line_bytes > MAX_SHARD_BYTES:
+                line_bytes = (json.dumps(rec, separators=(",", ":"), ensure_ascii=False) + "\n").encode("utf-8")
+                if cur_bytes > 0 and cur_bytes + len(line_bytes) > MAX_SHARD_BYTES:
                     cur_file.close()
                     shard_idx += 1
                     cur_bytes = 0
                     cur_path = WORK_DIR / f".search_chunks_{shard_idx}.ndjson"
-                    cur_file = cur_path.open("w", encoding="utf-8")
+                    cur_file = cur_path.open("wb")
                     shard_paths.append(cur_path)
-                cur_file.write(line)
-                cur_bytes += line_bytes
+
+                ep_idx = total_eps
+                ep_offsets.append([shard_idx, cur_bytes, len(line_bytes) - 1])  # exclude trailing \n
+                cur_file.write(line_bytes)
+                cur_bytes += len(line_bytes)
                 total_eps += 1
+
+                # Index unique words in this episode (title + chunks)
+                seen_words = set(WORD_RE.findall((ep.get("title", "") + " " + " ".join(c[1] for c in chunks)).lower()))
+                for w in seen_words:
+                    if len(w) > 32:
+                        continue
+                    buckets[inv_bucket_key(w)][w].append(ep_idx)
     finally:
         cur_file.close()
 
     total_mb = sum(p.stat().st_size for p in shard_paths) / (1024 * 1024)
-    print(f"Built {len(shard_paths)} deduplicated NDJSON shard(s): {total_eps} episodes ({vtt_count} VTT, {txt_count} TXT) -> {total_mb:.2f} MB total")
+    print(f"Built {len(shard_paths)} NDJSON shard(s): {total_eps} episodes ({vtt_count} VTT, {txt_count} TXT) -> {total_mb:.2f} MB")
 
+    # Write ep_offsets.json and inverted index buckets
+    INV_DIR.mkdir(parents=True, exist_ok=True)
+    offsets_path = WORK_DIR / ".search_ep_offsets.json"
+    offsets_path.write_text(json.dumps(ep_offsets, separators=(",", ":")), encoding="utf-8")
+
+    inv_files: list[tuple[Path, str]] = []
+    inv_bytes = 0
+    for bkey, word_map in sorted(buckets.items()):
+        p = INV_DIR / f"{bkey}.json"
+        raw = json.dumps(word_map, separators=(",", ":"), ensure_ascii=False)
+        p.write_text(raw, encoding="utf-8")
+        inv_bytes += len(raw.encode("utf-8"))
+        inv_files.append((p, f"index/inv/{bkey}.json"))
+    print(f"Built {len(inv_files)} inverted index buckets ({inv_bytes / (1024 * 1024):.2f} MB total) + ep_offsets.json ({offsets_path.stat().st_size / 1024:.1f} KB)")
+
+    # Upload shards sequentially (large files)
     shard_keys = []
     for i, p in enumerate(shard_paths):
         key = f"index/search_chunks_{i}.ndjson"
@@ -152,13 +197,27 @@ def main() -> None:
         upload_r2(p, key, "application/x-ndjson; charset=utf-8")
         shard_keys.append(key)
 
+    # Upload ep_offsets.json + all inverted buckets in parallel
+    print(f"Uploading {len(inv_files) + 1} inverted index files to R2 (8 parallel workers)...")
+    tasks = [(offsets_path, "index/ep_offsets.json", "application/json; charset=utf-8")] + [
+        (p, key, "application/json; charset=utf-8") for p, key in inv_files
+    ]
+    done = 0
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        futs = [pool.submit(upload_r2, p, k, ct) for p, k, ct in tasks]
+        for fut in as_completed(futs):
+            fut.result()
+            done += 1
+            if done % 25 == 0 or done == len(tasks):
+                print(f"  Uploaded {done}/{len(tasks)} index files...")
+
     manifest_path = WORK_DIR / ".search_manifest.json"
     manifest_path.write_text(
-        json.dumps({"shards": shard_keys, "episodes": total_eps}, indent=2),
+        json.dumps({"shards": shard_keys, "episodes": total_eps, "inverted": True}, indent=2),
         encoding="utf-8",
     )
     upload_r2(manifest_path, "index/search_manifest.json", "application/json; charset=utf-8")
-    print(f"Uploaded index/search_manifest.json ({len(shard_keys)} shards) to R2!")
+    print(f"Uploaded index/search_manifest.json ({len(shard_keys)} shards, inverted=True) to R2!")
 
 
 if __name__ == "__main__":
