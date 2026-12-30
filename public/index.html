@@ -69,16 +69,22 @@
       margin-bottom: 10px;
     }
     .logo-banner {
-      max-width: 480px;
+      max-width: 720px;
       width: 100%;
       height: auto;
-      border-radius: 6px;
-      border-top: 2px solid #56d4ff;
-      border-left: 2px solid #38bdf8;
-      border-right: 2px solid #04253d;
-      border-bottom: 2px solid #021626;
-      box-shadow: 0 0 22px rgba(0, 168, 232, 0.35), 0 10px 26px rgba(0, 0, 0, 0.6);
+      border-radius: 16px;
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      box-shadow:
+        0 0 28px rgba(0, 168, 232, 0.28),
+        0 12px 30px rgba(0, 0, 0, 0.65);
+      -webkit-mask-image: radial-gradient(ellipse 96% 92% at 50% 50%, #000 76%, rgba(0,0,0,0.45) 92%, transparent 100%);
+      mask-image: radial-gradient(ellipse 96% 92% at 50% 50%, #000 76%, rgba(0,0,0,0.45) 92%, transparent 100%);
       display: inline-block;
+      animation: bannerFadeIn 0.9s ease-out both;
+    }
+    @keyframes bannerFadeIn {
+      from { opacity: 0; transform: translateY(-6px) scale(0.985); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
     }
     .y2k-ticker {
       max-width: 860px;
@@ -1154,7 +1160,7 @@
   <div class="shell">
     <!-- Fancy Logo Banner -->
     <div class="logo-wrap">
-      <img src="/logo.png" alt="RussMartin.Stream" class="logo-banner" />
+      <img src="/logo.png?v=2" alt="RussMartin.Stream" class="logo-banner" />
     </div>
 
     <!-- Early-2000s Neon LCD Ticker Strip -->
