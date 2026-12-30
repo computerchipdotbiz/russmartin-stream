@@ -1,7 +1,7 @@
 {
   "audio_base_url": "https://russmartin.stream/media",
-  "updated_at": "2026-12-30 05:01:54",
-  "count": 1108,
+  "updated_at": "2026-12-30 05:24:31",
+  "count": 1113,
   "episodes": [
     {
       "id": "oiatHwzCkf0",
@@ -14530,6 +14530,117 @@
       "size_mb": 237.8,
       "duration_sec": 15557,
       "duration_str": "4:19:17",
+      "has_vtt": true
+    },
+    {
+      "id": "7GmnNEZmZWM",
+      "air_date": "2005-09-20",
+      "original_title": "The Russ Martin Show 2005-09-20",
+      "title": "2005-09-20 — Naked Beaches, Face Weighing, Mayor Miller Drama",
+      "subtitle": "Naked Beaches, Face Weighing, Mayor Miller Drama",
+      "has_ai_notes": true,
+      "summary": "Caller Troy grills Russ on his antics with JD, and the crew moves from stories about nude beaches to Russ worrying he looks older and trying to figure out how to weigh his face. Dan brings in updates on Mayor Miller's remarks on Mark Davis's show regarding Chief Aber's resignation and potential legal action. Later, the guys react to talking magazine ads while previewing NBC's Tuesday lineup of My Name Is Earl, The Office, and Law & Order: SVU, before wrapping up with a double-dumped slip from JD.",
+      "topics": [
+        "JD",
+        "Nude Beaches",
+        "Mark Davis",
+        "Mayor Miller",
+        "My Name Is Earl",
+        "The Office",
+        "Law & Order: SVU"
+      ],
+      "filename": "2005-09-20 - The Russ Martin Show [7GmnNEZmZWM].mp3",
+      "size_mb": 230.8,
+      "duration_sec": 15104,
+      "duration_str": "4:11:44",
+      "has_vtt": true
+    },
+    {
+      "id": "5Zj6-cMeCHI",
+      "air_date": "2005-09-21",
+      "original_title": "The Russ Martin Show 2005-09-21",
+      "title": "2005-09-21 — Trump vs. Martha, Petting Zoos, Nicotine Gum",
+      "subtitle": "Trump vs. Martha, Petting Zoos, Nicotine Gum",
+      "has_ai_notes": true,
+      "summary": "Russ and the crew debate a seven-second hand-holding news clip before previewing Martha Stewart's The Apprentice premiere and comparing her toughness to Donald Trump's. They also cover E. coli insurance fears keeping petting zoos out of the State Fair and an NTSB push to ban cell phones for teen drivers. Later segments feature the guys ridiculing a National Center for Health Statistics sex survey and debating the unexpected buzz from chewing nicotine gum.",
+      "topics": [
+        "The Apprentice",
+        "Martha Stewart",
+        "Donald Trump",
+        "State Fair Petting Zoos",
+        "Teen Cell Phone Ban",
+        "Nicotine Gum"
+      ],
+      "filename": "2005-09-21 - The Russ Martin Show [5Zj6-cMeCHI].mp3",
+      "size_mb": 237.7,
+      "duration_sec": 15557,
+      "duration_str": "4:19:17",
+      "has_vtt": true
+    },
+    {
+      "id": "5SYjvizJG6M",
+      "air_date": "2005-09-22",
+      "original_title": "The Russ Martin Show 2005-09-22",
+      "title": "2005-09-22 — Sideways Plane Landing, Hurricane Cancellations, Baby News",
+      "subtitle": "Sideways Plane Landing, Hurricane Cancellations, Baby News",
+      "has_ai_notes": true,
+      "summary": "Russ kicks off the show chatting with Gail about her early-morning race traffic gig before taking a hotline call from Wendy about her Hawaiian vacation and negative pregnancy test. Later, the crew covers Hurricane Rita forcing cancellations for the CMT Katrina benefit concert and a Mötley Crüe show, alongside their 'Home Sweet Home' charity remake with Chester Bennington. They also break down a dramatic emergency plane landing with a stuck nose wheel and debate whether the pilot counts as a hero.",
+      "topics": [
+        "Gail Lightfoot",
+        "Wendy's Pregnancy Test",
+        "Hurricane Rita",
+        "Katrina Benefit Concert",
+        "Mötley Crüe",
+        "Emergency Plane Landing"
+      ],
+      "filename": "2005-09-22 - The Russ Martin Show [5SYjvizJG6M].mp3",
+      "size_mb": 232.5,
+      "duration_sec": 15210,
+      "duration_str": "4:13:30",
+      "has_vtt": true
+    },
+    {
+      "id": "g10fFG-wS70",
+      "air_date": "2005-09-23",
+      "original_title": "The Russ Martin Show 2005-09-23",
+      "title": "2005-09-23 — Dallas Shelter Updates, Hurricane Drama, Shocking Clo",
+      "subtitle": "Dallas Shelter Updates, Hurricane Drama, Shocking Clo",
+      "has_ai_notes": true,
+      "summary": "After opening with a joke about running a meth lab alongside a dog rescue, Russ gets an update on full Dallas hurricane shelters at Reunion Arena and the Convention Center while grilling the reporter over cosmetic surgery rumors. A heated phone call erupts over a producer wanting to travel into the storm zone, with Russ joking about drugging him and threatening to fire him if he goes. Later, the gang compares Russ's bedside manner to Mark Davis before testing fresh batteries by shocking the arches of Clo's feet.",
+      "topics": [
+        "Dallas Hurricane Shelters",
+        "Reunion Arena",
+        "Cosmetic Surgery Rumors",
+        "Hurricane Travel Drama",
+        "Mark Davis",
+        "Shocking Clo"
+      ],
+      "filename": "2005-09-23 - The Russ Martin Show [g10fFG-wS70].mp3",
+      "size_mb": 242.4,
+      "duration_sec": 15863,
+      "duration_str": "4:24:23",
+      "has_vtt": true
+    },
+    {
+      "id": "x9C5Rz8SGiA",
+      "air_date": "2005-09-26",
+      "original_title": "The Russ Martin Show 2005-09-26",
+      "title": "2005-09-26 — Rob's Therapy, Lap-Band Surgery, and Broken Collarbone",
+      "subtitle": "Rob's Therapy, Lap-Band Surgery, and Broken Collarbone",
+      "has_ai_notes": true,
+      "summary": "Russ opens by deliberately misunderstanding a self-defense caller's claim of being a 'martial artist,' then digs into plans for Rob and him to attend sessions with Dr. Robbins after a brief falling-out. A caller named Amy checks in to share how lap-band surgery helped her drop from 230 to 150 pounds. Later, the crew chats about weight-loss stories from Lou Grant and checks in on a painful shoulder injury involving a broken collarbone, torn ligament, and Vicodin.",
+      "topics": [
+        "Martial Arts Bit",
+        "Dr. Robbins Therapy",
+        "Rob Moser",
+        "Lap-Band Surgery",
+        "Lou Grant",
+        "Broken Collarbone"
+      ],
+      "filename": "2005-09-26 - The Russ Martin Show [x9C5Rz8SGiA].mp3",
+      "size_mb": 227.3,
+      "duration_sec": 14873,
+      "duration_str": "4:07:53",
       "has_vtt": true
     },
     {
